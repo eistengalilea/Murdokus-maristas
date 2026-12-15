@@ -1895,5 +1895,2379 @@ export const RETOS_MARISTA_DIFICILES: Reto[] = [
         }
       }
     }
+  },
+  {
+    "id": "023-HM",
+    "nombre": "El batán de L’Hermitage",
+    "datos_juego": {
+      "Tamano_Cuadricula": "9x9",
+      "gridSize": 9,
+      "categoria": "Asumir la herencia",
+      "rasgos": [
+        "espiritu_familia",
+        "amor_trabajo"
+      ],
+      "fuenteHistorica": "L’Hermitage · Lanfrey T. 1, cap. 10",
+      "textoClave": "En una carta del 26 de mayo de 1841, el hermano Louis-Marie contó al hermano François que el padre Colin rechazaba con decisión el proyecto de un batán en L’Hermitage.",
+      "contextoHistorico": "Tras la muerte de Champagnat, los hermanos quedaron gobernados por un director general, el hermano François, y dos asistentes, Louis-Marie y Jean-Baptiste, sin que se hubieran definido sus poderes. Por encima de ellos estaba el padre Colin, superior general de la Sociedad de María. Unos apoyaban construir un batán en L’Hermitage; otros lo desaprobaban. La casa debía 60.000 francos, su situación ante París y Roma era precaria, ese año hubo muchas salidas y el público esperaba para ver cómo irían las cosas sin el fundador.",
+      "solucionExplicacion": "El responsable del rechazo fue el padre Colin. Ya en vida de Champagnat desconfiaba de su modo aventurado de administrar. Exigió pagar primero las deudas, reprochó que no se hubiera deliberado en consejo con los principales hermanos antes de presentarle el plano y el presupuesto, y añadió: «Están ustedes de viaje cada uno por su lado, no se entienden ni estando juntos». También pidió ser menos severos con los hermanos: «No dejarles nunca suponer que su salida les es indiferente».",
+      "storyIntro": "Primavera de 1841. Hace menos de un año que murió el fundador. En L’Hermitage, endeudada y sin autorización legal, unos sueñan con un batán junto al río y otros temen nuevas deudas. Alguien, desde lejos, va a decidir. Reconstruye dónde estaba cada uno y descubre quién echó abajo el proyecto.",
+      "epilogue": "¡Caso resuelto! El batán no se construyó. En los años 1840-1844 el padre Colin fue clave para devolver la confianza a los hermanos y tranquilizar al público. Mientras tanto, el director general y sus asistentes aprendieron, a tientas, a repartirse el gobierno: los famosos «tres uno».",
+      "subtitle": "Asumir la herencia · L’Hermitage · 9x9",
+      "badge": "EL BATÁN DE L’HERMITAGE · 9x9",
+      "victimId": "LM",
+      "murdererId": "CO",
+      "rooms": {
+        "residencia_colin": {
+          "id": "residencia_colin",
+          "name": "Residencia del padre Colin",
+          "shortName": "Residencia",
+          "bgColor": "bg-red-100/70",
+          "borderColor": "border-red-700/60",
+          "textColor": "text-red-950",
+          "tagColor": "bg-red-800 text-red-100",
+          "description": "Casa del superior general de la Sociedad de María."
+        },
+        "despacho": {
+          "id": "despacho",
+          "name": "Despacho del director general",
+          "shortName": "Despacho",
+          "bgColor": "bg-purple-100/70",
+          "borderColor": "border-purple-700/60",
+          "textColor": "text-purple-950",
+          "tagColor": "bg-purple-800 text-purple-100",
+          "description": "Habitación de trabajo del hermano François en L’Hermitage."
+        },
+        "orillas_gier": {
+          "id": "orillas_gier",
+          "name": "Orillas del Gier",
+          "shortName": "Orillas",
+          "bgColor": "bg-blue-100/70",
+          "borderColor": "border-blue-700/60",
+          "textColor": "text-blue-950",
+          "tagColor": "bg-blue-800 text-blue-100",
+          "description": "Donde se pensaba instalar el batán."
+        },
+        "caminos": {
+          "id": "caminos",
+          "name": "Caminos de las escuelas",
+          "shortName": "Caminos",
+          "bgColor": "bg-orange-100/70",
+          "borderColor": "border-orange-700/60",
+          "textColor": "text-orange-950",
+          "tagColor": "bg-orange-800 text-orange-100",
+          "description": "Rutas entre las casas de los hermanos."
+        },
+        "capilla": {
+          "id": "capilla",
+          "name": "Capilla de L’Hermitage",
+          "shortName": "Capilla",
+          "bgColor": "bg-indigo-100/70",
+          "borderColor": "border-indigo-700/60",
+          "textColor": "text-indigo-950",
+          "tagColor": "bg-indigo-800 text-indigo-100",
+          "description": "Lugar de oración de la comunidad."
+        },
+        "oficina_provincial": {
+          "id": "oficina_provincial",
+          "name": "Oficina del provincial",
+          "shortName": "Provincial",
+          "bgColor": "bg-stone-100/70",
+          "borderColor": "border-stone-700/60",
+          "textColor": "text-stone-950",
+          "tagColor": "bg-stone-800 text-stone-100",
+          "description": "Donde se trataban los asuntos de los hermanos."
+        },
+        "escuela": {
+          "id": "escuela",
+          "name": "Escuela de pueblo",
+          "shortName": "Escuela",
+          "bgColor": "bg-teal-100/70",
+          "borderColor": "border-teal-700/60",
+          "textColor": "text-teal-950",
+          "tagColor": "bg-teal-800 text-teal-100",
+          "description": "Clase de un hermano maestro."
+        }
+      },
+      "cellRooms": [
+        [
+          "residencia_colin",
+          "residencia_colin",
+          "residencia_colin",
+          "residencia_colin",
+          "residencia_colin",
+          "caminos",
+          "caminos",
+          "orillas_gier",
+          "orillas_gier"
+        ],
+        [
+          "residencia_colin",
+          "residencia_colin",
+          "residencia_colin",
+          "residencia_colin",
+          "caminos",
+          "caminos",
+          "caminos",
+          "caminos",
+          "orillas_gier"
+        ],
+        [
+          "despacho",
+          "despacho",
+          "despacho",
+          "despacho",
+          "despacho",
+          "capilla",
+          "capilla",
+          "caminos",
+          "orillas_gier"
+        ],
+        [
+          "despacho",
+          "despacho",
+          "despacho",
+          "despacho",
+          "capilla",
+          "capilla",
+          "capilla",
+          "caminos",
+          "orillas_gier"
+        ],
+        [
+          "despacho",
+          "despacho",
+          "despacho",
+          "capilla",
+          "capilla",
+          "capilla",
+          "capilla",
+          "caminos",
+          "orillas_gier"
+        ],
+        [
+          "despacho",
+          "despacho",
+          "despacho",
+          "oficina_provincial",
+          "capilla",
+          "capilla",
+          "capilla",
+          "caminos",
+          "orillas_gier"
+        ],
+        [
+          "despacho",
+          "oficina_provincial",
+          "oficina_provincial",
+          "oficina_provincial",
+          "capilla",
+          "capilla",
+          "caminos",
+          "caminos",
+          "orillas_gier"
+        ],
+        [
+          "oficina_provincial",
+          "oficina_provincial",
+          "oficina_provincial",
+          "oficina_provincial",
+          "oficina_provincial",
+          "oficina_provincial",
+          "escuela",
+          "caminos",
+          "orillas_gier"
+        ],
+        [
+          "oficina_provincial",
+          "oficina_provincial",
+          "oficina_provincial",
+          "oficina_provincial",
+          "oficina_provincial",
+          "escuela",
+          "escuela",
+          "escuela",
+          "escuela"
+        ]
+      ],
+      "blockedObjects": {
+        "2,1": {
+          "emoji": "✉️",
+          "name": "Carta del 26 de mayo de 1841",
+          "evidenceCode": "EV-01",
+          "description": "Relato de lo que dijo el padre Colin."
+        },
+        "4,8": {
+          "emoji": "⚙️",
+          "name": "Rueda del batán",
+          "evidenceCode": "EV-02",
+          "description": "Máquina para abatanar paños, aún en proyecto."
+        },
+        "6,6": {
+          "emoji": "🐴",
+          "name": "Caballo",
+          "evidenceCode": "EV-03",
+          "description": "Montura de los superiores en sus viajes."
+        }
+      },
+      "suspects": [
+        {
+          "id": "LM",
+          "name": "Hermano Louis-Marie",
+          "role": "Asistente del director general",
+          "avatar": "🧾",
+          "color": "from-amber-600 to-amber-800",
+          "isVictim": true,
+          "clueText": "Escuchó al superior y lo contó todo por carta el 26 de mayo.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "residencia_colin"
+            }
+          ]
+        },
+        {
+          "id": "CO",
+          "name": "Padre Jean-Claude Colin",
+          "role": "Superior general de la Sociedad de María",
+          "avatar": "🧔",
+          "color": "from-red-600 to-red-800",
+          "isMurderer": true,
+          "clueText": "Ya en vida de Champagnat desconfiaba de su modo aventurado de administrar.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "residencia_colin"
+            },
+            {
+              "tipo": "oesteDe",
+              "sospechoso": "LM"
+            },
+            {
+              "tipo": "junto_objeto",
+              "objeto": "2,1"
+            }
+          ]
+        },
+        {
+          "id": "FR",
+          "name": "Hermano François (Gabriel Rivat)",
+          "role": "Director general",
+          "avatar": "🧑‍🎓",
+          "color": "from-blue-600 to-blue-800",
+          "clueText": "Apoyaba el proyecto, aunque no tenía el empuje del fundador.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "despacho"
+            },
+            {
+              "tipo": "filaObjeto",
+              "objeto": "2,1"
+            }
+          ]
+        },
+        {
+          "id": "JM",
+          "name": "Hermano Jean-Marie",
+          "role": "Hermano de la casa",
+          "avatar": "🧑‍🔧",
+          "color": "from-emerald-600 to-emerald-800",
+          "clueText": "Veía en el batán un trabajo que ayudaría a sostener a la comunidad.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "orillas_gier"
+            },
+            {
+              "tipo": "norteDe",
+              "sospechoso": "JB"
+            }
+          ]
+        },
+        {
+          "id": "JB",
+          "name": "Hermano Jean-Baptiste",
+          "role": "Asistente",
+          "avatar": "🚶",
+          "color": "from-purple-600 to-purple-800",
+          "clueText": "Asmático y muy activo, desaprobaba el batán.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "caminos"
+            }
+          ]
+        },
+        {
+          "id": "SY",
+          "name": "Hermano Sylvestre",
+          "role": "Hermano joven",
+          "avatar": "🙏",
+          "color": "from-stone-600 to-stone-800",
+          "clueText": "Tentado de hacerse presbítero, dudaba de su vocación.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "capilla"
+            },
+            {
+              "tipo": "esteDe",
+              "sospechoso": "ST"
+            },
+            {
+              "tipo": "surDe",
+              "sospechoso": "JB"
+            }
+          ]
+        },
+        {
+          "id": "ST",
+          "name": "Hermano Stanislas",
+          "role": "Hermano de la casa",
+          "avatar": "🧑‍🍳",
+          "color": "from-teal-600 to-teal-800",
+          "clueText": "Fiel compañero del fundador, rezaba por la obra huérfana.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "capilla"
+            },
+            {
+              "tipo": "filaObjeto",
+              "objeto": "6,6"
+            }
+          ]
+        },
+        {
+          "id": "CH",
+          "name": "Padre Cholleton",
+          "role": "Padre marista encargado de los hermanos",
+          "avatar": "👴",
+          "color": "from-rose-600 to-rose-800",
+          "clueText": "Cuando un hermano caía, le enseñaba enseguida la puerta.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "oficina_provincial"
+            },
+            {
+              "tipo": "esteDe",
+              "sospechoso": "LM"
+            }
+          ]
+        },
+        {
+          "id": "AV",
+          "name": "Hermano Avit",
+          "role": "Hermano maestro",
+          "avatar": "🧑‍🏫",
+          "color": "from-indigo-600 to-indigo-800",
+          "clueText": "Años después juzgaría que el director general no dominaba las voluntades.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "escuela"
+            },
+            {
+              "tipo": "surDe",
+              "sospechoso": "CH"
+            },
+            {
+              "tipo": "columnaObjeto",
+              "objeto": "6,6"
+            }
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "id": "c1",
+          "text": "El proyecto del batán parecía apoyado por el director general y por el hermano Jean-Marie.",
+          "narrative": "",
+          "relatedSuspects": [
+            "FR",
+            "JM"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "Los dos asistentes, Jean-Baptiste y Louis-Marie, desaprobaban el batán.",
+          "narrative": "",
+          "relatedSuspects": [
+            "JB",
+            "LM"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "Ese mismo año hubo muchas salidas, y un hermano pidió hacerse presbítero.",
+          "narrative": "",
+          "relatedSuspects": [
+            "SY"
+          ]
+        },
+        {
+          "id": "c4",
+          "text": "El superior de la Sociedad de María criticaba el rigor de quien despedía a los hermanos a la primera caída.",
+          "narrative": "",
+          "relatedSuspects": [
+            "CO",
+            "CH"
+          ]
+        },
+        {
+          "id": "c5",
+          "text": "«Están ustedes de viaje cada uno por su lado, no se entienden ni estando juntos.»",
+          "narrative": "",
+          "relatedSuspects": [
+            "CO",
+            "LM"
+          ]
+        },
+        {
+          "id": "c6",
+          "text": "Un cronista escribiría que el director general era meticuloso y daba demasiada importancia a faltas ligeras.",
+          "narrative": "",
+          "relatedSuspects": [
+            "AV",
+            "FR"
+          ]
+        }
+      ],
+      "solution": {
+        "LM": {
+          "row": 0,
+          "col": 2
+        },
+        "CO": {
+          "row": 1,
+          "col": 1
+        },
+        "FR": {
+          "row": 2,
+          "col": 0
+        },
+        "JM": {
+          "row": 3,
+          "col": 8
+        },
+        "JB": {
+          "row": 4,
+          "col": 7
+        },
+        "SY": {
+          "row": 5,
+          "col": 5
+        },
+        "ST": {
+          "row": 6,
+          "col": 4
+        },
+        "CH": {
+          "row": 7,
+          "col": 3
+        },
+        "AV": {
+          "row": 8,
+          "col": 6
+        }
+      }
+    }
+  },
+  {
+    "id": "024-HM",
+    "nombre": "Los relojes del capítulo",
+    "datos_juego": {
+      "Tamano_Cuadricula": "9x9",
+      "gridSize": 9,
+      "categoria": "Asumir la herencia",
+      "rasgos": [
+        "sencillez",
+        "espiritu_familia"
+      ],
+      "fuenteHistorica": "L’Hermitage · Lanfrey T. 1, cap. 10",
+      "textoClave": "En la primera sesión del capítulo general (31 de mayo-15 de junio de 1852), unos pocos capitulares impidieron que los tres superiores prohibieran los relojes e hicieran votar por aclamación el uso de las medias de tela.",
+      "contextoHistorico": "Con la autorización legal de 1851, el Instituto, que casi había triplicado su personal, necesitaba una regla definitiva. Los superiores llevaban seis años trabajando en ella. Para el capítulo prepararon una lista de 68 elegibles que favorecía a los antiguos y a los directores, y muchos hermanos lo criticaron. En las sesiones, dos capitulares declararon que votarían todo lo que propusiera el régimen y dos tercios no se atrevían a tomar la palabra. Hubo sesiones movidas y quejas anónimas.",
+      "solucionExplicacion": "El responsable fue el hermano Avit, secretario del capítulo. En sus Anales presume de haber sido uno de los capaces de hacer oposición que impidieron a los tres superiores prohibir los relojes y votar las medias de tela por aclamación. Hablaba según su conciencia, sin preocuparse de adulaciones, y algunos lo contaban, sin razón, entre los «rojos».",
+      "storyIntro": "Verano de 1852. Por primera vez, los hermanos se reúnen en capítulo general para darse una regla. Los superiores quieren orden y uniformidad; algunos capitulares, en cambio, se atreven a hablar. Alguien ha frenado dos propuestas del régimen. Descubre dónde estaba cada uno y quién salvó los relojes.",
+      "epilogue": "¡Caso resuelto! El capítulo terminó en 1854 con unas Reglas de gobierno y un nuevo voto de estabilidad. Cuando Avit se levantó para emitirlo en 1856, «se produjo un rumor de sorpresa casi general». Aquellos debates afectaron mucho al hermano François, cuya salud empeoró.",
+      "subtitle": "Asumir la herencia · L’Hermitage · 9x9",
+      "badge": "LOS RELOJES DEL CAPÍTULO · 9x9",
+      "victimId": "FR",
+      "murdererId": "AV",
+      "rooms": {
+        "sala_capitular": {
+          "id": "sala_capitular",
+          "name": "Sala capitular",
+          "shortName": "Sala capitular",
+          "bgColor": "bg-red-100/70",
+          "borderColor": "border-red-700/60",
+          "textColor": "text-red-950",
+          "tagColor": "bg-red-800 text-red-100",
+          "description": "Donde debatían los miembros del capítulo general."
+        },
+        "sala_regimen": {
+          "id": "sala_regimen",
+          "name": "Sala del régimen",
+          "shortName": "Régimen",
+          "bgColor": "bg-purple-100/70",
+          "borderColor": "border-purple-700/60",
+          "textColor": "text-purple-950",
+          "tagColor": "bg-purple-800 text-purple-100",
+          "description": "Donde se reunían los superiores."
+        },
+        "capilla": {
+          "id": "capilla",
+          "name": "Capilla de L’Hermitage",
+          "shortName": "Capilla",
+          "bgColor": "bg-indigo-100/70",
+          "borderColor": "border-indigo-700/60",
+          "textColor": "text-indigo-950",
+          "tagColor": "bg-indigo-800 text-indigo-100",
+          "description": "Lugar de oración de la comunidad."
+        },
+        "archivo": {
+          "id": "archivo",
+          "name": "Archivo de L’Hermitage",
+          "shortName": "Archivo",
+          "bgColor": "bg-stone-100/70",
+          "borderColor": "border-stone-700/60",
+          "textColor": "text-stone-950",
+          "tagColor": "bg-stone-800 text-stone-100",
+          "description": "Papeles y escritos del fundador."
+        },
+        "la_valla": {
+          "id": "la_valla",
+          "name": "Casa de La Valla",
+          "shortName": "La Valla",
+          "bgColor": "bg-amber-100/70",
+          "borderColor": "border-amber-700/60",
+          "textColor": "text-amber-950",
+          "tagColor": "bg-amber-800 text-amber-100",
+          "description": "Primera casa de los hermanos."
+        },
+        "casa_padres": {
+          "id": "casa_padres",
+          "name": "Casa de los Padres Maristas",
+          "shortName": "Casa SM",
+          "bgColor": "bg-blue-100/70",
+          "borderColor": "border-blue-700/60",
+          "textColor": "text-blue-950",
+          "tagColor": "bg-blue-800 text-blue-100",
+          "description": "Residencia de un padre consultado por los superiores."
+        },
+        "refectorio": {
+          "id": "refectorio",
+          "name": "Refectorio",
+          "shortName": "Refectorio",
+          "bgColor": "bg-teal-100/70",
+          "borderColor": "border-teal-700/60",
+          "textColor": "text-teal-950",
+          "tagColor": "bg-teal-800 text-teal-100",
+          "description": "Comedor de los capitulares."
+        }
+      },
+      "cellRooms": [
+        [
+          "capilla",
+          "capilla",
+          "sala_capitular",
+          "sala_capitular",
+          "sala_capitular",
+          "sala_capitular",
+          "sala_capitular",
+          "sala_capitular",
+          "sala_capitular"
+        ],
+        [
+          "capilla",
+          "capilla",
+          "sala_capitular",
+          "sala_regimen",
+          "sala_capitular",
+          "sala_capitular",
+          "sala_capitular",
+          "sala_capitular",
+          "sala_capitular"
+        ],
+        [
+          "capilla",
+          "capilla",
+          "sala_regimen",
+          "sala_regimen",
+          "sala_regimen",
+          "sala_regimen",
+          "casa_padres",
+          "archivo",
+          "archivo"
+        ],
+        [
+          "capilla",
+          "capilla",
+          "capilla",
+          "sala_regimen",
+          "sala_regimen",
+          "sala_regimen",
+          "casa_padres",
+          "archivo",
+          "archivo"
+        ],
+        [
+          "capilla",
+          "capilla",
+          "la_valla",
+          "sala_regimen",
+          "sala_regimen",
+          "casa_padres",
+          "casa_padres",
+          "archivo",
+          "archivo"
+        ],
+        [
+          "capilla",
+          "la_valla",
+          "la_valla",
+          "casa_padres",
+          "sala_regimen",
+          "casa_padres",
+          "casa_padres",
+          "archivo",
+          "archivo"
+        ],
+        [
+          "la_valla",
+          "la_valla",
+          "la_valla",
+          "casa_padres",
+          "casa_padres",
+          "casa_padres",
+          "refectorio",
+          "archivo",
+          "archivo"
+        ],
+        [
+          "la_valla",
+          "la_valla",
+          "la_valla",
+          "casa_padres",
+          "casa_padres",
+          "refectorio",
+          "refectorio",
+          "archivo",
+          "archivo"
+        ],
+        [
+          "la_valla",
+          "la_valla",
+          "refectorio",
+          "refectorio",
+          "refectorio",
+          "refectorio",
+          "refectorio",
+          "archivo",
+          "archivo"
+        ]
+      ],
+      "blockedObjects": {
+        "0,2": {
+          "emoji": "⌚",
+          "name": "Reloj de bolsillo",
+          "evidenceCode": "EV-01",
+          "description": "Los superiores querían prohibir su uso."
+        },
+        "3,7": {
+          "emoji": "📜",
+          "name": "Escrito del fundador",
+          "evidenceCode": "EV-02",
+          "description": "Hoja que hablaba del voto de estabilidad."
+        },
+        "3,6": {
+          "emoji": "✉️",
+          "name": "Carta del 14 de abril de 1852",
+          "evidenceCode": "EV-03",
+          "description": "Observaciones severas sobre el proyecto de regla."
+        },
+        "8,3": {
+          "emoji": "🧦",
+          "name": "Medias de tela",
+          "evidenceCode": "EV-04",
+          "description": "Prenda que se quería imponer por aclamación."
+        }
+      },
+      "suspects": [
+        {
+          "id": "FR",
+          "name": "Hermano François (Gabriel Rivat)",
+          "role": "Superior general",
+          "avatar": "🧑‍🎓",
+          "color": "from-amber-600 to-amber-800",
+          "isVictim": true,
+          "clueText": "Presidía los debates, cada vez más afectado por sus dolores de cabeza.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "sala_capitular"
+            },
+            {
+              "tipo": "filaObjeto",
+              "objeto": "0,2"
+            }
+          ]
+        },
+        {
+          "id": "AV",
+          "name": "Hermano Avit",
+          "role": "Secretario del capítulo",
+          "avatar": "✍️",
+          "color": "from-red-600 to-red-800",
+          "isMurderer": true,
+          "clueText": "Hablaba según su conciencia, sin preocuparse de adulaciones.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "sala_capitular"
+            }
+          ]
+        },
+        {
+          "id": "LM",
+          "name": "Hermano Louis-Marie",
+          "role": "Asistente",
+          "avatar": "🧾",
+          "color": "from-blue-600 to-blue-800",
+          "clueText": "Controlaba de cerca los informes de las sesiones.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "sala_regimen"
+            }
+          ]
+        },
+        {
+          "id": "JB",
+          "name": "Hermano Jean-Baptiste",
+          "role": "Asistente",
+          "avatar": "📘",
+          "color": "from-emerald-600 to-emerald-800",
+          "clueText": "Llevaba seis años trabajando con los otros superiores en la regla.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "sala_regimen"
+            }
+          ]
+        },
+        {
+          "id": "CO",
+          "name": "Padre Jean-Claude Colin",
+          "role": "Superior general de los Padres Maristas",
+          "avatar": "🧔",
+          "color": "from-purple-600 to-purple-800",
+          "clueText": "El 4 de junio dijo a los hermanos que Dios quería que tuvieran su propio superior.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "capilla"
+            }
+          ]
+        },
+        {
+          "id": "SY",
+          "name": "Hermano Sylvestre",
+          "role": "Hermano antiguo",
+          "avatar": "🙏",
+          "color": "from-stone-600 to-stone-800",
+          "clueText": "Nunca había oído al fundador hablar del voto de estabilidad.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "archivo"
+            },
+            {
+              "tipo": "oesteDe",
+              "sospechoso": "FR"
+            }
+          ]
+        },
+        {
+          "id": "DV",
+          "name": "Director de la primera casa",
+          "role": "Hermano director",
+          "avatar": "😠",
+          "color": "from-teal-600 to-teal-800",
+          "clueText": "Hacía campaña contra los superiores y acabó dejando la congregación.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "la_valla"
+            },
+            {
+              "tipo": "borde",
+              "lado": "oeste"
+            }
+          ]
+        },
+        {
+          "id": "LA",
+          "name": "Padre Lagniet",
+          "role": "Padre consultado",
+          "avatar": "🧑‍🦳",
+          "color": "from-rose-600 to-rose-800",
+          "clueText": "Juzgaba las reglas propuestas demasiado minuciosas.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "casa_padres"
+            },
+            {
+              "tipo": "junto_objeto",
+              "objeto": "8,3"
+            }
+          ]
+        },
+        {
+          "id": "HN",
+          "name": "Hermano del Nord",
+          "role": "Capitular",
+          "avatar": "🧑",
+          "color": "from-indigo-600 to-indigo-800",
+          "clueText": "Reprochaba que los profesos no pudieran elegir a quienes gozaban de su confianza.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "refectorio"
+            },
+            {
+              "tipo": "junto_objeto",
+              "objeto": "8,3"
+            },
+            {
+              "tipo": "esteDe",
+              "sospechoso": "LM"
+            }
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "id": "c1",
+          "text": "Un capitular del Nord, «de los más capaces de la época», criticó el modo de elegir a los miembros del capítulo.",
+          "narrative": "",
+          "relatedSuspects": [
+            "HN"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "El 14 de abril de 1852, un padre consultado respondió con observaciones severas al proyecto de regla.",
+          "narrative": "",
+          "relatedSuspects": [
+            "LA"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "El 4 de junio, el superior de los Padres Maristas pronunció ante el capítulo un verdadero testamento espiritual.",
+          "narrative": "",
+          "relatedSuspects": [
+            "CO"
+          ]
+        },
+        {
+          "id": "c4",
+          "text": "Una carta pública del superior general, leída ante el capítulo, condenó duramente al director de La Valla.",
+          "narrative": "",
+          "relatedSuspects": [
+            "FR",
+            "DV"
+          ]
+        },
+        {
+          "id": "c5",
+          "text": "Los informes de las sesiones no recogen nada de esto: un asistente los controlaba de cerca.",
+          "narrative": "",
+          "relatedSuspects": [
+            "LM"
+          ]
+        },
+        {
+          "id": "c6",
+          "text": "Ante cada capitular se hizo circular un escrito de puño y letra de Champagnat sobre el voto de estabilidad.",
+          "narrative": "",
+          "relatedSuspects": [
+            "SY",
+            "JB"
+          ]
+        }
+      ],
+      "solution": {
+        "FR": {
+          "row": 0,
+          "col": 8
+        },
+        "AV": {
+          "row": 1,
+          "col": 6
+        },
+        "LM": {
+          "row": 2,
+          "col": 2
+        },
+        "JB": {
+          "row": 3,
+          "col": 5
+        },
+        "CO": {
+          "row": 4,
+          "col": 1
+        },
+        "SY": {
+          "row": 5,
+          "col": 7
+        },
+        "DV": {
+          "row": 6,
+          "col": 0
+        },
+        "LA": {
+          "row": 7,
+          "col": 3
+        },
+        "HN": {
+          "row": 8,
+          "col": 4
+        }
+      }
+    }
+  },
+  {
+    "id": "025-HM",
+    "nombre": "La nueva casa madre",
+    "datos_juego": {
+      "Tamano_Cuadricula": "9x9",
+      "gridSize": 9,
+      "categoria": "Asumir la herencia",
+      "rasgos": [
+        "amor_trabajo",
+        "espiritu_familia"
+      ],
+      "fuenteHistorica": "Saint-Genis-Laval · Lanfrey T. 1, cap. 10",
+      "textoClave": "En 1853, el párroco de Saint-Genis-Laval sacó a los superiores de su indecisión: se ofreció como intermediario y, el 1 de julio, los hermanos compraron la propiedad del Montet por 230.000 francos.",
+      "contextoHistorico": "L’Hermitage, demasiado apartada y demasiado pequeña, ya no bastaba para un Instituto en pleno crecimiento. El hermano Louis-Marie, primer asistente, que había vivido poco tiempo allí con Champagnat, quería una casa madre en un lugar mucho más estratégico, cerca de Lyon. El párroco de Saint-Genis-Laval llegó para negociar la apertura de una escuela primaria y propuso servir de intermediario para comprar una hermosa propiedad de casi 12 hectáreas.",
+      "solucionExplicacion": "El responsable de la compra fue el párroco de Saint-Genis-Laval: vino a pedir una escuela y acabó desbloqueando la decisión de los superiores. De 1854 a 1858, bajo las órdenes del hermano Louis-Marie, se levantó un vasto edificio, y en agosto-septiembre de 1858 la comunidad de L’Hermitage se trasladó allí.",
+      "storyIntro": "Año 1853. Los hermanos no dejan de crecer y la vieja casa del valle del Gier se ha quedado pequeña. Los superiores dudan: ¿dónde construir la nueva casa madre? Un visitante inesperado va a inclinar la balanza. Descubre dónde estaba cada uno y quién abrió la puerta de Saint-Genis-Laval.",
+      "epilogue": "¡Caso resuelto! En la asamblea del 18 al 20 de julio de 1860, el hermano François cedió la administración del Instituto al hermano Louis-Marie y se retiró a L’Hermitage, «el gran relicario del padre Champagnat». Desde entonces, la congregación tuvo un valle inspirado distinto de su centro de mando.",
+      "subtitle": "Asumir la herencia · Saint-Genis-Laval · 9x9",
+      "badge": "LA NUEVA CASA MADRE · 9x9",
+      "victimId": "LM",
+      "murdererId": "PA",
+      "rooms": {
+        "montet": {
+          "id": "montet",
+          "name": "Propiedad del Montet",
+          "shortName": "Montet",
+          "bgColor": "bg-red-100/70",
+          "borderColor": "border-red-700/60",
+          "textColor": "text-red-950",
+          "tagColor": "bg-red-800 text-red-100",
+          "description": "Finca de casi 12 hectáreas en Saint-Genis-Laval."
+        },
+        "obras": {
+          "id": "obras",
+          "name": "Obras de la nueva casa",
+          "shortName": "Obras",
+          "bgColor": "bg-amber-100/70",
+          "borderColor": "border-amber-700/60",
+          "textColor": "text-amber-950",
+          "tagColor": "bg-amber-800 text-amber-100",
+          "description": "Vasto edificio levantado de 1854 a 1858."
+        },
+        "hermitage": {
+          "id": "hermitage",
+          "name": "Casa de L’Hermitage",
+          "shortName": "L’Hermitage",
+          "bgColor": "bg-purple-100/70",
+          "borderColor": "border-purple-700/60",
+          "textColor": "text-purple-950",
+          "tagColor": "bg-purple-800 text-purple-100",
+          "description": "Antigua casa madre en un valle solitario."
+        },
+        "escritorio": {
+          "id": "escritorio",
+          "name": "Escritorio del asistente",
+          "shortName": "Escritorio",
+          "bgColor": "bg-stone-100/70",
+          "borderColor": "border-stone-700/60",
+          "textColor": "text-stone-950",
+          "tagColor": "bg-stone-800 text-stone-100",
+          "description": "Mesa donde se redactaban los libros del Instituto."
+        },
+        "nord": {
+          "id": "nord",
+          "name": "Provincia del Nord",
+          "shortName": "Nord",
+          "bgColor": "bg-blue-100/70",
+          "borderColor": "border-blue-700/60",
+          "textColor": "text-blue-950",
+          "tagColor": "bg-blue-800 text-blue-100",
+          "description": "Pequeña provincia del norte de Francia."
+        },
+        "caminos": {
+          "id": "caminos",
+          "name": "Caminos de las visitas",
+          "shortName": "Caminos",
+          "bgColor": "bg-orange-100/70",
+          "borderColor": "border-orange-700/60",
+          "textColor": "text-orange-950",
+          "tagColor": "bg-orange-800 text-orange-100",
+          "description": "Rutas entre las casas del Centro y del Midi."
+        }
+      },
+      "cellRooms": [
+        [
+          "hermitage",
+          "hermitage",
+          "hermitage",
+          "montet",
+          "montet",
+          "montet",
+          "montet",
+          "montet",
+          "montet"
+        ],
+        [
+          "hermitage",
+          "hermitage",
+          "hermitage",
+          "hermitage",
+          "montet",
+          "montet",
+          "montet",
+          "montet",
+          "montet"
+        ],
+        [
+          "hermitage",
+          "hermitage",
+          "hermitage",
+          "hermitage",
+          "hermitage",
+          "escritorio",
+          "montet",
+          "nord",
+          "montet"
+        ],
+        [
+          "escritorio",
+          "escritorio",
+          "hermitage",
+          "escritorio",
+          "escritorio",
+          "escritorio",
+          "nord",
+          "nord",
+          "nord"
+        ],
+        [
+          "escritorio",
+          "escritorio",
+          "escritorio",
+          "escritorio",
+          "nord",
+          "nord",
+          "nord",
+          "nord",
+          "nord"
+        ],
+        [
+          "escritorio",
+          "escritorio",
+          "obras",
+          "obras",
+          "nord",
+          "nord",
+          "nord",
+          "nord",
+          "nord"
+        ],
+        [
+          "obras",
+          "obras",
+          "obras",
+          "obras",
+          "caminos",
+          "caminos",
+          "caminos",
+          "caminos",
+          "nord"
+        ],
+        [
+          "obras",
+          "obras",
+          "obras",
+          "obras",
+          "obras",
+          "caminos",
+          "caminos",
+          "caminos",
+          "caminos"
+        ],
+        [
+          "obras",
+          "obras",
+          "obras",
+          "obras",
+          "caminos",
+          "caminos",
+          "caminos",
+          "caminos",
+          "caminos"
+        ]
+      ],
+      "blockedObjects": {
+        "3,4": {
+          "emoji": "📘",
+          "name": "Manuscrito de la Vida",
+          "evidenceCode": "EV-01",
+          "description": "Biografía del fundador escrita en 1854-1856."
+        },
+        "8,7": {
+          "emoji": "🐴",
+          "name": "Caballo",
+          "evidenceCode": "EV-02",
+          "description": "Montura del visitador."
+        },
+        "5,7": {
+          "emoji": "🗺️",
+          "name": "Mapa de las escuelas",
+          "evidenceCode": "EV-03",
+          "description": "Casas de la provincia del norte."
+        }
+      },
+      "suspects": [
+        {
+          "id": "LM",
+          "name": "Hermano Louis-Marie",
+          "role": "Primer asistente",
+          "avatar": "🧾",
+          "color": "from-amber-600 to-amber-800",
+          "isVictim": true,
+          "clueText": "Quería una casa madre bien situada para una congregación en pleno crecimiento.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "montet"
+            },
+            {
+              "tipo": "norteDe",
+              "sospechoso": "PA"
+            }
+          ]
+        },
+        {
+          "id": "PA",
+          "name": "Párroco de Saint-Genis-Laval",
+          "role": "Cura del pueblo",
+          "avatar": "⛪",
+          "color": "from-red-600 to-red-800",
+          "isMurderer": true,
+          "clueText": "Vino a negociar una escuela primaria y se ofreció como intermediario.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "montet"
+            },
+            {
+              "tipo": "oesteDe",
+              "sospechoso": "AV"
+            },
+            {
+              "tipo": "esteDe",
+              "sospechoso": "LM"
+            }
+          ]
+        },
+        {
+          "id": "FR",
+          "name": "Hermano François (Gabriel Rivat)",
+          "role": "Superior general",
+          "avatar": "🧑‍🎓",
+          "color": "from-blue-600 to-blue-800",
+          "clueText": "La grandeza del nuevo edificio le planteaba un problema.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "hermitage"
+            },
+            {
+              "tipo": "columnaObjeto",
+              "objeto": "3,4"
+            }
+          ]
+        },
+        {
+          "id": "SY",
+          "name": "Hermano Sylvestre",
+          "role": "Hermano memorialista",
+          "avatar": "🙏",
+          "color": "from-emerald-600 to-emerald-800",
+          "clueText": "Veía la antigua casa como una ciudad santa en un lugar solitario.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "hermitage"
+            }
+          ]
+        },
+        {
+          "id": "JB",
+          "name": "Hermano Jean-Baptiste",
+          "role": "Asistente para el Midi",
+          "avatar": "✒️",
+          "color": "from-purple-600 to-purple-800",
+          "clueText": "Entre 1854 y 1856 redactaba la biografía del fundador.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "escritorio"
+            }
+          ]
+        },
+        {
+          "id": "PS",
+          "name": "Hermano Pascal",
+          "role": "Nuevo asistente",
+          "avatar": "🧑‍💼",
+          "color": "from-stone-600 to-stone-800",
+          "clueText": "Dirigía la pequeña provincia del norte de Francia.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "nord"
+            },
+            {
+              "tipo": "junto_objeto",
+              "objeto": "5,7"
+            }
+          ]
+        },
+        {
+          "id": "AV",
+          "name": "Hermano Avit",
+          "role": "Visitador",
+          "avatar": "🚶",
+          "color": "from-teal-600 to-teal-800",
+          "clueText": "Siempre cáustico, no tenía ninguna prisa por ver la nueva construcción.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "caminos"
+            }
+          ]
+        },
+        {
+          "id": "CT",
+          "name": "Contratista",
+          "role": "Constructor",
+          "avatar": "👷",
+          "color": "from-rose-600 to-rose-800",
+          "clueText": "Levantaba el edificio bajo las órdenes del primer asistente.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "obras"
+            },
+            {
+              "tipo": "surDe",
+              "sospechoso": "AV"
+            },
+            {
+              "tipo": "norteDe",
+              "sospechoso": "HV"
+            },
+            {
+              "tipo": "esteDe",
+              "sospechoso": "SY"
+            }
+          ]
+        },
+        {
+          "id": "HV",
+          "name": "Hermano curioso",
+          "role": "Hermano joven",
+          "avatar": "🧑",
+          "color": "from-indigo-600 to-indigo-800",
+          "clueText": "Como la mayoría, se apresuró a ir a ver el nuevo edificio.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "obras"
+            },
+            {
+              "tipo": "borde",
+              "lado": "oeste"
+            }
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "id": "c1",
+          "text": "En 1853, un párroco llegó a negociar la apertura de una escuela primaria.",
+          "narrative": "",
+          "relatedSuspects": [
+            "PA"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "El 1 de julio de 1853 los hermanos compraron la propiedad por 230.000 francos.",
+          "narrative": "",
+          "relatedSuspects": [
+            "LM",
+            "PA"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "«Es muy natural que a la vaca le guste su ternero», diría el superior general del primer asistente.",
+          "narrative": "",
+          "relatedSuspects": [
+            "FR",
+            "LM"
+          ]
+        },
+        {
+          "id": "c4",
+          "text": "«Alguien se mostró fácil para autorizarlo», escribió el visitador sobre las visitas a la nueva construcción.",
+          "narrative": "",
+          "relatedSuspects": [
+            "AV",
+            "HV"
+          ]
+        },
+        {
+          "id": "c5",
+          "text": "Desde 1852, un asistente gobernaba el Midi y redactaba los libros del Instituto; otro, nuevo, dirigía el Nord.",
+          "narrative": "",
+          "relatedSuspects": [
+            "JB",
+            "PS"
+          ]
+        },
+        {
+          "id": "c6",
+          "text": "Un memorialista describía la vieja casa del Gier como una «ciudad santa».",
+          "narrative": "",
+          "relatedSuspects": [
+            "SY"
+          ]
+        }
+      ],
+      "solution": {
+        "LM": {
+          "row": 0,
+          "col": 5
+        },
+        "PA": {
+          "row": 1,
+          "col": 6
+        },
+        "FR": {
+          "row": 2,
+          "col": 4
+        },
+        "SY": {
+          "row": 3,
+          "col": 2
+        },
+        "JB": {
+          "row": 4,
+          "col": 1
+        },
+        "PS": {
+          "row": 5,
+          "col": 8
+        },
+        "AV": {
+          "row": 6,
+          "col": 7
+        },
+        "CT": {
+          "row": 7,
+          "col": 3
+        },
+        "HV": {
+          "row": 8,
+          "col": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "026-HM",
+    "nombre": "La memoria del fundador",
+    "datos_juego": {
+      "Tamano_Cuadricula": "9x9",
+      "gridSize": 9,
+      "categoria": "Elaboración de la doctrina",
+      "rasgos": [
+        "presencia",
+        "espiritu_familia"
+      ],
+      "fuenteHistorica": "L’Hermitage · Lanfrey T. 1, cap. 11",
+      "textoClave": "Según el hermano Jean-Baptiste, su trabajo de biógrafo empezó con la visita del padre Maîtrepierre a L’Hermitage, dieciocho meses después de la muerte del fundador, para pedir en nombre del padre Colin que se recogieran notas sobre Champagnat.",
+      "contextoHistorico": "Desde la muerte de Champagnat, el 6 de junio de 1840, los hermanos querían conservar su memoria. La circular del 10 de agosto de 1841 pidió enviar a la casa madre recuerdos, cartas, instrucciones y sentencias del fundador. El hermano François, director general y uno de sus primeros discípulos, no quiso encargarse de escribir la biografía por sus muchas ocupaciones y sus dolores de cabeza. La Vida apareció en 1856, «por uno de sus primeros discípulos», escrita sobre todo con testimonios de hermanos: hasta 105.",
+      "solucionExplicacion": "El responsable del encargo fue el padre Maîtrepierre: con su visita, en nombre del padre Colin, el hermano Jean-Baptiste se puso a la obra. Lanfrey advierte que este relato no encaja del todo con otros documentos, porque el hermano François ya había empezado a reunir recuerdos desde 1840. La Vida, redactada en 1854-1856, es más obra de un grupo de discípulos que de un solo autor.",
+      "storyIntro": "Invierno de 1841-1842. El fundador ha muerto y sus recuerdos están dispersos en cartas, cuadernos y memorias de hermanos. Alguien llega a L’Hermitage con un encargo que dará origen a la Vida del padre Champagnat. Descubre dónde estaba cada uno y quién puso en marcha la biografía.",
+      "epilogue": "¡Caso resuelto! Desde 1886, la Vida fue la base de la biografía canónica para la beatificación, pese a las críticas del Sr. Bedoin, párroco de La Valla. Hay que leerla «con simpatía y circunspección»: es el reflejo de la enseñanza del fundador y de la tradición recogida por sus hermanos.",
+      "subtitle": "Elaboración de la doctrina · L’Hermitage · 9x9",
+      "badge": "LA MEMORIA DEL FUNDADOR · 9x9",
+      "victimId": "JB",
+      "murdererId": "MP",
+      "rooms": {
+        "celda": {
+          "id": "celda",
+          "name": "Celda del hermano Jean-Baptiste",
+          "shortName": "Celda",
+          "bgColor": "bg-red-100/70",
+          "borderColor": "border-red-700/60",
+          "textColor": "text-red-950",
+          "tagColor": "bg-red-800 text-red-100",
+          "description": "Mesa de trabajo del futuro biógrafo."
+        },
+        "despacho": {
+          "id": "despacho",
+          "name": "Despacho del director general",
+          "shortName": "Despacho",
+          "bgColor": "bg-purple-100/70",
+          "borderColor": "border-purple-700/60",
+          "textColor": "text-purple-950",
+          "tagColor": "bg-purple-800 text-purple-100",
+          "description": "Habitación de trabajo del hermano François."
+        },
+        "residencia_colin": {
+          "id": "residencia_colin",
+          "name": "Residencia del padre Colin",
+          "shortName": "Residencia",
+          "bgColor": "bg-blue-100/70",
+          "borderColor": "border-blue-700/60",
+          "textColor": "text-blue-950",
+          "tagColor": "bg-blue-800 text-blue-100",
+          "description": "Casa del superior general de la Sociedad de María."
+        },
+        "hospederia": {
+          "id": "hospederia",
+          "name": "Hospedería de L’Hermitage",
+          "shortName": "Hospedería",
+          "bgColor": "bg-amber-100/70",
+          "borderColor": "border-amber-700/60",
+          "textColor": "text-amber-950",
+          "tagColor": "bg-amber-800 text-amber-100",
+          "description": "Cuarto para los visitantes de la casa."
+        },
+        "huerto": {
+          "id": "huerto",
+          "name": "Huerto de L’Hermitage",
+          "shortName": "Huerto",
+          "bgColor": "bg-emerald-100/70",
+          "borderColor": "border-emerald-700/60",
+          "textColor": "text-emerald-950",
+          "tagColor": "bg-emerald-800 text-emerald-100",
+          "description": "Donde trabajaban los hermanos."
+        },
+        "capilla": {
+          "id": "capilla",
+          "name": "Capilla de L’Hermitage",
+          "shortName": "Capilla",
+          "bgColor": "bg-indigo-100/70",
+          "borderColor": "border-indigo-700/60",
+          "textColor": "text-indigo-950",
+          "tagColor": "bg-indigo-800 text-indigo-100",
+          "description": "Lugar de oración de la comunidad."
+        },
+        "marlhes": {
+          "id": "marlhes",
+          "name": "Casa natal de Marlhes",
+          "shortName": "Marlhes",
+          "bgColor": "bg-teal-100/70",
+          "borderColor": "border-teal-700/60",
+          "textColor": "text-teal-950",
+          "tagColor": "bg-teal-800 text-teal-100",
+          "description": "Hogar de la familia Champagnat."
+        }
+      },
+      "cellRooms": [
+        [
+          "celda",
+          "celda",
+          "celda",
+          "celda",
+          "celda",
+          "celda",
+          "celda",
+          "celda",
+          "despacho"
+        ],
+        [
+          "hospederia",
+          "hospederia",
+          "celda",
+          "huerto",
+          "celda",
+          "despacho",
+          "celda",
+          "despacho",
+          "despacho"
+        ],
+        [
+          "hospederia",
+          "huerto",
+          "huerto",
+          "huerto",
+          "despacho",
+          "despacho",
+          "despacho",
+          "despacho",
+          "despacho"
+        ],
+        [
+          "hospederia",
+          "hospederia",
+          "huerto",
+          "huerto",
+          "residencia_colin",
+          "residencia_colin",
+          "residencia_colin",
+          "despacho",
+          "residencia_colin"
+        ],
+        [
+          "hospederia",
+          "hospederia",
+          "hospederia",
+          "huerto",
+          "huerto",
+          "residencia_colin",
+          "residencia_colin",
+          "residencia_colin",
+          "residencia_colin"
+        ],
+        [
+          "capilla",
+          "hospederia",
+          "hospederia",
+          "huerto",
+          "huerto",
+          "residencia_colin",
+          "residencia_colin",
+          "residencia_colin",
+          "residencia_colin"
+        ],
+        [
+          "capilla",
+          "capilla",
+          "capilla",
+          "huerto",
+          "capilla",
+          "marlhes",
+          "marlhes",
+          "marlhes",
+          "marlhes"
+        ],
+        [
+          "capilla",
+          "capilla",
+          "capilla",
+          "capilla",
+          "capilla",
+          "marlhes",
+          "marlhes",
+          "marlhes",
+          "marlhes"
+        ],
+        [
+          "capilla",
+          "marlhes",
+          "marlhes",
+          "marlhes",
+          "marlhes",
+          "marlhes",
+          "marlhes",
+          "marlhes",
+          "marlhes"
+        ]
+      ],
+      "blockedObjects": {
+        "3,7": {
+          "emoji": "✉️",
+          "name": "Circular del 10 de agosto de 1841",
+          "evidenceCode": "EV-01",
+          "description": "Pide a los hermanos sus recuerdos del fundador."
+        },
+        "4,1": {
+          "emoji": "📚",
+          "name": "Cuadernos voluminosos",
+          "evidenceCode": "EV-02",
+          "description": "Notas de los hermanos sobre la vida de Champagnat."
+        },
+        "4,3": {
+          "emoji": "🥬",
+          "name": "Azada",
+          "evidenceCode": "EV-03",
+          "description": "Herramienta del trabajo silencioso."
+        },
+        "6,8": {
+          "emoji": "🏠",
+          "name": "Registro familiar",
+          "evidenceCode": "EV-04",
+          "description": "Papeles de la familia del fundador."
+        }
+      },
+      "suspects": [
+        {
+          "id": "JB",
+          "name": "Hermano Jean-Baptiste",
+          "role": "Asistente",
+          "avatar": "✒️",
+          "color": "from-amber-600 to-amber-800",
+          "isVictim": true,
+          "clueText": "Desde la Navidad de 1837 el fundador le invitaba a escribir la crónica.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "celda"
+            },
+            {
+              "tipo": "norteDe",
+              "sospechoso": "MP"
+            }
+          ]
+        },
+        {
+          "id": "MP",
+          "name": "Padre Maîtrepierre",
+          "role": "Padre marista",
+          "avatar": "🧑‍💼",
+          "color": "from-red-600 to-red-800",
+          "isMurderer": true,
+          "clueText": "Llegó dieciocho meses después de la muerte del fundador con un encargo.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "celda"
+            }
+          ]
+        },
+        {
+          "id": "FR",
+          "name": "Hermano François (Gabriel Rivat)",
+          "role": "Director general",
+          "avatar": "🧑‍🎓",
+          "color": "from-blue-600 to-blue-800",
+          "clueText": "Muy ocupado y con dolores de cabeza, no quiso escribir él la biografía.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "despacho"
+            },
+            {
+              "tipo": "junto_objeto",
+              "objeto": "3,7"
+            }
+          ]
+        },
+        {
+          "id": "CO",
+          "name": "Padre Jean-Claude Colin",
+          "role": "Superior general de la Sociedad de María",
+          "avatar": "🧔",
+          "color": "from-emerald-600 to-emerald-800",
+          "clueText": "En su nombre se pidió recoger notas sobre el padre Champagnat.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "residencia_colin"
+            }
+          ]
+        },
+        {
+          "id": "MA",
+          "name": "Padre Mayet",
+          "role": "Padre marista",
+          "avatar": "📓",
+          "color": "from-purple-600 to-purple-800",
+          "clueText": "Muy preocupado por recoger fuentes sobre los orígenes de la Sociedad de María.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "hospederia"
+            },
+            {
+              "tipo": "junto_objeto",
+              "objeto": "4,3"
+            }
+          ]
+        },
+        {
+          "id": "BO",
+          "name": "Hermano Bonaventure",
+          "role": "Maestro de novicios",
+          "avatar": "🧑‍🌾",
+          "color": "from-stone-600 to-stone-800",
+          "clueText": "Según el fundador, sabía «el catecismo de la perfección religiosa».",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "huerto"
+            }
+          ]
+        },
+        {
+          "id": "ST",
+          "name": "Hermano Stanislas",
+          "role": "Testigo de los orígenes",
+          "avatar": "🧑‍🍳",
+          "color": "from-teal-600 to-teal-800",
+          "clueText": "Discípulo y compañero del fundador, guardaba muchos recuerdos.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "capilla"
+            },
+            {
+              "tipo": "filaObjeto",
+              "objeto": "6,8"
+            }
+          ]
+        },
+        {
+          "id": "SY",
+          "name": "Hermano Sylvestre",
+          "role": "Futuro memorialista",
+          "avatar": "🙏",
+          "color": "from-rose-600 to-rose-800",
+          "clueText": "Amigo de lo maravilloso, veía milagros por todas partes.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "capilla"
+            },
+            {
+              "tipo": "esteDe",
+              "sospechoso": "ST"
+            }
+          ]
+        },
+        {
+          "id": "AV",
+          "name": "Hermano Avit",
+          "role": "Futuro analista",
+          "avatar": "🔎",
+          "color": "from-indigo-600 to-indigo-800",
+          "clueText": "Indagaba sobre la familia del fundador y fechaba cada recuerdo.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "marlhes"
+            },
+            {
+              "tipo": "columnaObjeto",
+              "objeto": "4,3"
+            }
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "id": "c1",
+          "text": "La circular del 10 de agosto de 1841 pidió a los hermanos enviar todos sus recuerdos del fundador.",
+          "narrative": "",
+          "relatedSuspects": [
+            "FR"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "Un padre marista pidió, en nombre del superior de la Sociedad de María, recoger notas sobre Champagnat.",
+          "narrative": "",
+          "relatedSuspects": [
+            "MP",
+            "CO"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "Del 19 al 25 de marzo de 1847, un visitante leyó la vida del fundador «como la de un padre del desierto».",
+          "narrative": "",
+          "relatedSuspects": [
+            "MA"
+          ]
+        },
+        {
+          "id": "c4",
+          "text": "El biógrafo escribió también esbozos de discípulos y compañeros del fundador muertos poco después que él.",
+          "narrative": "",
+          "relatedSuspects": [
+            "JB",
+            "ST"
+          ]
+        },
+        {
+          "id": "c5",
+          "text": "Un hermano descubrió que el padre del fundador se había adherido a la Revolución, algo que la Vida calló.",
+          "narrative": "",
+          "relatedSuspects": [
+            "AV"
+          ]
+        },
+        {
+          "id": "c6",
+          "text": "Las memorias de un hermano recogían sobre todo la tradición oral de otro, al que veía como un apoyo providencial del fundador.",
+          "narrative": "",
+          "relatedSuspects": [
+            "SY",
+            "ST"
+          ]
+        }
+      ],
+      "solution": {
+        "JB": {
+          "row": 0,
+          "col": 5
+        },
+        "MP": {
+          "row": 1,
+          "col": 6
+        },
+        "FR": {
+          "row": 2,
+          "col": 7
+        },
+        "CO": {
+          "row": 3,
+          "col": 8
+        },
+        "MA": {
+          "row": 4,
+          "col": 2
+        },
+        "BO": {
+          "row": 5,
+          "col": 4
+        },
+        "ST": {
+          "row": 6,
+          "col": 0
+        },
+        "SY": {
+          "row": 7,
+          "col": 1
+        },
+        "AV": {
+          "row": 8,
+          "col": 3
+        }
+      }
+    }
+  },
+  {
+    "id": "027-HM",
+    "nombre": "Las constituciones de Roma",
+    "datos_juego": {
+      "Tamano_Cuadricula": "9x9",
+      "gridSize": 9,
+      "categoria": "La aprobación de Roma",
+      "rasgos": [
+        "sencillez",
+        "espiritu_familia"
+      ],
+      "fuenteHistorica": "Saint-Genis-Laval · Lanfrey T. 1, cap. 13",
+      "textoClave": "El 9 de enero de 1863, Roma aprobó por cinco años las constituciones de los Hermanitos de María, pero no las del capítulo de 1862, sino las de Mons. Chaillot, en 69 artículos.",
+      "contextoHistorico": "Separados de los Padres Maristas, los hermanos necesitaban el reconocimiento canónico. En 1858 los hermanos François y Louis-Marie fueron a Roma sin obtener nada. El 9 de diciembre de 1859 llegó un rescripto laudatorio, pero con unas Observaciones que tiraban por tierra la organización de la autoridad: el gobierno parecía «demasiado absoluto». Antes, el 22 de febrero de 1858, el hermano Marie-Jubin había denunciado a Roma, a través del arzobispado de Lyon, cómo se habían elaborado las constituciones, y Mons. de Bonald pidió en 1859 que los hermanos volvieran a depender de los padres.",
+      "solucionExplicacion": "El responsable fue Mons. Chaillot, consultor de la Congregación de Obispos y Regulares y ultramontano notorio. Autor de las Observaciones de 1859, recibió muy mal al hermano Louis-Marie en mayo de 1862, y el texto aprobado en 1863 fue el suyo: superior general por 12 años y no vitalicio, asistentes por 4 años, capítulo cada 4 años y un vicario provincial al frente de cada provincia.",
+      "storyIntro": "Roma, mayo de 1862. El hermano Louis-Marie vuelve a la Ciudad Eterna con las constituciones votadas por su capítulo. Pero en los despachos romanos alguien ya ha escrito otras. Descubre dónde estaba cada uno y quién impuso sus constituciones a los hermanos.",
+      "epilogue": "¡Caso resuelto! Mons. Parisis sacó a los superiores del atasco: si algunos puntos eran imposibles de practicar, se podía «suspender el ensayo práctico». En el capítulo del 20 de julio de 1863 se leyó el decreto, pero las constituciones romanas quedaron ocultas; dos o tres hermanos consiguieron una copia a escondidas.",
+      "subtitle": "La aprobación de Roma · Saint-Genis-Laval · 9x9",
+      "badge": "LAS CONSTITUCIONES DE ROMA · 9x9",
+      "victimId": "LM",
+      "murdererId": "CH",
+      "rooms": {
+        "despacho_chaillot": {
+          "id": "despacho_chaillot",
+          "name": "Despacho de Mons. Chaillot",
+          "shortName": "Despacho",
+          "bgColor": "bg-red-100/70",
+          "borderColor": "border-red-700/60",
+          "textColor": "text-red-950",
+          "tagColor": "bg-red-800 text-red-100",
+          "description": "Oficina del consultor romano."
+        },
+        "secretaria": {
+          "id": "secretaria",
+          "name": "Secretaría de Obispos y Regulares",
+          "shortName": "Secretaría",
+          "bgColor": "bg-stone-100/70",
+          "borderColor": "border-stone-700/60",
+          "textColor": "text-stone-950",
+          "tagColor": "bg-stone-800 text-stone-100",
+          "description": "Oficina de la congregación romana encargada de los religiosos."
+        },
+        "alojamiento": {
+          "id": "alojamiento",
+          "name": "Alojamiento romano",
+          "shortName": "Alojamiento",
+          "bgColor": "bg-amber-100/70",
+          "borderColor": "border-amber-700/60",
+          "textColor": "text-amber-950",
+          "tagColor": "bg-amber-800 text-amber-100",
+          "description": "Cuarto de los hermanos en Roma."
+        },
+        "procura": {
+          "id": "procura",
+          "name": "Procura de los Padres Maristas",
+          "shortName": "Procura",
+          "bgColor": "bg-teal-100/70",
+          "borderColor": "border-teal-700/60",
+          "textColor": "text-teal-950",
+          "tagColor": "bg-teal-800 text-teal-100",
+          "description": "Oficina de su procurador en Roma."
+        },
+        "arzobispado": {
+          "id": "arzobispado",
+          "name": "Arzobispado de Lyon",
+          "shortName": "Arzobispado",
+          "bgColor": "bg-purple-100/70",
+          "borderColor": "border-purple-700/60",
+          "textColor": "text-purple-950",
+          "tagColor": "bg-purple-800 text-purple-100",
+          "description": "Sede de Mons. de Bonald."
+        },
+        "casa_general": {
+          "id": "casa_general",
+          "name": "Casa general de los Padres Maristas",
+          "shortName": "Casa general",
+          "bgColor": "bg-blue-100/70",
+          "borderColor": "border-blue-700/60",
+          "textColor": "text-blue-950",
+          "tagColor": "bg-blue-800 text-blue-100",
+          "description": "Residencia de su superior en Lyon."
+        },
+        "saint_genis": {
+          "id": "saint_genis",
+          "name": "Casa madre de Saint-Genis-Laval",
+          "shortName": "Saint-Genis",
+          "bgColor": "bg-orange-100/70",
+          "borderColor": "border-orange-700/60",
+          "textColor": "text-orange-950",
+          "tagColor": "bg-orange-800 text-orange-100",
+          "description": "Nueva casa madre de los hermanos desde 1858."
+        },
+        "hermitage": {
+          "id": "hermitage",
+          "name": "Casa de L’Hermitage",
+          "shortName": "L’Hermitage",
+          "bgColor": "bg-indigo-100/70",
+          "borderColor": "border-indigo-700/60",
+          "textColor": "text-indigo-950",
+          "tagColor": "bg-indigo-800 text-indigo-100",
+          "description": "«El gran relicario del padre Champagnat»."
+        }
+      },
+      "cellRooms": [
+        [
+          "alojamiento",
+          "alojamiento",
+          "despacho_chaillot",
+          "despacho_chaillot",
+          "despacho_chaillot",
+          "despacho_chaillot",
+          "despacho_chaillot",
+          "despacho_chaillot",
+          "secretaria"
+        ],
+        [
+          "alojamiento",
+          "alojamiento",
+          "despacho_chaillot",
+          "despacho_chaillot",
+          "despacho_chaillot",
+          "despacho_chaillot",
+          "despacho_chaillot",
+          "secretaria",
+          "secretaria"
+        ],
+        [
+          "alojamiento",
+          "alojamiento",
+          "alojamiento",
+          "alojamiento",
+          "secretaria",
+          "secretaria",
+          "secretaria",
+          "secretaria",
+          "secretaria"
+        ],
+        [
+          "alojamiento",
+          "alojamiento",
+          "alojamiento",
+          "procura",
+          "procura",
+          "procura",
+          "secretaria",
+          "secretaria",
+          "secretaria"
+        ],
+        [
+          "alojamiento",
+          "alojamiento",
+          "procura",
+          "procura",
+          "procura",
+          "arzobispado",
+          "secretaria",
+          "arzobispado",
+          "casa_general"
+        ],
+        [
+          "alojamiento",
+          "alojamiento",
+          "alojamiento",
+          "procura",
+          "procura",
+          "arzobispado",
+          "arzobispado",
+          "arzobispado",
+          "casa_general"
+        ],
+        [
+          "alojamiento",
+          "saint_genis",
+          "saint_genis",
+          "saint_genis",
+          "saint_genis",
+          "saint_genis",
+          "saint_genis",
+          "arzobispado",
+          "casa_general"
+        ],
+        [
+          "saint_genis",
+          "saint_genis",
+          "saint_genis",
+          "hermitage",
+          "saint_genis",
+          "hermitage",
+          "hermitage",
+          "casa_general",
+          "casa_general"
+        ],
+        [
+          "hermitage",
+          "hermitage",
+          "hermitage",
+          "hermitage",
+          "hermitage",
+          "hermitage",
+          "hermitage",
+          "casa_general",
+          "casa_general"
+        ]
+      ],
+      "blockedObjects": {
+        "3,7": {
+          "emoji": "📜",
+          "name": "Rescripto laudatorio",
+          "evidenceCode": "EV-01",
+          "description": "Primera etapa de la aprobación, del 9 de diciembre de 1859."
+        },
+        "4,7": {
+          "emoji": "✉️",
+          "name": "Carta del 16 de febrero de 1859",
+          "evidenceCode": "EV-02",
+          "description": "Pide someter de nuevo los hermanos a los padres."
+        },
+        "6,0": {
+          "emoji": "🧳",
+          "name": "Maleta de viaje",
+          "evidenceCode": "EV-03",
+          "description": "Equipaje de los enviados de los hermanos."
+        },
+        "6,5": {
+          "emoji": "📝",
+          "name": "Denuncia del 22 de febrero de 1858",
+          "evidenceCode": "EV-04",
+          "description": "Critica cómo se elaboraron las constituciones."
+        }
+      },
+      "suspects": [
+        {
+          "id": "LM",
+          "name": "Hermano Louis-Marie",
+          "role": "Vicario del superior general",
+          "avatar": "🧾",
+          "color": "from-amber-600 to-amber-800",
+          "isVictim": true,
+          "clueText": "No quería ceder un ápice sobre el superior vitalicio, la pobreza y los provinciales.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "despacho_chaillot"
+            },
+            {
+              "tipo": "norteDe",
+              "sospechoso": "CH"
+            }
+          ]
+        },
+        {
+          "id": "CH",
+          "name": "Mons. Chaillot",
+          "role": "Consultor romano",
+          "avatar": "🧑‍⚖️",
+          "color": "from-red-600 to-red-800",
+          "isMurderer": true,
+          "clueText": "Ultramontano notorio, gozaba de un considerable poder oculto.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "despacho_chaillot"
+            }
+          ]
+        },
+        {
+          "id": "BI",
+          "name": "Mons. Bizarri",
+          "role": "Secretario de la congregación romana",
+          "avatar": "🎩",
+          "color": "from-blue-600 to-blue-800",
+          "clueText": "Acusaba a los superiores de buscar demasiado poder.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "secretaria"
+            },
+            {
+              "tipo": "esteDe",
+              "sospechoso": "FR"
+            }
+          ]
+        },
+        {
+          "id": "EU",
+          "name": "Hermano Euthyme",
+          "role": "Asistente",
+          "avatar": "🧑",
+          "color": "from-emerald-600 to-emerald-800",
+          "clueText": "Se quedó en la Ciudad Eterna hasta el 7 de septiembre, sin mayor éxito.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "alojamiento"
+            },
+            {
+              "tipo": "filaObjeto",
+              "objeto": "3,7"
+            },
+            {
+              "tipo": "borde",
+              "lado": "oeste"
+            }
+          ]
+        },
+        {
+          "id": "NI",
+          "name": "Padre Nicolet",
+          "role": "Procurador marista en Roma",
+          "avatar": "🙏",
+          "color": "from-purple-600 to-purple-800",
+          "clueText": "Había avisado en 1858 de que a los hermanos «se les va a atar».",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "procura"
+            },
+            {
+              "tipo": "esteDe",
+              "sospechoso": "LM"
+            },
+            {
+              "tipo": "oesteDe",
+              "sospechoso": "CH"
+            }
+          ]
+        },
+        {
+          "id": "BN",
+          "name": "Mons. de Bonald",
+          "role": "Arzobispo de Lyon",
+          "avatar": "👴",
+          "color": "from-stone-600 to-stone-800",
+          "clueText": "Creía que unos simples hermanos no tenían instrucción para dirigir novicios.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "arzobispado"
+            },
+            {
+              "tipo": "columnaObjeto",
+              "objeto": "3,7"
+            }
+          ]
+        },
+        {
+          "id": "FA",
+          "name": "Padre Favre",
+          "role": "Superior general de los Padres Maristas",
+          "avatar": "🧔",
+          "color": "from-teal-600 to-teal-800",
+          "clueText": "Presidió el capítulo de abril de 1862 y se sintió herido por la acogida.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "casa_general"
+            },
+            {
+              "tipo": "filaObjeto",
+              "objeto": "6,0"
+            }
+          ]
+        },
+        {
+          "id": "MJ",
+          "name": "Hermano Marie-Jubin",
+          "role": "Futuro director provincial",
+          "avatar": "✉️",
+          "color": "from-rose-600 to-rose-800",
+          "clueText": "Decía repetir lo que había oído a varios hermanos, incluso de los primeros.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "saint_genis"
+            }
+          ]
+        },
+        {
+          "id": "FR",
+          "name": "Hermano François (Gabriel Rivat)",
+          "role": "Antiguo superior general",
+          "avatar": "🧑‍🎓",
+          "color": "from-indigo-600 to-indigo-800",
+          "clueText": "Desde 1860 vivía retirado en el «gran relicario» del fundador.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "hermitage"
+            },
+            {
+              "tipo": "columnaObjeto",
+              "objeto": "6,5"
+            }
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "id": "c1",
+          "text": "En 1859, las Observaciones de un consultor romano encontraron el gobierno del Instituto «demasiado absoluto».",
+          "narrative": "",
+          "relatedSuspects": [
+            "CH"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "«No deben olvidar que solo son simples laicos», dijo el secretario de la congregación romana.",
+          "narrative": "",
+          "relatedSuspects": [
+            "BI"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "El 22 de febrero de 1858, un hermano denunció a Roma, a través del arzobispado de Lyon, cómo se habían elaborado las constituciones.",
+          "narrative": "",
+          "relatedSuspects": [
+            "MJ",
+            "BN"
+          ]
+        },
+        {
+          "id": "c4",
+          "text": "El capítulo del 22 al 25 de abril de 1862 fue presidido por el superior de los Padres Maristas.",
+          "narrative": "",
+          "relatedSuspects": [
+            "FA"
+          ]
+        },
+        {
+          "id": "c5",
+          "text": "En mayo de 1862, el superior de los hermanos fue muy mal recibido por el autor de las Observaciones.",
+          "narrative": "",
+          "relatedSuspects": [
+            "LM",
+            "CH"
+          ]
+        },
+        {
+          "id": "c6",
+          "text": "El 6 de julio el superior volvió a Francia; su asistente se quedó en Roma dos meses más.",
+          "narrative": "",
+          "relatedSuspects": [
+            "LM",
+            "EU"
+          ]
+        },
+        {
+          "id": "c7",
+          "text": "El procurador de los Padres Maristas había recibido la orden de no decir nada a los hermanos, «muy susceptibles».",
+          "narrative": "",
+          "relatedSuspects": [
+            "NI",
+            "FA"
+          ]
+        }
+      ],
+      "solution": {
+        "LM": {
+          "row": 0,
+          "col": 2
+        },
+        "CH": {
+          "row": 1,
+          "col": 4
+        },
+        "BI": {
+          "row": 2,
+          "col": 6
+        },
+        "EU": {
+          "row": 3,
+          "col": 0
+        },
+        "NI": {
+          "row": 4,
+          "col": 3
+        },
+        "BN": {
+          "row": 5,
+          "col": 7
+        },
+        "FA": {
+          "row": 6,
+          "col": 8
+        },
+        "MJ": {
+          "row": 7,
+          "col": 1
+        },
+        "FR": {
+          "row": 8,
+          "col": 5
+        }
+      }
+    }
   }
 ];

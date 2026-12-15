@@ -297,5 +297,367 @@ export const DIFICILES: RetoF[] = [
       pista('Desde 1845 el superior de los Padres Maristas había liberado a los hermanos de su dependencia.', 'Desde 1845 o superior dos Padres Maristas liberara os irmáns da súa dependencia.', 'Desde 1845 o superior dos Padres Maristas tinha libertado os irmãos da sua dependência.', 'CO'),
       pista('En septiembre de 1848, un hermano fue nombrado visitador único del Centro y del Midi.', 'En setembro de 1848, un irmán foi nomeado visitador único do Centro e do Midi.', 'Em setembro de 1848, um irmão foi nomeado visitador único do Centro e do Midi.', 'AV')
     ]
+  },
+  // ───────────────────────── 023 ─────────────────────────
+  {
+    // Lanfrey T. 1, cap. 10 («Una excepción a la tradición…» y «Unión relativa del director general con sus asistentes»).
+    id: '023-HM',
+    nivel: 'hard',
+    rasgos: ['espiritu_familia', 'amor_trabajo'],
+    nombre: ['El batán de L’Hermitage', 'O batán de L’Hermitage', 'O pisão de L’Hermitage'],
+    categoria: ['Asumir la herencia', 'Asumir a herdanza', 'Assumir a herança'],
+    fuente: ['L’Hermitage · Lanfrey T. 1, cap. 10', 'L’Hermitage · Lanfrey T. 1, cap. 10', 'L’Hermitage · Lanfrey T. 1, cap. 10'],
+    textoClave: [
+      'En una carta del 26 de mayo de 1841, el hermano Louis-Marie contó al hermano François que el padre Colin rechazaba con decisión el proyecto de un batán en L’Hermitage.',
+      'Nunha carta do 26 de maio de 1841, o irmán Louis-Marie contoulle ao irmán François que o padre Colin rexeitaba con decisión o proxecto dun batán en L’Hermitage.',
+      'Numa carta de 26 de maio de 1841, o irmão Louis-Marie contou ao irmão François que o padre Colin recusava com firmeza o projeto de um pisão em L’Hermitage.'
+    ],
+    contexto: [
+      'Tras la muerte de Champagnat, los hermanos quedaron gobernados por un director general, el hermano François, y dos asistentes, Louis-Marie y Jean-Baptiste, sin que se hubieran definido sus poderes. Por encima de ellos estaba el padre Colin, superior general de la Sociedad de María. Unos apoyaban construir un batán en L’Hermitage; otros lo desaprobaban. La casa debía 60.000 francos, su situación ante París y Roma era precaria, ese año hubo muchas salidas y el público esperaba para ver cómo irían las cosas sin el fundador.',
+      'Tras a morte de Champagnat, os irmáns quedaron gobernados por un director xeral, o irmán François, e dous asistentes, Louis-Marie e Jean-Baptiste, sen que se definisen os seus poderes. Por riba deles estaba o padre Colin, superior xeral da Sociedade de María. Uns apoiaban construír un batán en L’Hermitage; outros desaprobábano. A casa debía 60.000 francos, a súa situación ante París e Roma era precaria, ese ano houbo moitas saídas e o público agardaba para ver como irían as cousas sen o fundador.',
+      'Depois da morte de Champagnat, os irmãos ficaram governados por um diretor-geral, o irmão François, e dois assistentes, Louis-Marie e Jean-Baptiste, sem que os seus poderes estivessem definidos. Acima deles estava o padre Colin, superior-geral da Sociedade de Maria. Uns apoiavam a construção de um pisão em L’Hermitage; outros desaprovavam-na. A casa devia 60.000 francos, a sua situação perante Paris e Roma era precária, nesse ano houve muitas saídas e o público esperava para ver como correriam as coisas sem o fundador.'
+    ],
+    explicacion: [
+      'El responsable del rechazo fue el padre Colin. Ya en vida de Champagnat desconfiaba de su modo aventurado de administrar. Exigió pagar primero las deudas, reprochó que no se hubiera deliberado en consejo con los principales hermanos antes de presentarle el plano y el presupuesto, y añadió: «Están ustedes de viaje cada uno por su lado, no se entienden ni estando juntos». También pidió ser menos severos con los hermanos: «No dejarles nunca suponer que su salida les es indiferente».',
+      'O responsable do rexeitamento foi o padre Colin. Xa en vida de Champagnat desconfiaba do seu xeito aventurado de administrar. Esixiu pagar primeiro as débedas, reprochou que non se deliberase en consello cos principais irmáns antes de presentarlle o plano e o orzamento, e engadiu: «Están vostedes de viaxe cada un polo seu lado, non se entenden nin estando xuntos». Tamén pediu ser menos severos cos irmáns: «Non deixarlles nunca supoñer que a súa saída lles é indiferente».',
+      'O responsável pela recusa foi o padre Colin. Já em vida de Champagnat desconfiava do seu modo aventureiro de administrar. Exigiu pagar primeiro as dívidas, censurou que não se tivesse deliberado em conselho com os principais irmãos antes de lhe apresentarem a planta e o orçamento, e acrescentou: «Andam de viagem cada um para seu lado, não se entendem nem estando juntos». Pediu também menos severidade com os irmãos: «Nunca os deixem supor que a sua saída vos é indiferente».'
+    ],
+    intro: [
+      'Primavera de 1841. Hace menos de un año que murió el fundador. En L’Hermitage, endeudada y sin autorización legal, unos sueñan con un batán junto al río y otros temen nuevas deudas. Alguien, desde lejos, va a decidir. Reconstruye dónde estaba cada uno y descubre quién echó abajo el proyecto.',
+      'Primavera de 1841. Hai menos dun ano que morreu o fundador. En L’Hermitage, endebedada e sen autorización legal, uns soñan cun batán xunto ao río e outros temen novas débedas. Alguén, desde lonxe, vai decidir. Reconstrúe onde estaba cada quen e descobre quen botou abaixo o proxecto.',
+      'Primavera de 1841. Faz menos de um ano que o fundador morreu. Em L’Hermitage, endividada e sem autorização legal, uns sonham com um pisão junto ao rio e outros temem novas dívidas. Alguém, de longe, vai decidir. Reconstrói onde estava cada um e descobre quem deitou abaixo o projeto.'
+    ],
+    epilogo: [
+      '¡Caso resuelto! El batán no se construyó. En los años 1840-1844 el padre Colin fue clave para devolver la confianza a los hermanos y tranquilizar al público. Mientras tanto, el director general y sus asistentes aprendieron, a tientas, a repartirse el gobierno: los famosos «tres uno».',
+      'Caso resolto! O batán non se construíu. Nos anos 1840-1844 o padre Colin foi clave para devolverlles a confianza aos irmáns e tranquilizar o público. Mentres tanto, o director xeral e os seus asistentes aprenderon, ás apalpadelas, a repartir o goberno: os famosos «tres un».',
+      'Caso resolvido! O pisão não se construiu. Nos anos 1840-1844 o padre Colin foi decisivo para devolver a confiança aos irmãos e tranquilizar o público. Entretanto, o diretor-geral e os seus assistentes aprenderam, às apalpadelas, a repartir o governo: os famosos «três um».'
+    ],
+    salas: [
+      // SUPOSICIÓN HISTÓRICA: Lanfrey no dice dónde habló Colin con el hermano Louis-Marie; se sitúa en la residencia de Colin.
+      sala('residencia_colin', 'red', ['Residencia del padre Colin', 'Residencia', 'Casa del superior general de la Sociedad de María.'], ['Residencia do padre Colin', 'Residencia', 'Casa do superior xeral da Sociedade de María.'], ['Residência do padre Colin', 'Residência', 'Casa do superior-geral da Sociedade de Maria.']),
+      sala('despacho', 'purple', ['Despacho del director general', 'Despacho', 'Habitación de trabajo del hermano François en L’Hermitage.'], ['Despacho do director xeral', 'Despacho', 'Cuarto de traballo do irmán François en L’Hermitage.'], ['Gabinete do diretor-geral', 'Gabinete', 'Divisão de trabalho do irmão François em L’Hermitage.']),
+      // SUPOSICIÓN HISTÓRICA: Lanfrey no precisa dónde iría el batán; se supone junto al río, que movería la rueda.
+      sala('orillas_gier', 'blue', ['Orillas del Gier', 'Orillas', 'Donde se pensaba instalar el batán.'], ['Beiras do Gier', 'Beiras', 'Onde se pensaba instalar o batán.'], ['Margens do Gier', 'Margens', 'Onde se pensava instalar o pisão.']),
+      sala('caminos', 'orange', ['Caminos de las escuelas', 'Caminos', 'Rutas entre las casas de los hermanos.'], ['Camiños das escolas', 'Camiños', 'Rutas entre as casas dos irmáns.'], ['Caminhos das escolas', 'Caminhos', 'Estradas entre as casas dos irmãos.']),
+      sala('capilla', 'indigo', ['Capilla de L’Hermitage', 'Capilla', 'Lugar de oración de la comunidad.'], ['Capela de L’Hermitage', 'Capela', 'Lugar de oración da comunidade.'], ['Capela de L’Hermitage', 'Capela', 'Lugar de oração da comunidade.']),
+      // SUPOSICIÓN HISTÓRICA: oficina inventada para situar al padre Cholleton.
+      sala('oficina_provincial', 'stone', ['Oficina del provincial', 'Provincial', 'Donde se trataban los asuntos de los hermanos.'], ['Oficina do provincial', 'Provincial', 'Onde se trataban os asuntos dos irmáns.'], ['Gabinete do provincial', 'Provincial', 'Onde se tratavam os assuntos dos irmãos.']),
+      sala('escuela', 'teal', ['Escuela de pueblo', 'Escuela', 'Clase de un hermano maestro.'], ['Escola de aldea', 'Escola', 'Clase dun irmán mestre.'], ['Escola de aldeia', 'Escola', 'Sala de aula de um irmão professor.'])
+    ],
+    objetos: [
+      objeto('despacho', '✉️', ['Carta del 26 de mayo de 1841', 'Relato de lo que dijo el padre Colin.'], ['Carta do 26 de maio de 1841', 'Relato do que dixo o padre Colin.'], ['Carta de 26 de maio de 1841', 'Relato do que disse o padre Colin.']),
+      objeto('orillas_gier', '⚙️', ['Rueda del batán', 'Máquina para abatanar paños, aún en proyecto.'], ['Roda do batán', 'Máquina para abatanar panos, aínda en proxecto.'], ['Roda do pisão', 'Máquina para pisoar panos, ainda em projeto.']),
+      objeto('caminos', '🐴', ['Caballo', 'Montura de los superiores en sus viajes.'], ['Cabalo', 'Montura dos superiores nas súas viaxes.'], ['Cavalo', 'Montada dos superiores nas suas viagens.'])
+    ],
+    personajes: [
+      pers('LM', 'residencia_colin', 'V', '🧾', ['Hermano Louis-Marie', 'Asistente del director general', 'Escuchó al superior y lo contó todo por carta el 26 de mayo.'], ['Irmán Louis-Marie', 'Asistente do director xeral', 'Escoitou o superior e contouno todo por carta o 26 de maio.'], ['Irmão Louis-Marie', 'Assistente do diretor-geral', 'Ouviu o superior e contou tudo por carta a 26 de maio.']),
+      pers('CO', 'residencia_colin', 'M', '🧔', ['Padre Jean-Claude Colin', 'Superior general de la Sociedad de María', 'Ya en vida de Champagnat desconfiaba de su modo aventurado de administrar.'], ['Padre Jean-Claude Colin', 'Superior xeral da Sociedade de María', 'Xa en vida de Champagnat desconfiaba do seu xeito aventurado de administrar.'], ['Padre Jean-Claude Colin', 'Superior-geral da Sociedade de Maria', 'Já em vida de Champagnat desconfiava do seu modo aventureiro de administrar.']),
+      pers('FR', 'despacho', '', '🧑‍🎓', ['Hermano François (Gabriel Rivat)', 'Director general', 'Apoyaba el proyecto, aunque no tenía el empuje del fundador.'], ['Irmán François (Gabriel Rivat)', 'Director xeral', 'Apoiaba o proxecto, aínda que non tiña o empuxe do fundador.'], ['Irmão François (Gabriel Rivat)', 'Diretor-geral', 'Apoiava o projeto, embora não tivesse o arrojo do fundador.']),
+      // SUPOSICIÓN HISTÓRICA: Lanfrey no identifica a este hermano Jean-Marie ni explica sus motivos.
+      pers('JM', 'orillas_gier', '', '🧑‍🔧', ['Hermano Jean-Marie', 'Hermano de la casa', 'Veía en el batán un trabajo que ayudaría a sostener a la comunidad.'], ['Irmán Jean-Marie', 'Irmán da casa', 'Vía no batán un traballo que axudaría a soster a comunidade.'], ['Irmão Jean-Marie', 'Irmão da casa', 'Via no pisão um trabalho que ajudaria a sustentar a comunidade.']),
+      // SUPOSICIÓN HISTÓRICA: se le sitúa de viaje por la frase de Colin; su paradero en mayo de 1841 no consta.
+      pers('JB', 'caminos', '', '🚶', ['Hermano Jean-Baptiste', 'Asistente', 'Asmático y muy activo, desaprobaba el batán.'], ['Irmán Jean-Baptiste', 'Asistente', 'Asmático e moi activo, desaprobaba o batán.'], ['Irmão Jean-Baptiste', 'Assistente', 'Asmático e muito ativo, desaprovava o pisão.']),
+      pers('SY', 'capilla', '', '🙏', ['Hermano Sylvestre', 'Hermano joven', 'Tentado de hacerse presbítero, dudaba de su vocación.'], ['Irmán Sylvestre', 'Irmán novo', 'Tentado de facerse presbítero, dubidaba da súa vocación.'], ['Irmão Sylvestre', 'Irmão jovem', 'Tentado a fazer-se presbítero, duvidava da sua vocação.']),
+      // SUPOSICIÓN HISTÓRICA: la presencia del hermano Stanislas es un recurso del tablero.
+      pers('ST', 'capilla', '', '🧑‍🍳', ['Hermano Stanislas', 'Hermano de la casa', 'Fiel compañero del fundador, rezaba por la obra huérfana.'], ['Irmán Stanislas', 'Irmán da casa', 'Fiel compañeiro do fundador, rezaba pola obra orfa.'], ['Irmão Stanislas', 'Irmão da casa', 'Fiel companheiro do fundador, rezava pela obra órfã.']),
+      pers('CH', 'oficina_provincial', '', '👴', ['Padre Cholleton', 'Padre marista encargado de los hermanos', 'Cuando un hermano caía, le enseñaba enseguida la puerta.'], ['Padre Cholleton', 'Padre marista encargado dos irmáns', 'Cando un irmán caía, amosáballe axiña a porta.'], ['Padre Cholleton', 'Padre marista encarregado dos irmãos', 'Quando um irmão caía, mostrava-lhe logo a porta.']),
+      // SUPOSICIÓN HISTÓRICA: el lugar del hermano Avit en 1841 no consta en las fuentes.
+      pers('AV', 'escuela', '', '🧑‍🏫', ['Hermano Avit', 'Hermano maestro', 'Años después juzgaría que el director general no dominaba las voluntades.'], ['Irmán Avit', 'Irmán mestre', 'Anos despois xulgaría que o director xeral non dominaba as vontades.'], ['Irmão Avit', 'Irmão professor', 'Anos depois julgaria que o diretor-geral não dominava as vontades.'])
+    ],
+    pistas: [
+      pista('El proyecto del batán parecía apoyado por el director general y por el hermano Jean-Marie.', 'O proxecto do batán parecía apoiado polo director xeral e polo irmán Jean-Marie.', 'O projeto do pisão parecia apoiado pelo diretor-geral e pelo irmão Jean-Marie.', 'FR,JM'),
+      pista('Los dos asistentes, Jean-Baptiste y Louis-Marie, desaprobaban el batán.', 'Os dous asistentes, Jean-Baptiste e Louis-Marie, desaprobaban o batán.', 'Os dois assistentes, Jean-Baptiste e Louis-Marie, desaprovavam o pisão.', 'JB,LM'),
+      pista('Ese mismo año hubo muchas salidas, y un hermano pidió hacerse presbítero.', 'Ese mesmo ano houbo moitas saídas, e un irmán pediu facerse presbítero.', 'Nesse mesmo ano houve muitas saídas, e um irmão pediu para se fazer presbítero.', 'SY'),
+      pista('El superior de la Sociedad de María criticaba el rigor de quien despedía a los hermanos a la primera caída.', 'O superior da Sociedade de María criticaba o rigor de quen despedía os irmáns á primeira caída.', 'O superior da Sociedade de Maria criticava o rigor de quem despedia os irmãos à primeira queda.', 'CO,CH'),
+      pista('«Están ustedes de viaje cada uno por su lado, no se entienden ni estando juntos.»', '«Están vostedes de viaxe cada un polo seu lado, non se entenden nin estando xuntos.»', '«Andam de viagem cada um para seu lado, não se entendem nem estando juntos.»', 'CO,LM'),
+      pista('Un cronista escribiría que el director general era meticuloso y daba demasiada importancia a faltas ligeras.', 'Un cronista escribiría que o director xeral era meticuloso e lles daba demasiada importancia a faltas lixeiras.', 'Um cronista escreveria que o diretor-geral era meticuloso e dava demasiada importância a faltas ligeiras.', 'AV,FR')
+    ]
+  },
+  // ───────────────────────── 024 ─────────────────────────
+  {
+    // Lanfrey T. 1, cap. 10 («Reconocimiento legal y capítulo general» y «Tiempo de crisis: el generalato del hermano François»).
+    id: '024-HM',
+    nivel: 'hard',
+    rasgos: ['sencillez', 'espiritu_familia'],
+    nombre: ['Los relojes del capítulo', 'Os reloxos do capítulo', 'Os relógios do capítulo'],
+    categoria: ['Asumir la herencia', 'Asumir a herdanza', 'Assumir a herança'],
+    fuente: ['L’Hermitage · Lanfrey T. 1, cap. 10', 'L’Hermitage · Lanfrey T. 1, cap. 10', 'L’Hermitage · Lanfrey T. 1, cap. 10'],
+    textoClave: [
+      'En la primera sesión del capítulo general (31 de mayo-15 de junio de 1852), unos pocos capitulares impidieron que los tres superiores prohibieran los relojes e hicieran votar por aclamación el uso de las medias de tela.',
+      'Na primeira sesión do capítulo xeral (31 de maio-15 de xuño de 1852), uns poucos capitulares impediron que os tres superiores prohibisen os reloxos e fixesen votar por aclamación o uso das medias de tea.',
+      'Na primeira sessão do capítulo geral (31 de maio-15 de junho de 1852), uns poucos capitulares impediram que os três superiores proibissem os relógios e fizessem votar por aclamação o uso das meias de pano.'
+    ],
+    contexto: [
+      'Con la autorización legal de 1851, el Instituto, que casi había triplicado su personal, necesitaba una regla definitiva. Los superiores llevaban seis años trabajando en ella. Para el capítulo prepararon una lista de 68 elegibles que favorecía a los antiguos y a los directores, y muchos hermanos lo criticaron. En las sesiones, dos capitulares declararon que votarían todo lo que propusiera el régimen y dos tercios no se atrevían a tomar la palabra. Hubo sesiones movidas y quejas anónimas.',
+      'Coa autorización legal de 1851, o Instituto, que case triplicara o seu persoal, necesitaba unha regra definitiva. Os superiores levaban seis anos traballando nela. Para o capítulo prepararon unha lista de 68 elixibles que favorecía os antigos e os directores, e moitos irmáns criticárono. Nas sesións, dous capitulares declararon que votarían todo o que propuxese o réxime e dous terzos non se atrevían a tomar a palabra. Houbo sesións axitadas e queixas anónimas.',
+      'Com a autorização legal de 1851, o Instituto, que tinha quase triplicado o seu pessoal, precisava de uma regra definitiva. Os superiores trabalhavam nela havia seis anos. Para o capítulo prepararam uma lista de 68 elegíveis que favorecia os antigos e os diretores, e muitos irmãos criticaram-na. Nas sessões, dois capitulares declararam que votariam tudo o que o regime propusesse e dois terços não se atreviam a tomar a palavra. Houve sessões agitadas e queixas anónimas.'
+    ],
+    explicacion: [
+      'El responsable fue el hermano Avit, secretario del capítulo. En sus Anales presume de haber sido uno de los capaces de hacer oposición que impidieron a los tres superiores prohibir los relojes y votar las medias de tela por aclamación. Hablaba según su conciencia, sin preocuparse de adulaciones, y algunos lo contaban, sin razón, entre los «rojos».',
+      'O responsable foi o irmán Avit, secretario do capítulo. Nos seus Anais presume de ser un dos capaces de facer oposición que impediron aos tres superiores prohibir os reloxos e votar as medias de tea por aclamación. Falaba segundo a súa conciencia, sen preocuparse de adulacións, e algúns contábano, sen razón, entre os «vermellos».',
+      'O responsável foi o irmão Avit, secretário do capítulo. Nos seus Anais gaba-se de ter sido um dos capazes de fazer oposição que impediram os três superiores de proibir os relógios e de votar as meias de pano por aclamação. Falava segundo a sua consciência, sem se preocupar com lisonjas, e alguns contavam-no, sem razão, entre os «vermelhos».'
+    ],
+    intro: [
+      'Verano de 1852. Por primera vez, los hermanos se reúnen en capítulo general para darse una regla. Los superiores quieren orden y uniformidad; algunos capitulares, en cambio, se atreven a hablar. Alguien ha frenado dos propuestas del régimen. Descubre dónde estaba cada uno y quién salvó los relojes.',
+      'Verán de 1852. Por primeira vez, os irmáns xúntanse en capítulo xeral para darse unha regra. Os superiores queren orde e uniformidade; algúns capitulares, en cambio, atrévense a falar. Alguén freou dúas propostas do réxime. Descobre onde estaba cada quen e quen salvou os reloxos.',
+      'Verão de 1852. Pela primeira vez, os irmãos reúnem-se em capítulo geral para se darem uma regra. Os superiores querem ordem e uniformidade; alguns capitulares, pelo contrário, atrevem-se a falar. Alguém travou duas propostas do regime. Descobre onde estava cada um e quem salvou os relógios.'
+    ],
+    epilogo: [
+      '¡Caso resuelto! El capítulo terminó en 1854 con unas Reglas de gobierno y un nuevo voto de estabilidad. Cuando Avit se levantó para emitirlo en 1856, «se produjo un rumor de sorpresa casi general». Aquellos debates afectaron mucho al hermano François, cuya salud empeoró.',
+      'Caso resolto! O capítulo rematou en 1854 cunhas Regras de goberno e un novo voto de estabilidade. Cando Avit se ergueu para emitilo en 1856, «produciuse un rumor de sorpresa case xeral». Aqueles debates afectaron moito o irmán François, cuxa saúde empeorou.',
+      'Caso resolvido! O capítulo terminou em 1854 com umas Regras de governo e um novo voto de estabilidade. Quando Avit se levantou para o emitir em 1856, «produziu-se um murmúrio de surpresa quase geral». Aqueles debates afetaram muito o irmão François, cuja saúde piorou.'
+    ],
+    salas: [
+      // SUPOSICIÓN HISTÓRICA: la distribución de los personajes por las estancias es un recurso del tablero.
+      sala('sala_capitular', 'red', ['Sala capitular', 'Sala capitular', 'Donde debatían los miembros del capítulo general.'], ['Sala capitular', 'Sala capitular', 'Onde debatían os membros do capítulo xeral.'], ['Sala capitular', 'Sala capitular', 'Onde debatiam os membros do capítulo geral.']),
+      sala('sala_regimen', 'purple', ['Sala del régimen', 'Régimen', 'Donde se reunían los superiores.'], ['Sala do réxime', 'Réxime', 'Onde se reunían os superiores.'], ['Sala do regime', 'Regime', 'Onde se reuniam os superiores.']),
+      sala('capilla', 'indigo', ['Capilla de L’Hermitage', 'Capilla', 'Lugar de oración de la comunidad.'], ['Capela de L’Hermitage', 'Capela', 'Lugar de oración da comunidade.'], ['Capela de L’Hermitage', 'Capela', 'Lugar de oração da comunidade.']),
+      sala('archivo', 'stone', ['Archivo de L’Hermitage', 'Archivo', 'Papeles y escritos del fundador.'], ['Arquivo de L’Hermitage', 'Arquivo', 'Papeis e escritos do fundador.'], ['Arquivo de L’Hermitage', 'Arquivo', 'Papéis e escritos do fundador.']),
+      sala('la_valla', 'amber', ['Casa de La Valla', 'La Valla', 'Primera casa de los hermanos.'], ['Casa de La Valla', 'La Valla', 'Primeira casa dos irmáns.'], ['Casa de La Valla', 'La Valla', 'Primeira casa dos irmãos.']),
+      // SUPOSICIÓN HISTÓRICA: Lanfrey no dice desde dónde escribió el padre Lagniet.
+      sala('casa_padres', 'blue', ['Casa de los Padres Maristas', 'Casa SM', 'Residencia de un padre consultado por los superiores.'], ['Casa dos Padres Maristas', 'Casa SM', 'Residencia dun padre consultado polos superiores.'], ['Casa dos Padres Maristas', 'Casa SM', 'Residência de um padre consultado pelos superiores.']),
+      sala('refectorio', 'teal', ['Refectorio', 'Refectorio', 'Comedor de los capitulares.'], ['Refectorio', 'Refectorio', 'Comedor dos capitulares.'], ['Refeitório', 'Refeitório', 'Sala de jantar dos capitulares.'])
+    ],
+    objetos: [
+      objeto('sala_capitular', '⌚', ['Reloj de bolsillo', 'Los superiores querían prohibir su uso.'], ['Reloxo de peto', 'Os superiores querían prohibir o seu uso.'], ['Relógio de bolso', 'Os superiores queriam proibir o seu uso.']),
+      objeto('archivo', '📜', ['Escrito del fundador', 'Hoja que hablaba del voto de estabilidad.'], ['Escrito do fundador', 'Folla que falaba do voto de estabilidade.'], ['Escrito do fundador', 'Folha que falava do voto de estabilidade.']),
+      objeto('casa_padres', '✉️', ['Carta del 14 de abril de 1852', 'Observaciones severas sobre el proyecto de regla.'], ['Carta do 14 de abril de 1852', 'Observacións severas sobre o proxecto de regra.'], ['Carta de 14 de abril de 1852', 'Observações severas sobre o projeto de regra.']),
+      objeto('refectorio', '🧦', ['Medias de tela', 'Prenda que se quería imponer por aclamación.'], ['Medias de tea', 'Peza que se quería impor por aclamación.'], ['Meias de pano', 'Peça que se queria impor por aclamação.'])
+    ],
+    personajes: [
+      pers('FR', 'sala_capitular', 'V', '🧑‍🎓', ['Hermano François (Gabriel Rivat)', 'Superior general', 'Presidía los debates, cada vez más afectado por sus dolores de cabeza.'], ['Irmán François (Gabriel Rivat)', 'Superior xeral', 'Presidía os debates, cada vez máis afectado polas súas dores de cabeza.'], ['Irmão François (Gabriel Rivat)', 'Superior-geral', 'Presidia aos debates, cada vez mais afetado pelas suas dores de cabeça.']),
+      pers('AV', 'sala_capitular', 'M', '✍️', ['Hermano Avit', 'Secretario del capítulo', 'Hablaba según su conciencia, sin preocuparse de adulaciones.'], ['Irmán Avit', 'Secretario do capítulo', 'Falaba segundo a súa conciencia, sen preocuparse de adulacións.'], ['Irmão Avit', 'Secretário do capítulo', 'Falava segundo a sua consciência, sem se preocupar com lisonjas.']),
+      pers('LM', 'sala_regimen', '', '🧾', ['Hermano Louis-Marie', 'Asistente', 'Controlaba de cerca los informes de las sesiones.'], ['Irmán Louis-Marie', 'Asistente', 'Controlaba de preto os informes das sesións.'], ['Irmão Louis-Marie', 'Assistente', 'Controlava de perto os relatórios das sessões.']),
+      pers('JB', 'sala_regimen', '', '📘', ['Hermano Jean-Baptiste', 'Asistente', 'Llevaba seis años trabajando con los otros superiores en la regla.'], ['Irmán Jean-Baptiste', 'Asistente', 'Levaba seis anos traballando cos outros superiores na regra.'], ['Irmão Jean-Baptiste', 'Assistente', 'Trabalhava havia seis anos com os outros superiores na regra.']),
+      pers('CO', 'capilla', '', '🧔', ['Padre Jean-Claude Colin', 'Superior general de los Padres Maristas', 'El 4 de junio dijo a los hermanos que Dios quería que tuvieran su propio superior.'], ['Padre Jean-Claude Colin', 'Superior xeral dos Padres Maristas', 'O 4 de xuño díxolles aos irmáns que Deus quería que tivesen o seu propio superior.'], ['Padre Jean-Claude Colin', 'Superior-geral dos Padres Maristas', 'A 4 de junho disse aos irmãos que Deus queria que tivessem o seu próprio superior.']),
+      pers('SY', 'archivo', '', '🙏', ['Hermano Sylvestre', 'Hermano antiguo', 'Nunca había oído al fundador hablar del voto de estabilidad.'], ['Irmán Sylvestre', 'Irmán antigo', 'Nunca oíra o fundador falar do voto de estabilidade.'], ['Irmão Sylvestre', 'Irmão antigo', 'Nunca tinha ouvido o fundador falar do voto de estabilidade.']),
+      pers('DV', 'la_valla', '', '😠', ['Director de la primera casa', 'Hermano director', 'Hacía campaña contra los superiores y acabó dejando la congregación.'], ['Director da primeira casa', 'Irmán director', 'Facía campaña contra os superiores e acabou deixando a congregación.'], ['Diretor da primeira casa', 'Irmão diretor', 'Fazia campanha contra os superiores e acabou por deixar a congregação.']),
+      pers('LA', 'casa_padres', '', '🧑‍🦳', ['Padre Lagniet', 'Padre consultado', 'Juzgaba las reglas propuestas demasiado minuciosas.'], ['Padre Lagniet', 'Padre consultado', 'Xulgaba as regras propostas demasiado minuciosas.'], ['Padre Lagniet', 'Padre consultado', 'Julgava as regras propostas demasiado minuciosas.']),
+      pers('HN', 'refectorio', '', '🧑', ['Hermano del Nord', 'Capitular', 'Reprochaba que los profesos no pudieran elegir a quienes gozaban de su confianza.'], ['Irmán do Nord', 'Capitular', 'Reprochaba que os profesos non puidesen elixir a quen gozaba da súa confianza.'], ['Irmão do Nord', 'Capitular', 'Censurava que os professos não pudessem eleger quem gozava da sua confiança.'])
+    ],
+    pistas: [
+      pista('Un capitular del Nord, «de los más capaces de la época», criticó el modo de elegir a los miembros del capítulo.', 'Un capitular do Nord, «dos máis capaces da época», criticou o xeito de elixir os membros do capítulo.', 'Um capitular do Nord, «dos mais capazes da época», criticou o modo de eleger os membros do capítulo.', 'HN'),
+      pista('El 14 de abril de 1852, un padre consultado respondió con observaciones severas al proyecto de regla.', 'O 14 de abril de 1852, un padre consultado respondeu con observacións severas ao proxecto de regra.', 'A 14 de abril de 1852, um padre consultado respondeu com observações severas ao projeto de regra.', 'LA'),
+      pista('El 4 de junio, el superior de los Padres Maristas pronunció ante el capítulo un verdadero testamento espiritual.', 'O 4 de xuño, o superior dos Padres Maristas pronunciou ante o capítulo un verdadeiro testamento espiritual.', 'A 4 de junho, o superior dos Padres Maristas pronunciou perante o capítulo um verdadeiro testamento espiritual.', 'CO'),
+      pista('Una carta pública del superior general, leída ante el capítulo, condenó duramente al director de La Valla.', 'Unha carta pública do superior xeral, lida ante o capítulo, condenou duramente o director de La Valla.', 'Uma carta pública do superior-geral, lida perante o capítulo, condenou duramente o diretor de La Valla.', 'FR,DV'),
+      pista('Los informes de las sesiones no recogen nada de esto: un asistente los controlaba de cerca.', 'Os informes das sesións non recollen nada disto: un asistente controlábaos de preto.', 'Os relatórios das sessões não registam nada disto: um assistente controlava-os de perto.', 'LM'),
+      pista('Ante cada capitular se hizo circular un escrito de puño y letra de Champagnat sobre el voto de estabilidad.', 'Ante cada capitular fíxose circular un escrito da man de Champagnat sobre o voto de estabilidade.', 'Perante cada capitular fez-se circular um escrito do punho de Champagnat sobre o voto de estabilidade.', 'SY,JB')
+    ]
+  },
+  // ───────────────────────── 025 ─────────────────────────
+  {
+    // Lanfrey T. 1, cap. 10 («El hermano Louis-Marie y la construcción de Saint-Genis-Laval»).
+    id: '025-HM',
+    nivel: 'hard',
+    rasgos: ['amor_trabajo', 'espiritu_familia'],
+    nombre: ['La nueva casa madre', 'A nova casa nai', 'A nova casa-mãe'],
+    categoria: ['Asumir la herencia', 'Asumir a herdanza', 'Assumir a herança'],
+    fuente: ['Saint-Genis-Laval · Lanfrey T. 1, cap. 10', 'Saint-Genis-Laval · Lanfrey T. 1, cap. 10', 'Saint-Genis-Laval · Lanfrey T. 1, cap. 10'],
+    textoClave: [
+      'En 1853, el párroco de Saint-Genis-Laval sacó a los superiores de su indecisión: se ofreció como intermediario y, el 1 de julio, los hermanos compraron la propiedad del Montet por 230.000 francos.',
+      'En 1853, o párroco de Saint-Genis-Laval sacou os superiores da súa indecisión: ofreceuse como intermediario e, o 1 de xullo, os irmáns compraron a propiedade do Montet por 230.000 francos.',
+      'Em 1853, o pároco de Saint-Genis-Laval tirou os superiores da sua indecisão: ofereceu-se como intermediário e, a 1 de julho, os irmãos compraram a propriedade do Montet por 230.000 francos.'
+    ],
+    contexto: [
+      'L’Hermitage, demasiado apartada y demasiado pequeña, ya no bastaba para un Instituto en pleno crecimiento. El hermano Louis-Marie, primer asistente, que había vivido poco tiempo allí con Champagnat, quería una casa madre en un lugar mucho más estratégico, cerca de Lyon. El párroco de Saint-Genis-Laval llegó para negociar la apertura de una escuela primaria y propuso servir de intermediario para comprar una hermosa propiedad de casi 12 hectáreas.',
+      'L’Hermitage, demasiado apartada e demasiado pequena, xa non abondaba para un Instituto en pleno crecemento. O irmán Louis-Marie, primeiro asistente, que vivira pouco tempo alí con Champagnat, quería unha casa nai nun lugar moito máis estratéxico, preto de Lyon. O párroco de Saint-Genis-Laval chegou para negociar a apertura dunha escola primaria e propuxo servir de intermediario para mercar unha fermosa propiedade de case 12 hectáreas.',
+      'L’Hermitage, demasiado afastada e demasiado pequena, já não bastava para um Instituto em pleno crescimento. O irmão Louis-Marie, primeiro assistente, que tinha vivido pouco tempo ali com Champagnat, queria uma casa-mãe num lugar muito mais estratégico, perto de Lyon. O pároco de Saint-Genis-Laval chegou para negociar a abertura de uma escola primária e propôs servir de intermediário para a compra de uma bela propriedade de quase 12 hectares.'
+    ],
+    explicacion: [
+      'El responsable de la compra fue el párroco de Saint-Genis-Laval: vino a pedir una escuela y acabó desbloqueando la decisión de los superiores. De 1854 a 1858, bajo las órdenes del hermano Louis-Marie, se levantó un vasto edificio, y en agosto-septiembre de 1858 la comunidad de L’Hermitage se trasladó allí.',
+      'O responsable da compra foi o párroco de Saint-Genis-Laval: veu pedir unha escola e acabou desbloqueando a decisión dos superiores. De 1854 a 1858, ás ordes do irmán Louis-Marie, ergueuse un vasto edificio, e en agosto-setembro de 1858 a comunidade de L’Hermitage trasladouse alí.',
+      'O responsável pela compra foi o pároco de Saint-Genis-Laval: veio pedir uma escola e acabou por desbloquear a decisão dos superiores. De 1854 a 1858, sob as ordens do irmão Louis-Marie, ergueu-se um vasto edifício, e em agosto-setembro de 1858 a comunidade de L’Hermitage mudou-se para lá.'
+    ],
+    intro: [
+      'Año 1853. Los hermanos no dejan de crecer y la vieja casa del valle del Gier se ha quedado pequeña. Los superiores dudan: ¿dónde construir la nueva casa madre? Un visitante inesperado va a inclinar la balanza. Descubre dónde estaba cada uno y quién abrió la puerta de Saint-Genis-Laval.',
+      'Ano 1853. Os irmáns non deixan de medrar e a vella casa do val do Gier quedou pequena. Os superiores dubidan: onde construír a nova casa nai? Un visitante inesperado vai inclinar a balanza. Descobre onde estaba cada quen e quen abriu a porta de Saint-Genis-Laval.',
+      'Ano de 1853. Os irmãos não param de crescer e a velha casa do vale do Gier ficou pequena. Os superiores hesitam: onde construir a nova casa-mãe? Um visitante inesperado vai fazer pender a balança. Descobre onde estava cada um e quem abriu a porta de Saint-Genis-Laval.'
+    ],
+    epilogo: [
+      '¡Caso resuelto! En la asamblea del 18 al 20 de julio de 1860, el hermano François cedió la administración del Instituto al hermano Louis-Marie y se retiró a L’Hermitage, «el gran relicario del padre Champagnat». Desde entonces, la congregación tuvo un valle inspirado distinto de su centro de mando.',
+      'Caso resolto! Na asemblea do 18 ao 20 de xullo de 1860, o irmán François cedeu a administración do Instituto ao irmán Louis-Marie e retirouse a L’Hermitage, «o gran relicario do padre Champagnat». Desde entón, a congregación tivo un val inspirado distinto do seu centro de mando.',
+      'Caso resolvido! Na assembleia de 18 a 20 de julho de 1860, o irmão François cedeu a administração do Instituto ao irmão Louis-Marie e retirou-se para L’Hermitage, «o grande relicário do padre Champagnat». Desde então, a congregação passou a ter um vale inspirado distinto do seu centro de comando.'
+    ],
+    salas: [
+      // SUPOSICIÓN HISTÓRICA: Lanfrey no dice con quién trató el párroco; se le hace hablar con el hermano Louis-Marie en la finca.
+      sala('montet', 'red', ['Propiedad del Montet', 'Montet', 'Finca de casi 12 hectáreas en Saint-Genis-Laval.'], ['Propiedade do Montet', 'Montet', 'Leira de case 12 hectáreas en Saint-Genis-Laval.'], ['Propriedade do Montet', 'Montet', 'Quinta de quase 12 hectares em Saint-Genis-Laval.']),
+      sala('obras', 'amber', ['Obras de la nueva casa', 'Obras', 'Vasto edificio levantado de 1854 a 1858.'], ['Obras da nova casa', 'Obras', 'Vasto edificio erguido de 1854 a 1858.'], ['Obras da nova casa', 'Obras', 'Vasto edifício construído de 1854 a 1858.']),
+      sala('hermitage', 'purple', ['Casa de L’Hermitage', 'L’Hermitage', 'Antigua casa madre en un valle solitario.'], ['Casa de L’Hermitage', 'L’Hermitage', 'Antiga casa nai nun val solitario.'], ['Casa de L’Hermitage', 'L’Hermitage', 'Antiga casa-mãe num vale solitário.']),
+      // SUPOSICIÓN HISTÓRICA: el lugar donde escribía el hermano Jean-Baptiste no consta.
+      sala('escritorio', 'stone', ['Escritorio del asistente', 'Escritorio', 'Mesa donde se redactaban los libros del Instituto.'], ['Escritorio do asistente', 'Escritorio', 'Mesa onde se redactaban os libros do Instituto.'], ['Escritório do assistente', 'Escritório', 'Mesa onde se redigiam os livros do Instituto.']),
+      sala('nord', 'blue', ['Provincia del Nord', 'Nord', 'Pequeña provincia del norte de Francia.'], ['Provincia do Nord', 'Nord', 'Pequena provincia do norte de Francia.'], ['Província do Nord', 'Nord', 'Pequena província do norte de França.']),
+      sala('caminos', 'orange', ['Caminos de las visitas', 'Caminos', 'Rutas entre las casas del Centro y del Midi.'], ['Camiños das visitas', 'Camiños', 'Rutas entre as casas do Centro e do Midi.'], ['Caminhos das visitas', 'Caminhos', 'Estradas entre as casas do Centro e do Midi.'])
+    ],
+    objetos: [
+      objeto('escritorio', '📘', ['Manuscrito de la Vida', 'Biografía del fundador escrita en 1854-1856.'], ['Manuscrito da Vida', 'Biografía do fundador escrita en 1854-1856.'], ['Manuscrito da Vida', 'Biografia do fundador escrita em 1854-1856.']),
+      objeto('caminos', '🐴', ['Caballo', 'Montura del visitador.'], ['Cabalo', 'Montura do visitador.'], ['Cavalo', 'Montada do visitador.']),
+      objeto('nord', '🗺️', ['Mapa de las escuelas', 'Casas de la provincia del norte.'], ['Mapa das escolas', 'Casas da provincia do norte.'], ['Mapa das escolas', 'Casas da província do norte.'])
+    ],
+    personajes: [
+      pers('LM', 'montet', 'V', '🧾', ['Hermano Louis-Marie', 'Primer asistente', 'Quería una casa madre bien situada para una congregación en pleno crecimiento.'], ['Irmán Louis-Marie', 'Primeiro asistente', 'Quería unha casa nai ben situada para unha congregación en pleno crecemento.'], ['Irmão Louis-Marie', 'Primeiro assistente', 'Queria uma casa-mãe bem situada para uma congregação em pleno crescimento.']),
+      pers('PA', 'montet', 'M', '⛪', ['Párroco de Saint-Genis-Laval', 'Cura del pueblo', 'Vino a negociar una escuela primaria y se ofreció como intermediario.'], ['Párroco de Saint-Genis-Laval', 'Cura da vila', 'Veu negociar unha escola primaria e ofreceuse como intermediario.'], ['Pároco de Saint-Genis-Laval', 'Padre da terra', 'Veio negociar uma escola primária e ofereceu-se como intermediário.']),
+      pers('FR', 'hermitage', '', '🧑‍🎓', ['Hermano François (Gabriel Rivat)', 'Superior general', 'La grandeza del nuevo edificio le planteaba un problema.'], ['Irmán François (Gabriel Rivat)', 'Superior xeral', 'A grandeza do novo edificio supoñíalle un problema.'], ['Irmão François (Gabriel Rivat)', 'Superior-geral', 'A grandeza do novo edifício colocava-lhe um problema.']),
+      pers('SY', 'hermitage', '', '🙏', ['Hermano Sylvestre', 'Hermano memorialista', 'Veía la antigua casa como una ciudad santa en un lugar solitario.'], ['Irmán Sylvestre', 'Irmán memorialista', 'Vía a antiga casa como unha cidade santa nun lugar solitario.'], ['Irmão Sylvestre', 'Irmão memorialista', 'Via a antiga casa como uma cidade santa num lugar solitário.']),
+      pers('JB', 'escritorio', '', '✒️', ['Hermano Jean-Baptiste', 'Asistente para el Midi', 'Entre 1854 y 1856 redactaba la biografía del fundador.'], ['Irmán Jean-Baptiste', 'Asistente para o Midi', 'Entre 1854 e 1856 redactaba a biografía do fundador.'], ['Irmão Jean-Baptiste', 'Assistente para o Midi', 'Entre 1854 e 1856 redigia a biografia do fundador.']),
+      pers('PS', 'nord', '', '🧑‍💼', ['Hermano Pascal', 'Nuevo asistente', 'Dirigía la pequeña provincia del norte de Francia.'], ['Irmán Pascal', 'Novo asistente', 'Dirixía a pequena provincia do norte de Francia.'], ['Irmão Pascal', 'Novo assistente', 'Dirigia a pequena província do norte de França.']),
+      pers('AV', 'caminos', '', '🚶', ['Hermano Avit', 'Visitador', 'Siempre cáustico, no tenía ninguna prisa por ver la nueva construcción.'], ['Irmán Avit', 'Visitador', 'Sempre cáustico, non tiña ningunha présa por ver a nova construción.'], ['Irmão Avit', 'Visitador', 'Sempre cáustico, não tinha pressa nenhuma de ver a nova construção.']),
+      // SUPOSICIÓN HISTÓRICA: personaje anónimo que representa a quienes levantaron el edificio.
+      pers('CT', 'obras', '', '👷', ['Contratista', 'Constructor', 'Levantaba el edificio bajo las órdenes del primer asistente.'], ['Contratista', 'Construtor', 'Erguía o edificio ás ordes do primeiro asistente.'], ['Empreiteiro', 'Construtor', 'Erguia o edifício sob as ordens do primeiro assistente.']),
+      // SUPOSICIÓN HISTÓRICA: personaje anónimo que representa a los hermanos que corrían a ver la casa.
+      pers('HV', 'obras', '', '🧑', ['Hermano curioso', 'Hermano joven', 'Como la mayoría, se apresuró a ir a ver el nuevo edificio.'], ['Irmán curioso', 'Irmán novo', 'Coma a maioría, apresurouse a ir ver o novo edificio.'], ['Irmão curioso', 'Irmão jovem', 'Como a maioria, apressou-se a ir ver o novo edifício.'])
+    ],
+    pistas: [
+      pista('En 1853, un párroco llegó a negociar la apertura de una escuela primaria.', 'En 1853, un párroco chegou para negociar a apertura dunha escola primaria.', 'Em 1853, um pároco chegou para negociar a abertura de uma escola primária.', 'PA'),
+      pista('El 1 de julio de 1853 los hermanos compraron la propiedad por 230.000 francos.', 'O 1 de xullo de 1853 os irmáns compraron a propiedade por 230.000 francos.', 'A 1 de julho de 1853 os irmãos compraram a propriedade por 230.000 francos.', 'LM,PA'),
+      pista('«Es muy natural que a la vaca le guste su ternero», diría el superior general del primer asistente.', '«É moi natural que á vaca lle guste o seu becerro», diría o superior xeral do primeiro asistente.', '«É muito natural que a vaca goste do seu vitelo», diria o superior-geral do primeiro assistente.', 'FR,LM'),
+      pista('«Alguien se mostró fácil para autorizarlo», escribió el visitador sobre las visitas a la nueva construcción.', '«Alguén se amosou fácil para autorizalo», escribiu o visitador sobre as visitas á nova construción.', '«Alguém se mostrou fácil em autorizá-lo», escreveu o visitador sobre as visitas à nova construção.', 'AV,HV'),
+      pista('Desde 1852, un asistente gobernaba el Midi y redactaba los libros del Instituto; otro, nuevo, dirigía el Nord.', 'Desde 1852, un asistente gobernaba o Midi e redactaba os libros do Instituto; outro, novo, dirixía o Nord.', 'Desde 1852, um assistente governava o Midi e redigia os livros do Instituto; outro, novo, dirigia o Nord.', 'JB,PS'),
+      pista('Un memorialista describía la vieja casa del Gier como una «ciudad santa».', 'Un memorialista describía a vella casa do Gier como unha «cidade santa».', 'Um memorialista descrevia a velha casa do Gier como uma «cidade santa».', 'SY')
+    ]
+  },
+  // ───────────────────────── 026 ─────────────────────────
+  {
+    // Lanfrey T. 1, cap. 11 («De la enseñanza de Champagnat a la Vida del Fundador» y «El hermano Jean-Baptiste»).
+    id: '026-HM',
+    nivel: 'hard',
+    rasgos: ['presencia', 'espiritu_familia'],
+    nombre: ['La memoria del fundador', 'A memoria do fundador', 'A memória do fundador'],
+    categoria: ['Elaboración de la doctrina', 'Elaboración da doutrina', 'Elaboração da doutrina'],
+    fuente: ['L’Hermitage · Lanfrey T. 1, cap. 11', 'L’Hermitage · Lanfrey T. 1, cap. 11', 'L’Hermitage · Lanfrey T. 1, cap. 11'],
+    textoClave: [
+      'Según el hermano Jean-Baptiste, su trabajo de biógrafo empezó con la visita del padre Maîtrepierre a L’Hermitage, dieciocho meses después de la muerte del fundador, para pedir en nombre del padre Colin que se recogieran notas sobre Champagnat.',
+      'Segundo o irmán Jean-Baptiste, o seu traballo de biógrafo comezou coa visita do padre Maîtrepierre a L’Hermitage, dezaoito meses despois da morte do fundador, para pedir en nome do padre Colin que se recollesen notas sobre Champagnat.',
+      'Segundo o irmão Jean-Baptiste, o seu trabalho de biógrafo começou com a visita do padre Maîtrepierre a L’Hermitage, dezoito meses depois da morte do fundador, para pedir em nome do padre Colin que se recolhessem notas sobre Champagnat.'
+    ],
+    contexto: [
+      'Desde la muerte de Champagnat, el 6 de junio de 1840, los hermanos querían conservar su memoria. La circular del 10 de agosto de 1841 pidió enviar a la casa madre recuerdos, cartas, instrucciones y sentencias del fundador. El hermano François, director general y uno de sus primeros discípulos, no quiso encargarse de escribir la biografía por sus muchas ocupaciones y sus dolores de cabeza. La Vida apareció en 1856, «por uno de sus primeros discípulos», escrita sobre todo con testimonios de hermanos: hasta 105.',
+      'Desde a morte de Champagnat, o 6 de xuño de 1840, os irmáns querían conservar a súa memoria. A circular do 10 de agosto de 1841 pediu enviar á casa nai lembranzas, cartas, instrucións e sentenzas do fundador. O irmán François, director xeral e un dos seus primeiros discípulos, non quixo encargarse de escribir a biografía polas súas moitas ocupacións e as súas dores de cabeza. A Vida apareceu en 1856, «por un dos seus primeiros discípulos», escrita sobre todo con testemuños de irmáns: ata 105.',
+      'Desde a morte de Champagnat, a 6 de junho de 1840, os irmãos queriam conservar a sua memória. A circular de 10 de agosto de 1841 pediu que se enviassem para a casa-mãe recordações, cartas, instruções e sentenças do fundador. O irmão François, diretor-geral e um dos seus primeiros discípulos, não quis encarregar-se de escrever a biografia por causa das suas muitas ocupações e das suas dores de cabeça. A Vida saiu em 1856, «por um dos seus primeiros discípulos», escrita sobretudo com testemunhos de irmãos: até 105.'
+    ],
+    explicacion: [
+      'El responsable del encargo fue el padre Maîtrepierre: con su visita, en nombre del padre Colin, el hermano Jean-Baptiste se puso a la obra. Lanfrey advierte que este relato no encaja del todo con otros documentos, porque el hermano François ya había empezado a reunir recuerdos desde 1840. La Vida, redactada en 1854-1856, es más obra de un grupo de discípulos que de un solo autor.',
+      'O responsable do encargo foi o padre Maîtrepierre: coa súa visita, en nome do padre Colin, o irmán Jean-Baptiste púxose á obra. Lanfrey advirte que este relato non encaixa de todo con outros documentos, porque o irmán François xa comezara a xuntar lembranzas desde 1840. A Vida, redactada en 1854-1856, é máis obra dun grupo de discípulos ca dun só autor.',
+      'O responsável pela encomenda foi o padre Maîtrepierre: com a sua visita, em nome do padre Colin, o irmão Jean-Baptiste deitou mãos à obra. Lanfrey adverte que este relato não encaixa de todo com outros documentos, porque o irmão François já tinha começado a reunir recordações desde 1840. A Vida, redigida em 1854-1856, é mais obra de um grupo de discípulos do que de um só autor.'
+    ],
+    intro: [
+      'Invierno de 1841-1842. El fundador ha muerto y sus recuerdos están dispersos en cartas, cuadernos y memorias de hermanos. Alguien llega a L’Hermitage con un encargo que dará origen a la Vida del padre Champagnat. Descubre dónde estaba cada uno y quién puso en marcha la biografía.',
+      'Inverno de 1841-1842. O fundador morreu e as súas lembranzas están espalladas en cartas, cadernos e memorias de irmáns. Alguén chega a L’Hermitage cun encargo que dará orixe á Vida do padre Champagnat. Descobre onde estaba cada quen e quen puxo en marcha a biografía.',
+      'Inverno de 1841-1842. O fundador morreu e as suas recordações estão dispersas em cartas, cadernos e memórias de irmãos. Alguém chega a L’Hermitage com uma encomenda que dará origem à Vida do padre Champagnat. Descobre onde estava cada um e quem pôs em marcha a biografia.'
+    ],
+    epilogo: [
+      '¡Caso resuelto! Desde 1886, la Vida fue la base de la biografía canónica para la beatificación, pese a las críticas del Sr. Bedoin, párroco de La Valla. Hay que leerla «con simpatía y circunspección»: es el reflejo de la enseñanza del fundador y de la tradición recogida por sus hermanos.',
+      'Caso resolto! Desde 1886, a Vida foi a base da biografía canónica para a beatificación, malia as críticas do Sr. Bedoin, párroco de La Valla. Hai que lela «con simpatía e circunspección»: é o reflexo do ensino do fundador e da tradición recollida polos seus irmáns.',
+      'Caso resolvido! Desde 1886, a Vida foi a base da biografia canónica para a beatificação, apesar das críticas do Sr. Bedoin, pároco de La Valla. É preciso lê-la «com simpatia e circunspeção»: é o reflexo do ensino do fundador e da tradição recolhida pelos seus irmãos.'
+    ],
+    salas: [
+      // SUPOSICIÓN HISTÓRICA: Lanfrey no dice a quién habló Maîtrepierre; se le sitúa con el hermano Jean-Baptiste.
+      sala('celda', 'red', ['Celda del hermano Jean-Baptiste', 'Celda', 'Mesa de trabajo del futuro biógrafo.'], ['Cela do irmán Jean-Baptiste', 'Cela', 'Mesa de traballo do futuro biógrafo.'], ['Cela do irmão Jean-Baptiste', 'Cela', 'Mesa de trabalho do futuro biógrafo.']),
+      sala('despacho', 'purple', ['Despacho del director general', 'Despacho', 'Habitación de trabajo del hermano François.'], ['Despacho do director xeral', 'Despacho', 'Cuarto de traballo do irmán François.'], ['Gabinete do diretor-geral', 'Gabinete', 'Divisão de trabalho do irmão François.']),
+      sala('residencia_colin', 'blue', ['Residencia del padre Colin', 'Residencia', 'Casa del superior general de la Sociedad de María.'], ['Residencia do padre Colin', 'Residencia', 'Casa do superior xeral da Sociedade de María.'], ['Residência do padre Colin', 'Residência', 'Casa do superior-geral da Sociedade de Maria.']),
+      sala('hospederia', 'amber', ['Hospedería de L’Hermitage', 'Hospedería', 'Cuarto para los visitantes de la casa.'], ['Hospedaría de L’Hermitage', 'Hospedaría', 'Cuarto para os visitantes da casa.'], ['Hospedaria de L’Hermitage', 'Hospedaria', 'Quarto para os visitantes da casa.']),
+      sala('huerto', 'emerald', ['Huerto de L’Hermitage', 'Huerto', 'Donde trabajaban los hermanos.'], ['Horta de L’Hermitage', 'Horta', 'Onde traballaban os irmáns.'], ['Horta de L’Hermitage', 'Horta', 'Onde trabalhavam os irmãos.']),
+      sala('capilla', 'indigo', ['Capilla de L’Hermitage', 'Capilla', 'Lugar de oración de la comunidad.'], ['Capela de L’Hermitage', 'Capela', 'Lugar de oración da comunidade.'], ['Capela de L’Hermitage', 'Capela', 'Lugar de oração da comunidade.']),
+      // SUPOSICIÓN HISTÓRICA: Lanfrey dice que Avit indagó sobre la familia Champagnat, no que fuera a Marlhes.
+      sala('marlhes', 'teal', ['Casa natal de Marlhes', 'Marlhes', 'Hogar de la familia Champagnat.'], ['Casa natal de Marlhes', 'Marlhes', 'Fogar da familia Champagnat.'], ['Casa natal de Marlhes', 'Marlhes', 'Lar da família Champagnat.'])
+    ],
+    objetos: [
+      objeto('despacho', '✉️', ['Circular del 10 de agosto de 1841', 'Pide a los hermanos sus recuerdos del fundador.'], ['Circular do 10 de agosto de 1841', 'Pídelles aos irmáns as súas lembranzas do fundador.'], ['Circular de 10 de agosto de 1841', 'Pede aos irmãos as suas recordações do fundador.']),
+      objeto('hospederia', '📚', ['Cuadernos voluminosos', 'Notas de los hermanos sobre la vida de Champagnat.'], ['Cadernos voluminosos', 'Notas dos irmáns sobre a vida de Champagnat.'], ['Cadernos volumosos', 'Notas dos irmãos sobre a vida de Champagnat.']),
+      objeto('huerto', '🥬', ['Azada', 'Herramienta del trabajo silencioso.'], ['Aixada', 'Ferramenta do traballo silencioso.'], ['Enxada', 'Ferramenta do trabalho silencioso.']),
+      objeto('marlhes', '🏠', ['Registro familiar', 'Papeles de la familia del fundador.'], ['Rexistro familiar', 'Papeis da familia do fundador.'], ['Registo familiar', 'Papéis da família do fundador.'])
+    ],
+    personajes: [
+      pers('JB', 'celda', 'V', '✒️', ['Hermano Jean-Baptiste', 'Asistente', 'Desde la Navidad de 1837 el fundador le invitaba a escribir la crónica.'], ['Irmán Jean-Baptiste', 'Asistente', 'Desde o Nadal de 1837 o fundador convidábao a escribir a crónica.'], ['Irmão Jean-Baptiste', 'Assistente', 'Desde o Natal de 1837 o fundador convidava-o a escrever a crónica.']),
+      pers('MP', 'celda', 'M', '🧑‍💼', ['Padre Maîtrepierre', 'Padre marista', 'Llegó dieciocho meses después de la muerte del fundador con un encargo.'], ['Padre Maîtrepierre', 'Padre marista', 'Chegou dezaoito meses despois da morte do fundador cun encargo.'], ['Padre Maîtrepierre', 'Padre marista', 'Chegou dezoito meses depois da morte do fundador com uma encomenda.']),
+      pers('FR', 'despacho', '', '🧑‍🎓', ['Hermano François (Gabriel Rivat)', 'Director general', 'Muy ocupado y con dolores de cabeza, no quiso escribir él la biografía.'], ['Irmán François (Gabriel Rivat)', 'Director xeral', 'Moi ocupado e con dores de cabeza, non quixo escribir el a biografía.'], ['Irmão François (Gabriel Rivat)', 'Diretor-geral', 'Muito ocupado e com dores de cabeça, não quis ser ele a escrever a biografia.']),
+      pers('CO', 'residencia_colin', '', '🧔', ['Padre Jean-Claude Colin', 'Superior general de la Sociedad de María', 'En su nombre se pidió recoger notas sobre el padre Champagnat.'], ['Padre Jean-Claude Colin', 'Superior xeral da Sociedade de María', 'No seu nome pediuse recoller notas sobre o padre Champagnat.'], ['Padre Jean-Claude Colin', 'Superior-geral da Sociedade de Maria', 'Em seu nome pediu-se que se recolhessem notas sobre o padre Champagnat.']),
+      pers('MA', 'hospederia', '', '📓', ['Padre Mayet', 'Padre marista', 'Muy preocupado por recoger fuentes sobre los orígenes de la Sociedad de María.'], ['Padre Mayet', 'Padre marista', 'Moi preocupado por recoller fontes sobre as orixes da Sociedade de María.'], ['Padre Mayet', 'Padre marista', 'Muito empenhado em recolher fontes sobre as origens da Sociedade de Maria.']),
+      pers('BO', 'huerto', '', '🧑‍🌾', ['Hermano Bonaventure', 'Maestro de novicios', 'Según el fundador, sabía «el catecismo de la perfección religiosa».'], ['Irmán Bonaventure', 'Mestre de novicios', 'Segundo o fundador, sabía «o catecismo da perfección relixiosa».'], ['Irmão Bonaventure', 'Mestre de noviços', 'Segundo o fundador, sabia «o catecismo da perfeição religiosa».']),
+      // SUPOSICIÓN HISTÓRICA: la presencia de Stanislas y Sylvestre juntos es un recurso del tablero.
+      pers('ST', 'capilla', '', '🧑‍🍳', ['Hermano Stanislas', 'Testigo de los orígenes', 'Discípulo y compañero del fundador, guardaba muchos recuerdos.'], ['Irmán Stanislas', 'Testemuña das orixes', 'Discípulo e compañeiro do fundador, gardaba moitas lembranzas.'], ['Irmão Stanislas', 'Testemunha das origens', 'Discípulo e companheiro do fundador, guardava muitas recordações.']),
+      pers('SY', 'capilla', '', '🙏', ['Hermano Sylvestre', 'Futuro memorialista', 'Amigo de lo maravilloso, veía milagros por todas partes.'], ['Irmán Sylvestre', 'Futuro memorialista', 'Amigo do marabilloso, vía milagres por todas partes.'], ['Irmão Sylvestre', 'Futuro memorialista', 'Amigo do maravilhoso, via milagres por toda a parte.']),
+      pers('AV', 'marlhes', '', '🔎', ['Hermano Avit', 'Futuro analista', 'Indagaba sobre la familia del fundador y fechaba cada recuerdo.'], ['Irmán Avit', 'Futuro analista', 'Indagaba sobre a familia do fundador e databa cada lembranza.'], ['Irmão Avit', 'Futuro analista', 'Investigava a família do fundador e datava cada recordação.'])
+    ],
+    pistas: [
+      pista('La circular del 10 de agosto de 1841 pidió a los hermanos enviar todos sus recuerdos del fundador.', 'A circular do 10 de agosto de 1841 pediu aos irmáns enviar todas as súas lembranzas do fundador.', 'A circular de 10 de agosto de 1841 pediu aos irmãos que enviassem todas as suas recordações do fundador.', 'FR'),
+      pista('Un padre marista pidió, en nombre del superior de la Sociedad de María, recoger notas sobre Champagnat.', 'Un padre marista pediu, en nome do superior da Sociedade de María, recoller notas sobre Champagnat.', 'Um padre marista pediu, em nome do superior da Sociedade de Maria, que se recolhessem notas sobre Champagnat.', 'MP,CO'),
+      pista('Del 19 al 25 de marzo de 1847, un visitante leyó la vida del fundador «como la de un padre del desierto».', 'Do 19 ao 25 de marzo de 1847, un visitante leu a vida do fundador «coma a dun pai do deserto».', 'De 19 a 25 de março de 1847, um visitante leu a vida do fundador «como a de um padre do deserto».', 'MA'),
+      pista('El biógrafo escribió también esbozos de discípulos y compañeros del fundador muertos poco después que él.', 'O biógrafo escribiu tamén esbozos de discípulos e compañeiros do fundador mortos pouco despois ca el.', 'O biógrafo escreveu também esboços de discípulos e companheiros do fundador mortos pouco depois dele.', 'JB,ST'),
+      pista('Un hermano descubrió que el padre del fundador se había adherido a la Revolución, algo que la Vida calló.', 'Un irmán descubriu que o pai do fundador se adherira á Revolución, algo que a Vida calou.', 'Um irmão descobriu que o pai do fundador tinha aderido à Revolução, algo que a Vida calou.', 'AV'),
+      pista('Las memorias de un hermano recogían sobre todo la tradición oral de otro, al que veía como un apoyo providencial del fundador.', 'As memorias dun irmán recollían sobre todo a tradición oral doutro, ao que vía como un apoio providencial do fundador.', 'As memórias de um irmão recolhiam sobretudo a tradição oral de outro, que ele via como um apoio providencial do fundador.', 'SY,ST')
+    ]
+  },
+  // ───────────────────────── 027 ─────────────────────────
+  {
+    // Lanfrey T. 1, cap. 13 («Roma: obstáculo imprevisto»).
+    id: '027-HM',
+    nivel: 'hard',
+    rasgos: ['sencillez', 'espiritu_familia'],
+    nombre: ['Las constituciones de Roma', 'As constitucións de Roma', 'As constituições de Roma'],
+    categoria: ['La aprobación de Roma', 'A aprobación de Roma', 'A aprovação de Roma'],
+    fuente: ['Saint-Genis-Laval · Lanfrey T. 1, cap. 13', 'Saint-Genis-Laval · Lanfrey T. 1, cap. 13', 'Saint-Genis-Laval · Lanfrey T. 1, cap. 13'],
+    textoClave: [
+      'El 9 de enero de 1863, Roma aprobó por cinco años las constituciones de los Hermanitos de María, pero no las del capítulo de 1862, sino las de Mons. Chaillot, en 69 artículos.',
+      'O 9 de xaneiro de 1863, Roma aprobou por cinco anos as constitucións dos Irmanciños de María, pero non as do capítulo de 1862, senón as de Mons. Chaillot, en 69 artigos.',
+      'A 9 de janeiro de 1863, Roma aprovou por cinco anos as constituições dos Irmãozinhos de Maria, mas não as do capítulo de 1862, e sim as de D. Chaillot, em 69 artigos.'
+    ],
+    contexto: [
+      'Separados de los Padres Maristas, los hermanos necesitaban el reconocimiento canónico. En 1858 los hermanos François y Louis-Marie fueron a Roma sin obtener nada. El 9 de diciembre de 1859 llegó un rescripto laudatorio, pero con unas Observaciones que tiraban por tierra la organización de la autoridad: el gobierno parecía «demasiado absoluto». Antes, el 22 de febrero de 1858, el hermano Marie-Jubin había denunciado a Roma, a través del arzobispado de Lyon, cómo se habían elaborado las constituciones, y Mons. de Bonald pidió en 1859 que los hermanos volvieran a depender de los padres.',
+      'Separados dos Padres Maristas, os irmáns necesitaban o recoñecemento canónico. En 1858 os irmáns François e Louis-Marie foron a Roma sen obter nada. O 9 de decembro de 1859 chegou un rescrito laudatorio, pero cunhas Observacións que botaban por terra a organización da autoridade: o goberno parecía «demasiado absoluto». Antes, o 22 de febreiro de 1858, o irmán Marie-Jubin denunciara a Roma, a través do arcebispado de Lyon, como se elaboraran as constitucións, e Mons. de Bonald pediu en 1859 que os irmáns volvesen depender dos padres.',
+      'Separados dos Padres Maristas, os irmãos precisavam do reconhecimento canónico. Em 1858 os irmãos François e Louis-Marie foram a Roma sem nada obter. A 9 de dezembro de 1859 chegou um rescrito laudatório, mas com umas Observações que deitavam por terra a organização da autoridade: o governo parecia «demasiado absoluto». Antes, a 22 de fevereiro de 1858, o irmão Marie-Jubin tinha denunciado a Roma, através do arcebispado de Lyon, o modo como as constituições tinham sido elaboradas, e D. de Bonald pediu em 1859 que os irmãos voltassem a depender dos padres.'
+    ],
+    explicacion: [
+      'El responsable fue Mons. Chaillot, consultor de la Congregación de Obispos y Regulares y ultramontano notorio. Autor de las Observaciones de 1859, recibió muy mal al hermano Louis-Marie en mayo de 1862, y el texto aprobado en 1863 fue el suyo: superior general por 12 años y no vitalicio, asistentes por 4 años, capítulo cada 4 años y un vicario provincial al frente de cada provincia.',
+      'O responsable foi Mons. Chaillot, consultor da Congregación de Bispos e Regulares e ultramontano notorio. Autor das Observacións de 1859, recibiu moi mal o irmán Louis-Marie en maio de 1862, e o texto aprobado en 1863 foi o seu: superior xeral por 12 anos e non vitalicio, asistentes por 4 anos, capítulo cada 4 anos e un vigario provincial á fronte de cada provincia.',
+      'O responsável foi D. Chaillot, consultor da Congregação dos Bispos e Regulares e ultramontano notório. Autor das Observações de 1859, recebeu muito mal o irmão Louis-Marie em maio de 1862, e o texto aprovado em 1863 foi o seu: superior-geral por 12 anos e não vitalício, assistentes por 4 anos, capítulo de 4 em 4 anos e um vigário provincial à frente de cada província.'
+    ],
+    intro: [
+      'Roma, mayo de 1862. El hermano Louis-Marie vuelve a la Ciudad Eterna con las constituciones votadas por su capítulo. Pero en los despachos romanos alguien ya ha escrito otras. Descubre dónde estaba cada uno y quién impuso sus constituciones a los hermanos.',
+      'Roma, maio de 1862. O irmán Louis-Marie volve á Cidade Eterna coas constitucións votadas polo seu capítulo. Pero nos despachos romanos alguén xa escribiu outras. Descobre onde estaba cada quen e quen lles impuxo as súas constitucións aos irmáns.',
+      'Roma, maio de 1862. O irmão Louis-Marie volta à Cidade Eterna com as constituições votadas pelo seu capítulo. Mas nos gabinetes romanos alguém já escreveu outras. Descobre onde estava cada um e quem impôs as suas constituições aos irmãos.'
+    ],
+    epilogo: [
+      '¡Caso resuelto! Mons. Parisis sacó a los superiores del atasco: si algunos puntos eran imposibles de practicar, se podía «suspender el ensayo práctico». En el capítulo del 20 de julio de 1863 se leyó el decreto, pero las constituciones romanas quedaron ocultas; dos o tres hermanos consiguieron una copia a escondidas.',
+      'Caso resolto! Mons. Parisis sacou os superiores do atranco: se algúns puntos eran imposibles de practicar, podíase «suspender o ensaio práctico». No capítulo do 20 de xullo de 1863 leuse o decreto, pero as constitucións romanas quedaron ocultas; dous ou tres irmáns conseguiron unha copia ás agachadas.',
+      'Caso resolvido! D. Parisis tirou os superiores do impasse: se alguns pontos eram impossíveis de praticar, podia-se «suspender o ensaio prático». No capítulo de 20 de julho de 1863 leu-se o decreto, mas as constituições romanas ficaram ocultas; dois ou três irmãos conseguiram uma cópia às escondidas.'
+    ],
+    salas: [
+      sala('despacho_chaillot', 'red', ['Despacho de Mons. Chaillot', 'Despacho', 'Oficina del consultor romano.'], ['Despacho de Mons. Chaillot', 'Despacho', 'Oficina do consultor romano.'], ['Gabinete de D. Chaillot', 'Gabinete', 'Escritório do consultor romano.']),
+      sala('secretaria', 'stone', ['Secretaría de Obispos y Regulares', 'Secretaría', 'Oficina de la congregación romana encargada de los religiosos.'], ['Secretaría de Bispos e Regulares', 'Secretaría', 'Oficina da congregación romana encargada dos relixiosos.'], ['Secretaria dos Bispos e Regulares', 'Secretaria', 'Repartição da congregação romana encarregada dos religiosos.']),
+      // SUPOSICIÓN HISTÓRICA: el alojamiento de los hermanos en Roma no consta en las fuentes.
+      sala('alojamiento', 'amber', ['Alojamiento romano', 'Alojamiento', 'Cuarto de los hermanos en Roma.'], ['Aloxamento romano', 'Aloxamento', 'Cuarto dos irmáns en Roma.'], ['Alojamento romano', 'Alojamento', 'Quarto dos irmãos em Roma.']),
+      sala('procura', 'teal', ['Procura de los Padres Maristas', 'Procura', 'Oficina de su procurador en Roma.'], ['Procura dos Padres Maristas', 'Procura', 'Oficina do seu procurador en Roma.'], ['Procuradoria dos Padres Maristas', 'Procuradoria', 'Escritório do seu procurador em Roma.']),
+      sala('arzobispado', 'purple', ['Arzobispado de Lyon', 'Arzobispado', 'Sede de Mons. de Bonald.'], ['Arcebispado de Lyon', 'Arcebispado', 'Sede de Mons. de Bonald.'], ['Arcebispado de Lyon', 'Arcebispado', 'Sede de D. de Bonald.']),
+      // SUPOSICIÓN HISTÓRICA: Lanfrey no nombra la casa del padre Favre.
+      sala('casa_general', 'blue', ['Casa general de los Padres Maristas', 'Casa general', 'Residencia de su superior en Lyon.'], ['Casa xeral dos Padres Maristas', 'Casa xeral', 'Residencia do seu superior en Lyon.'], ['Casa geral dos Padres Maristas', 'Casa geral', 'Residência do seu superior em Lyon.']),
+      sala('saint_genis', 'orange', ['Casa madre de Saint-Genis-Laval', 'Saint-Genis', 'Nueva casa madre de los hermanos desde 1858.'], ['Casa nai de Saint-Genis-Laval', 'Saint-Genis', 'Nova casa nai dos irmáns desde 1858.'], ['Casa-mãe de Saint-Genis-Laval', 'Saint-Genis', 'Nova casa-mãe dos irmãos desde 1858.']),
+      sala('hermitage', 'indigo', ['Casa de L’Hermitage', 'L’Hermitage', '«El gran relicario del padre Champagnat».'], ['Casa de L’Hermitage', 'L’Hermitage', '«O gran relicario do padre Champagnat».'], ['Casa de L’Hermitage', 'L’Hermitage', '«O grande relicário do padre Champagnat».'])
+    ],
+    objetos: [
+      objeto('secretaria', '📜', ['Rescripto laudatorio', 'Primera etapa de la aprobación, del 9 de diciembre de 1859.'], ['Rescrito laudatorio', 'Primeira etapa da aprobación, do 9 de decembro de 1859.'], ['Rescrito laudatório', 'Primeira etapa da aprovação, de 9 de dezembro de 1859.']),
+      objeto('arzobispado', '✉️', ['Carta del 16 de febrero de 1859', 'Pide someter de nuevo los hermanos a los padres.'], ['Carta do 16 de febreiro de 1859', 'Pide someter de novo os irmáns aos padres.'], ['Carta de 16 de fevereiro de 1859', 'Pede que os irmãos voltem a ser submetidos aos padres.']),
+      objeto('alojamiento', '🧳', ['Maleta de viaje', 'Equipaje de los enviados de los hermanos.'], ['Maleta de viaxe', 'Equipaxe dos enviados dos irmáns.'], ['Mala de viagem', 'Bagagem dos enviados dos irmãos.']),
+      objeto('saint_genis', '📝', ['Denuncia del 22 de febrero de 1858', 'Critica cómo se elaboraron las constituciones.'], ['Denuncia do 22 de febreiro de 1858', 'Critica como se elaboraron as constitucións.'], ['Denúncia de 22 de fevereiro de 1858', 'Critica o modo como se elaboraram as constituições.'])
+    ],
+    personajes: [
+      pers('LM', 'despacho_chaillot', 'V', '🧾', ['Hermano Louis-Marie', 'Vicario del superior general', 'No quería ceder un ápice sobre el superior vitalicio, la pobreza y los provinciales.'], ['Irmán Louis-Marie', 'Vigario do superior xeral', 'Non quería ceder nin un chisco sobre o superior vitalicio, a pobreza e os provinciais.'], ['Irmão Louis-Marie', 'Vigário do superior-geral', 'Não queria ceder nem um pouco sobre o superior vitalício, a pobreza e os provinciais.']),
+      pers('CH', 'despacho_chaillot', 'M', '🧑‍⚖️', ['Mons. Chaillot', 'Consultor romano', 'Ultramontano notorio, gozaba de un considerable poder oculto.'], ['Mons. Chaillot', 'Consultor romano', 'Ultramontano notorio, gozaba dun considerable poder oculto.'], ['D. Chaillot', 'Consultor romano', 'Ultramontano notório, gozava de um considerável poder oculto.']),
+      pers('BI', 'secretaria', '', '🎩', ['Mons. Bizarri', 'Secretario de la congregación romana', 'Acusaba a los superiores de buscar demasiado poder.'], ['Mons. Bizarri', 'Secretario da congregación romana', 'Acusaba os superiores de buscaren demasiado poder.'], ['D. Bizarri', 'Secretário da congregação romana', 'Acusava os superiores de procurarem demasiado poder.']),
+      pers('EU', 'alojamiento', '', '🧑', ['Hermano Euthyme', 'Asistente', 'Se quedó en la Ciudad Eterna hasta el 7 de septiembre, sin mayor éxito.'], ['Irmán Euthyme', 'Asistente', 'Quedou na Cidade Eterna ata o 7 de setembro, sen maior éxito.'], ['Irmão Euthyme', 'Assistente', 'Ficou na Cidade Eterna até 7 de setembro, sem maior êxito.']),
+      pers('NI', 'procura', '', '🙏', ['Padre Nicolet', 'Procurador marista en Roma', 'Había avisado en 1858 de que a los hermanos «se les va a atar».'], ['Padre Nicolet', 'Procurador marista en Roma', 'Avisara en 1858 de que aos irmáns «se lles vai atar».'], ['Padre Nicolet', 'Procurador marista em Roma', 'Tinha avisado em 1858 de que os irmãos «vão ser amarrados».']),
+      pers('BN', 'arzobispado', '', '👴', ['Mons. de Bonald', 'Arzobispo de Lyon', 'Creía que unos simples hermanos no tenían instrucción para dirigir novicios.'], ['Mons. de Bonald', 'Arcebispo de Lyon', 'Cría que uns simples irmáns non tiñan instrución para dirixir novicios.'], ['D. de Bonald', 'Arcebispo de Lyon', 'Julgava que simples irmãos não tinham instrução para dirigir noviços.']),
+      pers('FA', 'casa_general', '', '🧔', ['Padre Favre', 'Superior general de los Padres Maristas', 'Presidió el capítulo de abril de 1862 y se sintió herido por la acogida.'], ['Padre Favre', 'Superior xeral dos Padres Maristas', 'Presidiu o capítulo de abril de 1862 e sentiuse ferido pola acollida.'], ['Padre Favre', 'Superior-geral dos Padres Maristas', 'Presidiu ao capítulo de abril de 1862 e sentiu-se ferido pelo acolhimento.']),
+      pers('MJ', 'saint_genis', '', '✉️', ['Hermano Marie-Jubin', 'Futuro director provincial', 'Decía repetir lo que había oído a varios hermanos, incluso de los primeros.'], ['Irmán Marie-Jubin', 'Futuro director provincial', 'Dicía repetir o que oíra a varios irmáns, mesmo dos primeiros.'], ['Irmão Marie-Jubin', 'Futuro diretor provincial', 'Dizia repetir o que tinha ouvido a vários irmãos, até dos primeiros.']),
+      pers('FR', 'hermitage', '', '🧑‍🎓', ['Hermano François (Gabriel Rivat)', 'Antiguo superior general', 'Desde 1860 vivía retirado en el «gran relicario» del fundador.'], ['Irmán François (Gabriel Rivat)', 'Antigo superior xeral', 'Desde 1860 vivía retirado no «gran relicario» do fundador.'], ['Irmão François (Gabriel Rivat)', 'Antigo superior-geral', 'Desde 1860 vivia retirado no «grande relicário» do fundador.'])
+    ],
+    pistas: [
+      pista('En 1859, las Observaciones de un consultor romano encontraron el gobierno del Instituto «demasiado absoluto».', 'En 1859, as Observacións dun consultor romano atoparon o goberno do Instituto «demasiado absoluto».', 'Em 1859, as Observações de um consultor romano acharam o governo do Instituto «demasiado absoluto».', 'CH'),
+      pista('«No deben olvidar que solo son simples laicos», dijo el secretario de la congregación romana.', '«Non deben esquecer que só son simples laicos», dixo o secretario da congregación romana.', '«Não devem esquecer que são apenas simples leigos», disse o secretário da congregação romana.', 'BI'),
+      pista('El 22 de febrero de 1858, un hermano denunció a Roma, a través del arzobispado de Lyon, cómo se habían elaborado las constituciones.', 'O 22 de febreiro de 1858, un irmán denunciou a Roma, a través do arcebispado de Lyon, como se elaboraran as constitucións.', 'A 22 de fevereiro de 1858, um irmão denunciou a Roma, através do arcebispado de Lyon, o modo como as constituições tinham sido elaboradas.', 'MJ,BN'),
+      pista('El capítulo del 22 al 25 de abril de 1862 fue presidido por el superior de los Padres Maristas.', 'O capítulo do 22 ao 25 de abril de 1862 foi presidido polo superior dos Padres Maristas.', 'O capítulo de 22 a 25 de abril de 1862 foi presidido pelo superior dos Padres Maristas.', 'FA'),
+      pista('En mayo de 1862, el superior de los hermanos fue muy mal recibido por el autor de las Observaciones.', 'En maio de 1862, o superior dos irmáns foi moi mal recibido polo autor das Observacións.', 'Em maio de 1862, o superior dos irmãos foi muito mal recebido pelo autor das Observações.', 'LM,CH'),
+      pista('El 6 de julio el superior volvió a Francia; su asistente se quedó en Roma dos meses más.', 'O 6 de xullo o superior volveu a Francia; o seu asistente quedou en Roma dous meses máis.', 'A 6 de julho o superior regressou a França; o seu assistente ficou em Roma mais dois meses.', 'LM,EU'),
+      pista('El procurador de los Padres Maristas había recibido la orden de no decir nada a los hermanos, «muy susceptibles».', 'O procurador dos Padres Maristas recibira a orde de non dicirlles nada aos irmáns, «moi susceptibles».', 'O procurador dos Padres Maristas tinha recebido ordem de nada dizer aos irmãos, «muito suscetíveis».', 'NI,FA')
+    ]
   }
 ];
