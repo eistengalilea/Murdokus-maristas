@@ -4269,5 +4269,992 @@ export const RETOS_MARISTA_DIFICILES: Reto[] = [
         }
       }
     }
+  },
+  {
+    "id": "032-HM",
+    "nombre": "¿Las obras o la congregación?",
+    "datos_juego": {
+      "Tamano_Cuadricula": "9x9",
+      "gridSize": 9,
+      "categoria": "Frente a la República laica",
+      "rasgos": [
+        "espiritu_familia",
+        "sencillez"
+      ],
+      "fuenteHistorica": "Saint-Genis-Laval · Lanfrey T. 1, cap. 21",
+      "textoClave": "En 1903, los superiores siguieron el plan del Sr. Auguste Prénat: hermanos secularizados de verdad, secularizados pro forma, ancianos en las casas madre y exiliados.",
+      "contextoHistorico": "En junio de 1902, el ministerio Combes decidió terminar con las congregaciones. El 18 de marzo de 1903 se rechazó la autorización de los Hermanos Maristas y el 9 de abril un decreto anuló su reconocimiento de 1851. En las comunidades había dos bloques: unos querían salvar las obras en Francia secularizándose; otros, conservar la vida religiosa y el hábito, aunque fuera en el exilio. Desde Roma, el cardenal Ferrata dio el 9 de diciembre de 1902 instrucciones muy restrictivas sobre la secularización.",
+      "solucionExplicacion": "El plan que se impuso fue el de Auguste Prénat, secretario del Comité de Defensa de Saint-Étienne, aprobado por el arzobispado. Al recibir la orden de cierre, el director daba 15 días de vacaciones, pedía su carta de secularización, se vestía de civil y reabría la escuela con un nuevo contrato. El hermano Stanislas, director en Thizy, habría preferido esperar los acontecimientos aun a riesgo de ser expulsado por la fuerza, pero no le apoyaron ni las autoridades locales ni todos sus hermanos.",
+      "storyIntro": "Thizy, primavera de 1903. El hermano director quiere resistir con el hábito puesto hasta el final, pero llega a su escuela un plan que lo cambia todo: ropa civil y nuevos contratos. Descubre dónde estaba cada uno y quién inspiró la secularización.",
+      "epilogue": "¡Caso resuelto! A finales de 1903, de las 605 escuelas maristas, 414 seguían dirigidas por hermanos secularizados. Unos 1.200 hermanos salieron de Francia, unos 1.000 dejaron la congregación, unos 1.500 se secularizaron y unos 450 ancianos o enfermos se quedaron en las casas provinciales. Los profesos resistieron: solo salió del instituto un 5 %.",
+      "subtitle": "Frente a la República laica · Saint-Genis-Laval · 9x9",
+      "badge": "¿LAS OBRAS O LA CONGREGACIÓN? · 9x9",
+      "victimId": "ST",
+      "murdererId": "PN",
+      "rooms": {
+        "thizy": {
+          "id": "thizy",
+          "name": "Escuela de Thizy",
+          "shortName": "Thizy",
+          "bgColor": "bg-red-100/70",
+          "borderColor": "border-red-700/60",
+          "textColor": "text-red-950",
+          "tagColor": "bg-red-800 text-red-100",
+          "description": "Escuela del Rhône dirigida por el hermano Stanislas."
+        },
+        "saint_genis": {
+          "id": "saint_genis",
+          "name": "Casa madre de Saint-Genis-Laval",
+          "shortName": "Saint-Genis",
+          "bgColor": "bg-orange-100/70",
+          "borderColor": "border-orange-700/60",
+          "textColor": "text-orange-950",
+          "tagColor": "bg-orange-800 text-orange-100",
+          "description": "Sede de los superiores hasta el exilio en Italia."
+        },
+        "ministerio": {
+          "id": "ministerio",
+          "name": "Gobierno Combes",
+          "shortName": "Gobierno",
+          "bgColor": "bg-blue-100/70",
+          "borderColor": "border-blue-700/60",
+          "textColor": "text-blue-950",
+          "tagColor": "bg-blue-800 text-blue-100",
+          "description": "Ministerio decidido a terminar con las congregaciones."
+        },
+        "roma": {
+          "id": "roma",
+          "name": "Congregación de Obispos y Regulares",
+          "shortName": "Roma",
+          "bgColor": "bg-purple-100/70",
+          "borderColor": "border-purple-700/60",
+          "textColor": "text-purple-950",
+          "tagColor": "bg-purple-800 text-purple-100",
+          "description": "Oficina romana que dio instrucciones sobre la secularización."
+        },
+        "hermitage": {
+          "id": "hermitage",
+          "name": "Casa de L’Hermitage",
+          "shortName": "L’Hermitage",
+          "bgColor": "bg-indigo-100/70",
+          "borderColor": "border-indigo-700/60",
+          "textColor": "text-indigo-950",
+          "tagColor": "bg-indigo-800 text-indigo-100",
+          "description": "Allí se enviaron unos cuarenta ancianos para protestar en caso de expulsión."
+        },
+        "saint_paul": {
+          "id": "saint_paul",
+          "name": "Provincia de Saint-Paul-Trois-Châteaux",
+          "shortName": "Saint-Paul",
+          "bgColor": "bg-amber-100/70",
+          "borderColor": "border-amber-700/60",
+          "textColor": "text-amber-950",
+          "tagColor": "bg-amber-800 text-amber-100",
+          "description": "Provincia del sur con muchos directores dispuestos a resistir."
+        },
+        "souvigny": {
+          "id": "souvigny",
+          "name": "Escuela de Souvigny",
+          "shortName": "Souvigny",
+          "bgColor": "bg-teal-100/70",
+          "borderColor": "border-teal-700/60",
+          "textColor": "text-teal-950",
+          "tagColor": "bg-teal-800 text-teal-100",
+          "description": "Escuela que siguió abierta con un director secularizado."
+        },
+        "varennes": {
+          "id": "varennes",
+          "name": "Noviciado de Varennes",
+          "shortName": "Varennes",
+          "bgColor": "bg-sky-100/70",
+          "borderColor": "border-sky-700/60",
+          "textColor": "text-sky-950",
+          "tagColor": "bg-sky-800 text-sky-100",
+          "description": "Casa de formación que se fue vaciando desde diciembre de 1902."
+        }
+      },
+      "cellRooms": [
+        [
+          "saint_genis",
+          "saint_genis",
+          "saint_genis",
+          "ministerio",
+          "thizy",
+          "thizy",
+          "thizy",
+          "thizy",
+          "thizy"
+        ],
+        [
+          "saint_genis",
+          "saint_genis",
+          "saint_genis",
+          "ministerio",
+          "ministerio",
+          "thizy",
+          "thizy",
+          "thizy",
+          "thizy"
+        ],
+        [
+          "saint_genis",
+          "saint_genis",
+          "ministerio",
+          "ministerio",
+          "ministerio",
+          "ministerio",
+          "ministerio",
+          "thizy",
+          "thizy"
+        ],
+        [
+          "saint_genis",
+          "saint_genis",
+          "saint_genis",
+          "ministerio",
+          "ministerio",
+          "ministerio",
+          "ministerio",
+          "roma",
+          "thizy"
+        ],
+        [
+          "saint_paul",
+          "saint_paul",
+          "saint_paul",
+          "hermitage",
+          "hermitage",
+          "ministerio",
+          "roma",
+          "roma",
+          "roma"
+        ],
+        [
+          "saint_paul",
+          "saint_paul",
+          "saint_paul",
+          "saint_paul",
+          "hermitage",
+          "hermitage",
+          "hermitage",
+          "roma",
+          "varennes"
+        ],
+        [
+          "souvigny",
+          "souvigny",
+          "saint_paul",
+          "saint_paul",
+          "roma",
+          "roma",
+          "roma",
+          "roma",
+          "varennes"
+        ],
+        [
+          "souvigny",
+          "souvigny",
+          "souvigny",
+          "saint_paul",
+          "roma",
+          "roma",
+          "varennes",
+          "roma",
+          "varennes"
+        ],
+        [
+          "souvigny",
+          "souvigny",
+          "souvigny",
+          "varennes",
+          "varennes",
+          "varennes",
+          "varennes",
+          "varennes",
+          "varennes"
+        ]
+      ],
+      "blockedObjects": {
+        "2,2": {
+          "emoji": "📜",
+          "name": "Decreto del 9 de abril de 1903",
+          "evidenceCode": "EV-01",
+          "description": "Anuló la autorización como asociación del año 1851."
+        },
+        "6,5": {
+          "emoji": "✉️",
+          "name": "Instrucciones del 9 de diciembre de 1902",
+          "evidenceCode": "EV-02",
+          "description": "Los secularizados seguían siendo religiosos, con sus votos."
+        },
+        "8,4": {
+          "emoji": "🚢",
+          "name": "Pasaje a Siria",
+          "evidenceCode": "EV-03",
+          "description": "Para los novicios con permiso de sus padres para partir."
+        }
+      },
+      "suspects": [
+        {
+          "id": "ST",
+          "name": "Hermano Stanislas (M. Subrin)",
+          "role": "Hermano director",
+          "avatar": "🧑‍🏫",
+          "color": "from-amber-600 to-amber-800",
+          "isVictim": true,
+          "clueText": "Habría preferido esperar los acontecimientos, aun a riesgo de ser expulsado por la fuerza.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "thizy"
+            },
+            {
+              "tipo": "columnaObjeto",
+              "objeto": "6,5"
+            },
+            {
+              "tipo": "norteDe",
+              "sospechoso": "PN"
+            }
+          ]
+        },
+        {
+          "id": "PN",
+          "name": "Auguste Prénat",
+          "role": "Secretario del Comité de Defensa de Saint-Étienne",
+          "avatar": "🎩",
+          "color": "from-red-600 to-red-800",
+          "isMurderer": true,
+          "clueText": "Deseaba una secularización amplia, real y no solo de fachada.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "thizy"
+            }
+          ]
+        },
+        {
+          "id": "TO",
+          "name": "Hermano Théophane",
+          "role": "Superior general",
+          "avatar": "👴",
+          "color": "from-blue-600 to-blue-800",
+          "clueText": "Los superiores ralentizaron todo lo posible y esperaron el recurso de casación.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "saint_genis"
+            },
+            {
+              "tipo": "filaObjeto",
+              "objeto": "2,2"
+            },
+            {
+              "tipo": "borde",
+              "lado": "oeste"
+            }
+          ]
+        },
+        {
+          "id": "CB",
+          "name": "Émile Combes",
+          "role": "Presidente del Consejo",
+          "avatar": "🧔",
+          "color": "from-emerald-600 to-emerald-800",
+          "clueText": "Quince días después de formar gobierno, mandó cerrar 135 escuelas congregantes.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "ministerio"
+            },
+            {
+              "tipo": "surDe",
+              "sospechoso": "PN"
+            }
+          ]
+        },
+        {
+          "id": "FE",
+          "name": "Cardenal Ferrata",
+          "role": "Cardenal de la curia",
+          "avatar": "🧑‍⚖️",
+          "color": "from-purple-600 to-purple-800",
+          "clueText": "Advirtió que los secularizados seguían siendo religiosos, con casi las mismas obligaciones.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "roma"
+            },
+            {
+              "tipo": "oesteDe",
+              "sospechoso": "PN"
+            },
+            {
+              "tipo": "esteDe",
+              "sospechoso": "NV"
+            }
+          ]
+        },
+        {
+          "id": "EG",
+          "name": "Hermano Émile-Gabriel",
+          "role": "Cronista",
+          "avatar": "✍️",
+          "color": "from-stone-600 to-stone-800",
+          "clueText": "Escribió que los sucesos habían creado dos bloques entre los hermanos.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "hermitage"
+            },
+            {
+              "tipo": "oesteDe",
+              "sospechoso": "NV"
+            },
+            {
+              "tipo": "surDe",
+              "sospechoso": "FE"
+            }
+          ]
+        },
+        {
+          "id": "HE",
+          "name": "Hermano Hermeland",
+          "role": "Testigo de 1902",
+          "avatar": "🧑",
+          "color": "from-teal-600 to-teal-800",
+          "clueText": "Según él, casi todos los directores estaban «por la resistencia hasta la muerte».",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "saint_paul"
+            }
+          ]
+        },
+        {
+          "id": "JE",
+          "name": "Hermano Joseph-Eugène",
+          "role": "Director secularizado",
+          "avatar": "🧑‍💼",
+          "color": "from-rose-600 to-rose-800",
+          "clueText": "Se preguntaba si sus nuevos adjuntos se habían «escapado de la cárcel».",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "souvigny"
+            }
+          ]
+        },
+        {
+          "id": "NV",
+          "name": "Novicio de Varennes",
+          "role": "Joven en formación",
+          "avatar": "🧒",
+          "color": "from-indigo-600 to-indigo-800",
+          "clueText": "Respondió a la llamada del 22 de abril y se embarcó hacia Oriente.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "varennes"
+            },
+            {
+              "tipo": "borde",
+              "lado": "sur"
+            }
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "id": "c1",
+          "text": "En junio de 1902, el nuevo gobierno ordenó cerrar 135 escuelas congregantes abiertas sin autorización.",
+          "narrative": "",
+          "relatedSuspects": [
+            "CB"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "Según el plan, el director daba 15 días de vacaciones, pedía la carta de secularización y se vestía de civil.",
+          "narrative": "",
+          "relatedSuspects": [
+            "PN",
+            "JE"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "Aun rechazada la autorización, los superiores esperaron el resultado ante los tribunales.",
+          "narrative": "",
+          "relatedSuspects": [
+            "TO"
+          ]
+        },
+        {
+          "id": "c4",
+          "text": "Las consignas de Roma eran poco claras: salvar en lo posible las obras y extenderse por América y las misiones.",
+          "narrative": "",
+          "relatedSuspects": [
+            "FE",
+            "TO"
+          ]
+        },
+        {
+          "id": "c5",
+          "text": "Unos querían no abandonar las obras; a otros les repugnaba muchísimo dejar el hábito religioso.",
+          "narrative": "",
+          "relatedSuspects": [
+            "EG",
+            "ST"
+          ]
+        },
+        {
+          "id": "c6",
+          "text": "En la provincia de Saint-Paul-Trois-Châteaux, casi todos los directores preferían resistir.",
+          "narrative": "",
+          "relatedSuspects": [
+            "HE"
+          ]
+        },
+        {
+          "id": "c7",
+          "text": "En abril de 1903 solo quedaban en el noviciado 30 jóvenes con permiso para partir; 29 se embarcaron.",
+          "narrative": "",
+          "relatedSuspects": [
+            "NV"
+          ]
+        }
+      ],
+      "solution": {
+        "ST": {
+          "row": 0,
+          "col": 5
+        },
+        "PN": {
+          "row": 1,
+          "col": 8
+        },
+        "TO": {
+          "row": 2,
+          "col": 0
+        },
+        "CB": {
+          "row": 3,
+          "col": 3
+        },
+        "FE": {
+          "row": 4,
+          "col": 7
+        },
+        "EG": {
+          "row": 5,
+          "col": 4
+        },
+        "HE": {
+          "row": 6,
+          "col": 2
+        },
+        "JE": {
+          "row": 7,
+          "col": 1
+        },
+        "NV": {
+          "row": 8,
+          "col": 6
+        }
+      }
+    }
+  },
+  {
+    "id": "033-HM",
+    "nombre": "Los alemanes se quedan",
+    "datos_juego": {
+      "Tamano_Cuadricula": "9x9",
+      "gridSize": 9,
+      "categoria": "Guerra y exilio",
+      "rasgos": [
+        "espiritu_familia",
+        "presencia"
+      ],
+      "fuenteHistorica": "Grugliasco · Lanfrey T. 2, cap. 5",
+      "textoClave": "«Los alemanes se quedan; si os vais, os suplantarán», advirtió en 1914 el cónsul de Francia en Río a los hermanos franceses movilizados.",
+      "contextoHistorico": "La movilización del 1 de agosto de 1914 afectaba en teoría a todos los varones franceses hasta los 48 años, también a los hermanos exiliados por las leyes de 1901 y los decretos de 1903. En las provincias jóvenes, como Brasil, el regreso en masa habría arruinado las obras; además, en Brasil Sur trabajaban unos cien hermanos alemanes. Los superiores decidieron no debatir la cuestión en comunidad, dejar marchar a quien insistiera y aconsejar quedarse a quien pidiera consejo.",
+      "solucionExplicacion": "Quien inclinó la balanza fue el cónsul de Río: sin poder decir a los hermanos «quedaos», les advirtió de que los alemanes ocuparían su lugar. El hermano Marie-Nicet, él mismo insumiso, lo contó en su historia manuscrita del Instituto. Gracias también a una carta sin firma de un provincial a las autoridades francesas, solo volvieron de Brasil diecinueve hermanos; pero los insumisos, como Marie-Nicet, ya no pudieron regresar a Francia.",
+      "storyIntro": "Río de Janeiro, 1914. Llega la orden de movilización y los hermanos franceses dudan: ¿volver a luchar por la patria que los expulsó o quedarse con sus alumnos? Alguien pronuncia una frase decisiva. Descubre dónde estaba cada uno y quién convenció a los hermanos de quedarse.",
+      "epilogue": "¡Caso resuelto! Un informe de 1914 contaba 56 hermanos insumisos en Brasil Central y 23 en Brasil Sur. En 1929 el asunto quedó políticamente arreglado, pero hermanos como Marie-Nicet nunca regresaron a Francia. Las obras de Brasil, en cambio, siguieron adelante.",
+      "subtitle": "Guerra y exilio · Grugliasco · 9x9",
+      "badge": "LOS ALEMANES SE QUEDAN · 9x9",
+      "victimId": "MN",
+      "murdererId": "CR",
+      "rooms": {
+        "consulado": {
+          "id": "consulado",
+          "name": "Consulado de Francia en Río",
+          "shortName": "Consulado",
+          "bgColor": "bg-red-100/70",
+          "borderColor": "border-red-700/60",
+          "textColor": "text-red-950",
+          "tagColor": "bg-red-800 text-red-100",
+          "description": "Adonde acudían los franceses movilizados a informarse."
+        },
+        "colegio": {
+          "id": "colegio",
+          "name": "Colegio San José de Río",
+          "shortName": "Colegio",
+          "bgColor": "bg-amber-100/70",
+          "borderColor": "border-amber-700/60",
+          "textColor": "text-amber-950",
+          "tagColor": "bg-amber-800 text-amber-100",
+          "description": "Colegio marista que visitó un senador francés en 1915."
+        },
+        "nunciatura": {
+          "id": "nunciatura",
+          "name": "Nunciatura apostólica de Brasil",
+          "shortName": "Nunciatura",
+          "bgColor": "bg-purple-100/70",
+          "borderColor": "border-purple-700/60",
+          "textColor": "text-purple-950",
+          "tagColor": "bg-purple-800 text-purple-100",
+          "description": "Sede del representante del papa en el país."
+        },
+        "casa_provincial": {
+          "id": "casa_provincial",
+          "name": "Casa provincial de Brasil Central",
+          "shortName": "Casa provincial",
+          "bgColor": "bg-teal-100/70",
+          "borderColor": "border-teal-700/60",
+          "textColor": "text-teal-950",
+          "tagColor": "bg-teal-800 text-teal-100",
+          "description": "Gobierno de la provincia marista del Centro."
+        },
+        "brasil_sur": {
+          "id": "brasil_sur",
+          "name": "Provincia de Brasil Sur",
+          "shortName": "Brasil Sur",
+          "bgColor": "bg-emerald-100/70",
+          "borderColor": "border-emerald-700/60",
+          "textColor": "text-emerald-950",
+          "tagColor": "bg-emerald-800 text-emerald-100",
+          "description": "Donde trabajaban unos cien hermanos alemanes."
+        },
+        "mexico": {
+          "id": "mexico",
+          "name": "Legación de Francia en México",
+          "shortName": "Legación",
+          "bgColor": "bg-orange-100/70",
+          "borderColor": "border-orange-700/60",
+          "textColor": "text-orange-950",
+          "tagColor": "bg-orange-800 text-orange-100",
+          "description": "Representación diplomática francesa en México."
+        },
+        "grugliasco": {
+          "id": "grugliasco",
+          "name": "Casa general de Grugliasco",
+          "shortName": "Grugliasco",
+          "bgColor": "bg-indigo-100/70",
+          "borderColor": "border-indigo-700/60",
+          "textColor": "text-indigo-950",
+          "tagColor": "bg-indigo-800 text-indigo-100",
+          "description": "Sede de los superiores del Instituto en Italia desde el exilio."
+        },
+        "paris": {
+          "id": "paris",
+          "name": "Despachos oficiales de París",
+          "shortName": "París",
+          "bgColor": "bg-blue-100/70",
+          "borderColor": "border-blue-700/60",
+          "textColor": "text-blue-950",
+          "tagColor": "bg-blue-800 text-blue-100",
+          "description": "Donde se trató el caso de los insumisos en 1925."
+        }
+      },
+      "cellRooms": [
+        [
+          "nunciatura",
+          "nunciatura",
+          "colegio",
+          "colegio",
+          "colegio",
+          "consulado",
+          "consulado",
+          "consulado",
+          "consulado"
+        ],
+        [
+          "nunciatura",
+          "nunciatura",
+          "colegio",
+          "colegio",
+          "colegio",
+          "colegio",
+          "consulado",
+          "consulado",
+          "consulado"
+        ],
+        [
+          "nunciatura",
+          "nunciatura",
+          "colegio",
+          "colegio",
+          "colegio",
+          "colegio",
+          "consulado",
+          "consulado",
+          "consulado"
+        ],
+        [
+          "nunciatura",
+          "nunciatura",
+          "casa_provincial",
+          "casa_provincial",
+          "casa_provincial",
+          "grugliasco",
+          "grugliasco",
+          "consulado",
+          "consulado"
+        ],
+        [
+          "nunciatura",
+          "nunciatura",
+          "casa_provincial",
+          "casa_provincial",
+          "casa_provincial",
+          "grugliasco",
+          "grugliasco",
+          "brasil_sur",
+          "brasil_sur"
+        ],
+        [
+          "nunciatura",
+          "nunciatura",
+          "casa_provincial",
+          "casa_provincial",
+          "casa_provincial",
+          "grugliasco",
+          "grugliasco",
+          "brasil_sur",
+          "brasil_sur"
+        ],
+        [
+          "mexico",
+          "mexico",
+          "mexico",
+          "mexico",
+          "grugliasco",
+          "grugliasco",
+          "grugliasco",
+          "brasil_sur",
+          "brasil_sur"
+        ],
+        [
+          "mexico",
+          "mexico",
+          "mexico",
+          "mexico",
+          "grugliasco",
+          "grugliasco",
+          "paris",
+          "brasil_sur",
+          "paris"
+        ],
+        [
+          "paris",
+          "paris",
+          "paris",
+          "paris",
+          "paris",
+          "paris",
+          "paris",
+          "paris",
+          "paris"
+        ]
+      ],
+      "blockedObjects": {
+        "5,4": {
+          "emoji": "✉️",
+          "name": "Carta sin firma",
+          "evidenceCode": "EV-01",
+          "description": "Justificaba la insumisión ante las autoridades francesas."
+        },
+        "4,5": {
+          "emoji": "📜",
+          "name": "Decisión en tres puntos",
+          "evidenceCode": "EV-02",
+          "description": "No debatir en comunidad, dejar marchar, aconsejar quedarse."
+        },
+        "8,6": {
+          "emoji": "📁",
+          "name": "Informe de 1925",
+          "evidenceCode": "EV-03",
+          "description": "Relato de las entrevistas con militares y políticos."
+        },
+        "7,3": {
+          "emoji": "🛂",
+          "name": "Dispensa militar",
+          "evidenceCode": "EV-04",
+          "description": "Liberó a un joven hermano de toda obligación militar en 1915."
+        }
+      },
+      "suspects": [
+        {
+          "id": "MN",
+          "name": "Hermano Marie-Nicet",
+          "role": "Hermano insumiso",
+          "avatar": "🧑‍🏫",
+          "color": "from-amber-600 to-amber-800",
+          "isVictim": true,
+          "clueText": "No respondió a la movilización y ya nunca pudo volver a su país.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "consulado"
+            },
+            {
+              "tipo": "esteDe",
+              "sospechoso": "HA"
+            },
+            {
+              "tipo": "borde",
+              "lado": "norte"
+            }
+          ]
+        },
+        {
+          "id": "CR",
+          "name": "Cónsul de Río",
+          "role": "Cónsul de Francia",
+          "avatar": "🎩",
+          "color": "from-red-600 to-red-800",
+          "isMurderer": true,
+          "clueText": "Franco y lúcido, no podía decir «quedaos», pero lo dio a entender.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "consulado"
+            }
+          ]
+        },
+        {
+          "id": "BA",
+          "name": "Senador Baudin",
+          "role": "Senador en misión",
+          "avatar": "🧔",
+          "color": "from-blue-600 to-blue-800",
+          "clueText": "Abandonar aquellas obras que honraban a Francia le parecía «un crimen o una gran estupidez».",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "colegio"
+            },
+            {
+              "tipo": "surDe",
+              "sospechoso": "CR"
+            }
+          ]
+        },
+        {
+          "id": "NU",
+          "name": "Nuncio apostólico",
+          "role": "Representante del papa",
+          "avatar": "🙏",
+          "color": "from-emerald-600 to-emerald-800",
+          "clueText": "Le parecía ilógico volver a escondidas a un país que había rechazado sus servicios.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "nunciatura"
+            },
+            {
+              "tipo": "borde",
+              "lado": "oeste"
+            }
+          ]
+        },
+        {
+          "id": "PV",
+          "name": "Hermano provincial",
+          "role": "Provincial del Centro",
+          "avatar": "🧑‍💼",
+          "color": "from-purple-600 to-purple-800",
+          "clueText": "Escribió a las autoridades francesas para justificar a sus hermanos.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "casa_provincial"
+            },
+            {
+              "tipo": "filaObjeto",
+              "objeto": "4,5"
+            },
+            {
+              "tipo": "oesteDe",
+              "sospechoso": "BA"
+            }
+          ]
+        },
+        {
+          "id": "HA",
+          "name": "Hermano alemán",
+          "role": "Uno de los cien de la provincia",
+          "avatar": "🧑",
+          "color": "from-stone-600 to-stone-800",
+          "clueText": "Como sus compatriotas, no tenía que volver a Europa a luchar.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "brasil_sur"
+            }
+          ]
+        },
+        {
+          "id": "LE",
+          "name": "Hermano Léonida (François Garrigue)",
+          "role": "Joven hermano expatriado",
+          "avatar": "🧒",
+          "color": "from-teal-600 to-teal-800",
+          "clueText": "Partió en 1902, antes de la edad militar, y fue dispensado de toda obligación en 1915.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "mexico"
+            }
+          ]
+        },
+        {
+          "id": "SR",
+          "name": "Hermano Stratonique",
+          "role": "Superior general",
+          "avatar": "👴",
+          "color": "from-rose-600 to-rose-800",
+          "clueText": "Pidió al ministro de la guerra dispensar a los hermanos declarados inútiles.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "grugliasco"
+            },
+            {
+              "tipo": "surDe",
+              "sospechoso": "LE"
+            }
+          ]
+        },
+        {
+          "id": "JP",
+          "name": "Hermano Joseph Prosper",
+          "role": "Enviado de los superiores",
+          "avatar": "📋",
+          "color": "from-indigo-600 to-indigo-800",
+          "clueText": "En 1925 se entrevistó con militares y hombres políticos por el caso de los insumisos.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "paris"
+            },
+            {
+              "tipo": "columnaObjeto",
+              "objeto": "4,5"
+            }
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "id": "c1",
+          "text": "La movilización del 1 de agosto de 1914 afectaba a todos los varones franceses hasta los 48 años.",
+          "narrative": "",
+          "relatedSuspects": [
+            "MN"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "En abril y mayo de 1915, un senador francés visitó el colegio marista de San José de Río.",
+          "narrative": "",
+          "relatedSuspects": [
+            "BA"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "Los provinciales del Centro consultaron al representante del papa en Brasil.",
+          "narrative": "",
+          "relatedSuspects": [
+            "NU",
+            "PV"
+          ]
+        },
+        {
+          "id": "c4",
+          "text": "Los superiores pidieron abstenerse de debatir en comunidad esta cuestión candente.",
+          "narrative": "",
+          "relatedSuspects": [
+            "SR"
+          ]
+        },
+        {
+          "id": "c5",
+          "text": "Al empezar la guerra, de los 140 hermanos alemanes en misiones, 100 estaban en Brasil Sur.",
+          "narrative": "",
+          "relatedSuspects": [
+            "HA"
+          ]
+        },
+        {
+          "id": "c6",
+          "text": "Los jóvenes que se marchaban al extranjero antes de ser llamados a filas quedaban dispensados si no volvían en diez años.",
+          "narrative": "",
+          "relatedSuspects": [
+            "LE"
+          ]
+        },
+        {
+          "id": "c7",
+          "text": "La carta del provincial no iba firmada y, por tanto, carecía de todo valor jurídico.",
+          "narrative": "",
+          "relatedSuspects": [
+            "PV",
+            "JP"
+          ]
+        }
+      ],
+      "solution": {
+        "MN": {
+          "row": 0,
+          "col": 8
+        },
+        "CR": {
+          "row": 1,
+          "col": 6
+        },
+        "BA": {
+          "row": 2,
+          "col": 3
+        },
+        "NU": {
+          "row": 3,
+          "col": 0
+        },
+        "PV": {
+          "row": 4,
+          "col": 2
+        },
+        "HA": {
+          "row": 5,
+          "col": 7
+        },
+        "LE": {
+          "row": 6,
+          "col": 1
+        },
+        "SR": {
+          "row": 7,
+          "col": 4
+        },
+        "JP": {
+          "row": 8,
+          "col": 5
+        }
+      }
+    }
   }
 ];

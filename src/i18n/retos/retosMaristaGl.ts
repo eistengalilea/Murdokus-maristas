@@ -848,6 +848,194 @@ export const RETOS_MARISTA_GL: Record<string, RetoTraduccion> = {
       }
     }
   },
+  "028-HM": {
+    "nombre": "A escola baleira",
+    "categoria": "As primeiras escolas",
+    "fuenteHistorica": "La Valla · Lanfrey T. 1, cap. 3",
+    "textoClave": "No verán de 1819, a casa dos irmáns impuxérase como o único lugar de instrución para os rapaces do núcleo de La Valla.",
+    "contextoHistorico": "Jean Montmartin, mestre casado e con diploma de 2.º grao, ensinaba en La Valla por 100 F ao ano e o que pagaban os seus alumnos, pero sen local escolar. Desde novembro de 1817, os irmáns, sen ningún título, comezaron a recoller nenos pobres na casa mercada coa axuda do párroco Rebod. Segundo a memoria Bourdin, o mestre era «xogador, borracho», e os pais preferían os irmáns.",
+    "solucionExplicacion": "O «culpable» foi o irmán Jean-Marie Granjon: comezou reunindo dous pequenos pobres e axiña todos os pais querían entregarlle os seus fillos. O párroco Rebod reprochoullo a Champagnat: «Vostede é a causa de que este mestre se vexa na rúa». Montmartin tivo que retirarse polo Santos de 1819.",
+    "storyIntro": "La Valla, 1818-1819. O mestre da vila ve como os seus bancos quedan baleiros semana tras semana, e o párroco está furioso. Quen lle quitou os alumnos? Sitúa a cada quen no seu lugar e descóbreo.",
+    "epilogue": "Caso resolto! O irmán Jean-Marie e os seus compañeiros gañaron a confianza dos pais sen diploma ningún. «Imos á escola —respondeulle Champagnat ao párroco—, e se son eu quen os trae, bóteos fóra». Desde 1819, a escola dos irmáns foi a escola de La Valla.",
+    "subtitle": "As primeiras escolas · La Valla · 5x5",
+    "badge": "A ESCOLA BALEIRA · 5x5",
+    "rooms": {
+      "casa_hermanos": {
+        "name": "Casa dos irmáns",
+        "shortName": "Casa irmáns",
+        "description": "Casa Bonner, onde os irmáns acollían e ensinaban os nenos pobres."
+      },
+      "casa_parroquial": {
+        "name": "Casa reitoral de La Valla",
+        "shortName": "Reitoral",
+        "description": "Residencia do párroco Rebod."
+      },
+      "iglesia": {
+        "name": "Igrexa de La Valla",
+        "shortName": "Igrexa",
+        "description": "Templo onde o vicario predicaba e catequizaba."
+      },
+      "plaza": {
+        "name": "Praza da vila",
+        "shortName": "Praza",
+        "description": "Centro do núcleo de La Valla, onde se cruzaban os veciños."
+      },
+      "despensa": {
+        "name": "Despensa dos irmáns",
+        "shortName": "Despensa",
+        "description": "Onde se gardaba a comida para os nenos pobres."
+      }
+    },
+    "blockedObjects": {
+      "1,3": {
+        "name": "Medida de patacas",
+        "description": "Un «bicher» de patacas mercado para que comesen os nenos pobres."
+      },
+      "2,2": {
+        "name": "Contrato do 26 de abril de 1818",
+        "description": "Compra definitiva da casa dos irmáns, na que colaborou o párroco."
+      },
+      "4,1": {
+        "name": "Catecismo",
+        "description": "Champagnat ensinaba a aprendelo de memoria e despois explicábao con preguntas sinxelas."
+      }
+    },
+    "suspects": {
+      "JM": {
+        "name": "Jean Montmartin",
+        "role": "Mestre de La Valla",
+        "clueText": "Cobraba 100 F e o que pagaban 40 alumnos no inverno e 25 no verán."
+      },
+      "GR": {
+        "name": "Irmán Jean-Marie Granjon",
+        "role": "Primeiro discípulo",
+        "clueText": "Comezou reunindo dous pequenos pobres; os pais, contentos, querían entregarlle os seus."
+      },
+      "RE": {
+        "name": "Párroco Rebod",
+        "role": "Párroco de La Valla",
+        "clueText": "Ao principio non quixo gastar nunha casa para escola, pero acabou dando diñeiro."
+      },
+      "MC": {
+        "name": "Marcelino Champagnat",
+        "role": "Vicario",
+        "clueText": "Máis ca unha escola, buscaba un lugar para un «oratorio» cos seus primeiros discípulos."
+      },
+      "PA": {
+        "name": "Pai de familia",
+        "role": "Veciño de La Valla",
+        "clueText": "Coma tantos outros, prefería confiarlles o seu fillo aos irmáns antes ca ao mestre."
+      }
+    },
+    "clues": {
+      "c1": {
+        "text": "O mestre ensinaba sen local escolar, algo corrente naquela época."
+      },
+      "c2": {
+        "text": "O primeiro ano, os irmáns alimentaban e ensinaban doce nenos pobres."
+      },
+      "c3": {
+        "text": "O párroco colaborou na compra definitiva da casa dos irmáns, o 26 de abril de 1818."
+      },
+      "c4": {
+        "text": "«Vostede é a causa de que este mestre se vexa na rúa», reprochoulle o párroco ao vicario."
+      }
+    }
+  },
+  "029-HM": {
+    "nombre": "O mestre de Sardier",
+    "categoria": "As primeiras escolas",
+    "fuenteHistorica": "La Valla · Lanfrey T. 1, cap. 3",
+    "textoClave": "Cara a 1818, Champagnat colocou na aldea de Sardier un mozo mestre, Claude Maisonneuve, aloxado e alimentado de balde por unha familia de labregos.",
+    "contextoHistorico": "Sardier, na parte alta da parroquia de La Valla, só tiña tres familias de labregos, pero estaba no centro das aldeas do alto val do Gier. Cando o seu mestre, Jean-Baptiste Galley, marchou en 1818 a Saint-Julien-en-Jarez, Champagnat enviou un mozo que coñecía o método simultáneo. Louise Duvernay e a súa irmá contárono no proceso de beatificación.",
+    "solucionExplicacion": "O «neno» era Claude Maisonneuve, o mozo mestre. Ao velo chegar, a nai dixo: «Este Sr. Champagnat está de broma: mándame un neno; xa teño abondo!». Cando o viu traballar, falou doutra maneira. En maio de 1819, Champagnat chamouno ao centro da parroquia para axudar a formar os seus irmáns no ensino.",
+    "storyIntro": "Sardier, 1818. Unha nai de seis fillos abre a porta e atopa un rapaz co seu fato: o vicario mándallo para que viva na súa casa. «Xa teño abondo!». Quen é o recén chegado?",
+    "epilogue": "Caso resolto! O mozo Maisonneuve resultou un bo mestre, e a nai acabou dándolle ás agachadas manteiga, queixo e outros alimentos ao vicario para os seus irmáns e para os moitos pobres que coidaba. Cada mes, Champagnat visitaba a súa «querida escoliña».",
+    "subtitle": "As primeiras escolas · La Valla · 5x5",
+    "badge": "O MESTRE DE SARDIER · 5x5",
+    "rooms": {
+      "casa_duvernay": {
+        "name": "Casa da familia Duvernay",
+        "shortName": "Casa Duvernay",
+        "description": "Fogar de labregos onde se aloxou o mozo mestre."
+      },
+      "escuelita": {
+        "name": "Escoliña de Sardier",
+        "shortName": "Escoliña",
+        "description": "Local improvisado ao que acudían os nenos das aldeas veciñas."
+      },
+      "lecheria": {
+        "name": "Leitería da granxa",
+        "shortName": "Leitería",
+        "description": "Onde se facían a manteiga e o queixo."
+      },
+      "saint_julien": {
+        "name": "Escola de Saint-Julien-en-Jarez",
+        "shortName": "Saint-Julien",
+        "description": "Praza mellor pagada á que marchou o antigo mestre de Sardier."
+      },
+      "casa_hermanos": {
+        "name": "Casa dos irmáns de La Valla",
+        "shortName": "La Valla",
+        "description": "Onde Champagnat chamaría o mozo para formar os seus irmáns."
+      }
+    },
+    "blockedObjects": {
+      "4,0": {
+        "name": "Manteiga e queixo",
+        "description": "Alimentos que a nai lle daba en segredo ao vicario."
+      },
+      "1,0": {
+        "name": "Recompensas",
+        "description": "Premios que o vicario daba cada mes aos alumnos aplicados."
+      },
+      "3,2": {
+        "name": "Diploma de 3.º grao",
+        "description": "Título que Galley obtivo o 12 de decembro de 1816."
+      }
+    },
+    "suspects": {
+      "MD": {
+        "name": "Nai Duvernay",
+        "role": "Nai de seis fillos",
+        "clueText": "Deulle de comer de balde ao mozo mestre, aínda que ao principio protestou."
+      },
+      "CM": {
+        "name": "Claude Maisonneuve",
+        "role": "Mozo mestre",
+        "clueText": "Viña dos arredores de Marlhes e coñecía o método simultáneo."
+      },
+      "MC": {
+        "name": "Marcelino Champagnat",
+        "role": "Vicario",
+        "clueText": "Cada mes facía un exame e rifaba con suavidade a quen non traballaba abondo."
+      },
+      "LD": {
+        "name": "Louise Duvernay",
+        "role": "Filla da familia",
+        "clueText": "Anos despois deu testemuño no proceso de beatificación de Champagnat."
+      },
+      "JG": {
+        "name": "Jean-Baptiste Galley",
+        "role": "Antigo mestre de Sardier",
+        "clueText": "Casado e en busca dunha praza lucrativa, practicaba o método individual."
+      }
+    },
+    "clues": {
+      "c1": {
+        "text": "A aldea só tiña tres familias de labregos, pero quedaba no centro das aldeas do alto Gier."
+      },
+      "c2": {
+        "text": "O mozo mestre vivía cunha familia e comía de balde na súa mesa."
+      },
+      "c3": {
+        "text": "O antigo mestre marchou en 1818, cando outro concello lle asegurou aloxamento e 300 F."
+      },
+      "c4": {
+        "text": "O vicario só dispoñía do seu salario para alimentar os seus irmáns e os seus pobres."
+      }
+    }
+  },
   "010-HM": {
     "nombre": "O mozo de Les Palais",
     "categoria": "Fundación",
@@ -1869,6 +2057,228 @@ export const RETOS_MARISTA_GL: Record<string, RetoTraduccion> = {
       },
       "c4": {
         "text": "Na súa última entrevista, o fundador encomendoulle os seus irmáns ao superior dos padres."
+      }
+    }
+  },
+  "030-HM": {
+    "nombre": "Dotes para tres homes",
+    "categoria": "A vida do mestre",
+    "fuenteHistorica": "L’Hermitage · Lanfrey T. 1, cap. 12",
+    "textoClave": "En setembro de 1843, o párroco de Mornant obtivo dos superiores o traslado do irmán Avit: «Ten dotes para tres homes, pero hai moito que puír».",
+    "contextoHistorico": "Henri Bilon (1819-1892), o irmán Avit, chegou a Mornant (Rhône) en 1842 como adxunto, despois de ser vítima dunha «odiosa calumnia» como director en Saint-Genest-Malifaux. Os alumnos eran moi indisciplinados na escola e na igrexa. A súa autobiografía, ao comezo dos Anais do instituto, describe a vida diaria do mestre de escola nas vilas de Francia entre 1840 e 1860.",
+    "solucionExplicacion": "O responsable foi o párroco Vernet. O irmán Avit advertiulle de que o vicario Perrichon fumaba e bromeaba cos monaguillos antes da misa; despois tivo que frear o propio párroco, que entraba na súa clase a escoller monaguillos sen miramentos e o acusaba de querer gobernar a parroquia. Vernet pediulles o seu cambio aos superiores, suavizándoo cun eloxio.",
+    "storyIntro": "Mornant, 1843. Un irmán novo e enérxico puxo orde na escola e na igrexa… quizais de máis. Alguén lles pediu aos superiores que o leven. Sitúa a cada quen e descobre quen pediu o seu traslado.",
+    "epilogue": "Caso resolto! O irmán Avit pasou a Bougé-Chambalud e, en 1848, con só 29 anos, foi nomeado visitador de case todas as escolas dos Irmáns Maristas. A súa historia mostra como o irmán mestre, co seu diploma, deixou de ser o servente do párroco para converterse no seu socio.",
+    "subtitle": "A vida do mestre · L’Hermitage · 7x7",
+    "badge": "DOTES PARA TRES HOMES · 7x7",
+    "rooms": {
+      "casa_parroquial": {
+        "name": "Casa reitoral de Mornant",
+        "shortName": "Casa reitoral",
+        "description": "Residencia do párroco Vernet."
+      },
+      "sacristia": {
+        "name": "Sancristía",
+        "shortName": "Sancristía",
+        "description": "Onde os monaguillos agardaban a misa de cada mañá."
+      },
+      "escuela": {
+        "name": "Escola dos irmáns",
+        "shortName": "Escola",
+        "description": "Clase dos maiores, con alumnos moi indisciplinados."
+      },
+      "iglesia": {
+        "name": "Igrexa de Mornant",
+        "shortName": "Igrexa",
+        "description": "Templo onde os alumnos aprenderon a entrar de dous en dous e en silencio."
+      },
+      "plaza": {
+        "name": "Praza de Mornant",
+        "shortName": "Praza",
+        "description": "Desde alí os veciños miraban pasar os alumnos."
+      },
+      "hermitage": {
+        "name": "Casa nai de L’Hermitage",
+        "shortName": "L’Hermitage",
+        "description": "Sede dos superiores que decidían os destinos."
+      }
+    },
+    "blockedObjects": {
+      "2,5": {
+        "name": "Tabaco do vicario",
+        "description": "Fumaba antes da misa de cada mañá."
+      },
+      "3,0": {
+        "name": "Velas apagadas",
+        "description": "Catro monaguillos cantaban sen luz a misa de defuntos."
+      },
+      "5,4": {
+        "name": "Lista de destinos",
+        "description": "Cada ano os superiores fixaban onde ía cada irmán."
+      }
+    },
+    "suspects": {
+      "AV": {
+        "name": "Irmán Avit (Henri Bilon)",
+        "role": "Novo adxunto",
+        "clueText": "En dous domingos conseguiu o que non se lograra en anos: alumnos en orde."
+      },
+      "VE": {
+        "name": "Párroco Vernet",
+        "role": "Párroco de Mornant",
+        "clueText": "Acusaba o irmán de querer gobernar a parroquia no seu lugar."
+      },
+      "PE": {
+        "name": "Vicario Perrichon",
+        "role": "Vicario da parroquia",
+        "clueText": "Levou unha boa reprimenda e gardoulle xenreira ao irmán."
+      },
+      "TH": {
+        "name": "Irmán Théophile",
+        "role": "Director",
+        "clueText": "Malia os seus esforzos e os do párroco, non lograba disciplinar os alumnos."
+      },
+      "MO": {
+        "name": "Monaguillo",
+        "role": "Un dos catro cantores",
+        "clueText": "Sabía de memoria a misa de defuntos e cantábaa entre bromas."
+      },
+      "PF": {
+        "name": "Pai enfurecido",
+        "role": "Veciño de Mornant",
+        "clueText": "Quería pegarlle ao irmán director porque o seu fillo fora castigado."
+      },
+      "FR": {
+        "name": "Irmán François (Gabriel Rivat)",
+        "role": "Superior xeral",
+        "clueText": "Recibía as peticións dos párrocos sobre os irmáns."
+      }
+    },
+    "clues": {
+      "c1": {
+        "text": "O vicario fumaba e bromeaba cos monaguillos antes da misa de cada mañá."
+      },
+      "c2": {
+        "text": "Gañada a confianza do párroco, o irmán advertiuno das neglixencias dos seus vicarios."
+      },
+      "c3": {
+        "text": "Un día, o irmán agarrou polo pescozo a un pai que lle quería pegar ao director."
+      },
+      "c4": {
+        "text": "«Sigan ben a este irmán. Ten dotes para tres homes, pero hai moito que puír»."
+      }
+    }
+  },
+  "031-HM": {
+    "nombre": "O crucifixo da escola",
+    "categoria": "Fronte á República laica",
+    "fuenteHistorica": "Saint-Genis-Laval · Lanfrey T. 1, cap. 18",
+    "textoClave": "Coa lei do 28 de marzo de 1882, os crucifixos debían retirarse das escolas públicas e nelas xa non se podía ensinar o catecismo.",
+    "contextoHistorico": "Desde 1878, moitos prefectos republicanos laicizaban escolas públicas dirixidas por congregacións. As leis do 16 de xuño de 1881 esixiron o diploma a todos os mestres e a gratuidade; a de 1882 estableceu o ensino laico e obrigatorio. Os Irmáns Maristas dirixían entón 396 escolas públicas e 108 libres. O irmán Nestor, superior xeral desde 1880, pediulles consello aos bispos.",
+    "solucionExplicacion": "O responsable foi o prefecto, encargado de laicizar a escola pública. Seguindo o consello dos bispos, o irmán Nestor pediulles aos irmáns conservar todo o posible as escolas municipais, rezar e dar o catecismo fóra do horario escolar e negarse en absoluto a retirar os crucifixos. Cando unha escola era laicizada, un comité católico abría unha escola libre sostida por subscrición.",
+    "storyIntro": "Unha escola municipal, 1882. Unha mañá chega alguén cunha orde: hai que descolgar o crucifixo da aula. O irmán director négase. Quen veu laicizar a súa escola?",
+    "epilogue": "Caso resolto! A laicización avanzou amodo. En 1887 os irmáns sufriran 143 laicizacións, pero dos seus 18.618 alumnos de escolas públicas, 10.931 seguíronos ás escolas libres. En 1893 deixaron as súas sete últimas escolas públicas, con tantos alumnos coma en 1880.",
+    "subtitle": "Fronte á República laica · Saint-Genis-Laval · 7x7",
+    "badge": "O CRUCIFIXO DA ESCOLA · 7x7",
+    "rooms": {
+      "escuela_municipal": {
+        "name": "Escola municipal",
+        "shortName": "Escola municipal",
+        "description": "Escola pública dirixida polos irmáns."
+      },
+      "casa_madre": {
+        "name": "Casa nai de Saint-Genis-Laval",
+        "shortName": "Saint-Genis",
+        "description": "Desde alí o superior xeral enviaba as súas circulares."
+      },
+      "obispado": {
+        "name": "Bispado",
+        "shortName": "Bispado",
+        "description": "Onde os bispos aconsellaban a resistencia legal."
+      },
+      "ministerio": {
+        "name": "Ministerio de Instrución pública",
+        "shortName": "Ministerio",
+        "description": "Despacho do ministro en París."
+      },
+      "escuela_libre": {
+        "name": "Escola libre",
+        "shortName": "Escola libre",
+        "description": "Aberta por un comité católico e sostida por subscrición."
+      },
+      "academia": {
+        "name": "Inspección da Academia de Lyon",
+        "shortName": "Academia",
+        "description": "Oficina dos inspectores de ensino."
+      }
+    },
+    "blockedObjects": {
+      "2,5": {
+        "name": "Crucifixo",
+        "description": "Os irmáns debían negarse en absoluto a retiralo."
+      },
+      "1,4": {
+        "name": "Circular do irmán Nestor",
+        "description": "Pedía conservar todo o posible as escolas municipais."
+      },
+      "5,1": {
+        "name": "Dinario das escolas católicas",
+        "description": "Subscrición para fundar escolas libres."
+      },
+      "4,3": {
+        "name": "Diploma",
+        "description": "Obrigatorio para todos os mestres desde 1881."
+      }
+    },
+    "suspects": {
+      "HD": {
+        "name": "Irmán director",
+        "role": "Mestre de escola pública",
+        "clueText": "Seguía a consigna: rezar e dar o catecismo fóra do horario de clase."
+      },
+      "PR": {
+        "name": "Prefecto republicano",
+        "role": "Representante do Estado",
+        "clueText": "Chegaba coa orde de laicizar a escola e retirar os emblemas relixiosos."
+      },
+      "NE": {
+        "name": "Irmán Nestor",
+        "role": "Superior xeral (1880-1883)",
+        "clueText": "Nacido no Gard, foi elixido con só 42 anos e 29 votos de 47."
+      },
+      "OB": {
+        "name": "Bispo consultado",
+        "role": "Conselleiro do superior",
+        "clueText": "Aconsellaba vixiar a escola laica e practicar a resistencia legal."
+      },
+      "PB": {
+        "name": "Paul Bert",
+        "role": "Ministro de Instrución pública (1881-1882)",
+        "clueText": "Anticlerical, foi un dos fundadores do ensino gratuíto, laico e obrigatorio."
+      },
+      "CC": {
+        "name": "Presidente do comité católico",
+        "role": "Notable da parroquia",
+        "clueText": "Recollía donativos para manter os irmáns expulsados e os seus alumnos."
+      },
+      "CO": {
+        "name": "Inspector Courvière",
+        "role": "Inspector de ensino (1878)",
+        "clueText": "Criticaba que as congregacións mandasen á clase mestres apenas iniciados."
+      }
+    },
+    "clues": {
+      "c1": {
+        "text": "As leis do 16 de xuño de 1881 esixiron o diploma a todos os mestres, públicos ou privados."
+      },
+      "c2": {
+        "text": "Antes de dar consignas, o superior xeral informouse polos bispos sobre a conduta que había que seguir."
+      },
+      "c3": {
+        "text": "A lei do 28 de marzo de 1882 estableceu o ensino laico e obrigatorio."
+      },
+      "c4": {
+        "text": "Cando unha escola pública era laicizada, un comité católico creaba unha escola libre sostida por subscrición."
       }
     }
   },
@@ -3062,6 +3472,286 @@ export const RETOS_MARISTA_GL: Record<string, RetoTraduccion> = {
       },
       "c7": {
         "text": "O procurador dos Padres Maristas recibira a orde de non dicirlles nada aos irmáns, «moi susceptibles»."
+      }
+    }
+  },
+  "032-HM": {
+    "nombre": "As obras ou a congregación?",
+    "categoria": "Fronte á República laica",
+    "fuenteHistorica": "Saint-Genis-Laval · Lanfrey T. 1, cap. 21",
+    "textoClave": "En 1903, os superiores seguiron o plan do Sr. Auguste Prénat: irmáns secularizados de verdade, secularizados pro forma, anciáns nas casas nai e exiliados.",
+    "contextoHistorico": "En xuño de 1902, o ministerio Combes decidiu acabar coas congregacións. O 18 de marzo de 1903 rexeitouse a autorización dos Irmáns Maristas e o 9 de abril un decreto anulou o seu recoñecemento de 1851. Nas comunidades había dous bloques: uns querían salvar as obras en Francia secularizándose; outros, conservar a vida relixiosa e o hábito, aínda que fose no exilio. Desde Roma, o cardeal Ferrata deu o 9 de decembro de 1902 instrucións moi restritivas sobre a secularización.",
+    "solucionExplicacion": "O plan que se impuxo foi o de Auguste Prénat, secretario do Comité de Defensa de Saint-Étienne, aprobado polo arcebispado. Ao recibir a orde de peche, o director daba 15 días de vacacións, pedía a súa carta de secularización, vestíase de civil e reabría a escola cun novo contrato. O irmán Stanislas, director en Thizy, preferiría agardar os acontecementos aínda a risco de ser expulsado pola forza, pero non o apoiaron nin as autoridades locais nin todos os seus irmáns.",
+    "storyIntro": "Thizy, primavera de 1903. O irmán director quere resistir co hábito posto ata o final, pero chega á súa escola un plan que o cambia todo: roupa civil e novos contratos. Descobre onde estaba cada quen e quen inspirou a secularización.",
+    "epilogue": "Caso resolto! A finais de 1903, das 605 escolas maristas, 414 seguían dirixidas por irmáns secularizados. Uns 1.200 irmáns saíron de Francia, uns 1.000 deixaron a congregación, uns 1.500 secularizáronse e uns 450 anciáns ou enfermos quedaron nas casas provinciais. Os profesos resistiron: só saíu do instituto un 5 %.",
+    "subtitle": "Fronte á República laica · Saint-Genis-Laval · 9x9",
+    "badge": "AS OBRAS OU A CONGREGACIÓN? · 9x9",
+    "rooms": {
+      "thizy": {
+        "name": "Escola de Thizy",
+        "shortName": "Thizy",
+        "description": "Escola do Rhône dirixida polo irmán Stanislas."
+      },
+      "saint_genis": {
+        "name": "Casa nai de Saint-Genis-Laval",
+        "shortName": "Saint-Genis",
+        "description": "Sede dos superiores ata o exilio en Italia."
+      },
+      "ministerio": {
+        "name": "Goberno Combes",
+        "shortName": "Goberno",
+        "description": "Ministerio decidido a acabar coas congregacións."
+      },
+      "roma": {
+        "name": "Congregación de Bispos e Regulares",
+        "shortName": "Roma",
+        "description": "Oficina romana que deu instrucións sobre a secularización."
+      },
+      "hermitage": {
+        "name": "Casa de L’Hermitage",
+        "shortName": "L’Hermitage",
+        "description": "Alí enviáronse uns corenta anciáns para protestar en caso de expulsión."
+      },
+      "saint_paul": {
+        "name": "Provincia de Saint-Paul-Trois-Châteaux",
+        "shortName": "Saint-Paul",
+        "description": "Provincia do sur con moitos directores dispostos a resistir."
+      },
+      "souvigny": {
+        "name": "Escola de Souvigny",
+        "shortName": "Souvigny",
+        "description": "Escola que seguiu aberta cun director secularizado."
+      },
+      "varennes": {
+        "name": "Noviciado de Varennes",
+        "shortName": "Varennes",
+        "description": "Casa de formación que se foi baleirando desde decembro de 1902."
+      }
+    },
+    "blockedObjects": {
+      "2,2": {
+        "name": "Decreto do 9 de abril de 1903",
+        "description": "Anulou a autorización como asociación do ano 1851."
+      },
+      "6,5": {
+        "name": "Instrucións do 9 de decembro de 1902",
+        "description": "Os secularizados seguían sendo relixiosos, cos seus votos."
+      },
+      "8,4": {
+        "name": "Pasaxe a Siria",
+        "description": "Para os novicios con permiso dos seus pais para partir."
+      }
+    },
+    "suspects": {
+      "ST": {
+        "name": "Irmán Stanislas (M. Subrin)",
+        "role": "Irmán director",
+        "clueText": "Preferiría agardar os acontecementos, aínda a risco de ser expulsado pola forza."
+      },
+      "PN": {
+        "name": "Auguste Prénat",
+        "role": "Secretario do Comité de Defensa de Saint-Étienne",
+        "clueText": "Desexaba unha secularización ampla, real e non só de fachada."
+      },
+      "TO": {
+        "name": "Irmán Théophane",
+        "role": "Superior xeral",
+        "clueText": "Os superiores atrasaron todo o posible e agardaron o recurso de casación."
+      },
+      "CB": {
+        "name": "Émile Combes",
+        "role": "Presidente do Consello",
+        "clueText": "Quince días despois de formar goberno, mandou pechar 135 escolas congregantes."
+      },
+      "FE": {
+        "name": "Cardeal Ferrata",
+        "role": "Cardeal da curia",
+        "clueText": "Advertiu que os secularizados seguían sendo relixiosos, con case as mesmas obrigas."
+      },
+      "EG": {
+        "name": "Irmán Émile-Gabriel",
+        "role": "Cronista",
+        "clueText": "Escribiu que os sucesos crearan dous bloques entre os irmáns."
+      },
+      "HE": {
+        "name": "Irmán Hermeland",
+        "role": "Testemuña de 1902",
+        "clueText": "Segundo el, case todos os directores estaban «pola resistencia ata a morte»."
+      },
+      "JE": {
+        "name": "Irmán Joseph-Eugène",
+        "role": "Director secularizado",
+        "clueText": "Preguntábase se os seus novos adxuntos «escaparan do cárcere»."
+      },
+      "NV": {
+        "name": "Novicio de Varennes",
+        "role": "Mozo en formación",
+        "clueText": "Respondeu á chamada do 22 de abril e embarcou cara a Oriente."
+      }
+    },
+    "clues": {
+      "c1": {
+        "text": "En xuño de 1902, o novo goberno ordenou pechar 135 escolas congregantes abertas sen autorización."
+      },
+      "c2": {
+        "text": "Segundo o plan, o director daba 15 días de vacacións, pedía a carta de secularización e vestíase de civil."
+      },
+      "c3": {
+        "text": "Aínda rexeitada a autorización, os superiores agardaron o resultado ante os tribunais."
+      },
+      "c4": {
+        "text": "As consignas de Roma eran pouco claras: salvar no posible as obras e estenderse por América e as misións."
+      },
+      "c5": {
+        "text": "Uns querían non abandonar as obras; a outros repugnáballes moitísimo deixar o hábito relixioso."
+      },
+      "c6": {
+        "text": "Na provincia de Saint-Paul-Trois-Châteaux, case todos os directores preferían resistir."
+      },
+      "c7": {
+        "text": "En abril de 1903 só quedaban no noviciado 30 mozos con permiso para partir; 29 embarcaron."
+      }
+    }
+  },
+  "033-HM": {
+    "nombre": "Os alemáns quédanse",
+    "categoria": "Guerra e exilio",
+    "fuenteHistorica": "Grugliasco · Lanfrey T. 2, cap. 5",
+    "textoClave": "«Os alemáns quédanse; se marchades, suplantaranvos», advertiu en 1914 o cónsul de Francia en Río aos irmáns franceses mobilizados.",
+    "contextoHistorico": "A mobilización do 1 de agosto de 1914 afectaba en teoría a todos os homes franceses ata os 48 anos, tamén aos irmáns exiliados polas leis de 1901 e os decretos de 1903. Nas provincias novas, como Brasil, o regreso en masa arruinaría as obras; ademais, en Brasil Sur traballaban uns cen irmáns alemáns. Os superiores decidiron non debater a cuestión en comunidade, deixar marchar a quen insistise e aconsellar quedar a quen pedise consello.",
+    "solucionExplicacion": "Quen inclinou a balanza foi o cónsul de Río: sen poder dicirlles aos irmáns «quedade», advertiulles de que os alemáns ocuparían o seu lugar. O irmán Marie-Nicet, el mesmo insubmiso, contouno na súa historia manuscrita do Instituto. Grazas tamén a unha carta sen sinatura dun provincial ás autoridades francesas, só volveron do Brasil dezanove irmáns; pero os insubmisos, como Marie-Nicet, xa non puideron regresar a Francia.",
+    "storyIntro": "Río de Xaneiro, 1914. Chega a orde de mobilización e os irmáns franceses dubidan: volver loitar pola patria que os expulsou ou quedar cos seus alumnos? Alguén pronuncia unha frase decisiva. Descobre onde estaba cada quen e quen convenceu os irmáns de quedar.",
+    "epilogue": "Caso resolto! Un informe de 1914 contaba 56 irmáns insubmisos en Brasil Central e 23 en Brasil Sur. En 1929 o asunto quedou politicamente arranxado, pero irmáns como Marie-Nicet nunca regresaron a Francia. As obras do Brasil, en cambio, seguiron adiante.",
+    "subtitle": "Guerra e exilio · Grugliasco · 9x9",
+    "badge": "OS ALEMÁNS QUÉDANSE · 9x9",
+    "rooms": {
+      "consulado": {
+        "name": "Consulado de Francia en Río",
+        "shortName": "Consulado",
+        "description": "Onde acudían os franceses mobilizados para informarse."
+      },
+      "colegio": {
+        "name": "Colexio San Xosé de Río",
+        "shortName": "Colexio",
+        "description": "Colexio marista que visitou un senador francés en 1915."
+      },
+      "nunciatura": {
+        "name": "Nunciatura apostólica do Brasil",
+        "shortName": "Nunciatura",
+        "description": "Sede do representante do papa no país."
+      },
+      "casa_provincial": {
+        "name": "Casa provincial de Brasil Central",
+        "shortName": "Casa provincial",
+        "description": "Goberno da provincia marista do Centro."
+      },
+      "brasil_sur": {
+        "name": "Provincia de Brasil Sur",
+        "shortName": "Brasil Sur",
+        "description": "Onde traballaban uns cen irmáns alemáns."
+      },
+      "mexico": {
+        "name": "Legación de Francia en México",
+        "shortName": "Legación",
+        "description": "Representación diplomática francesa en México."
+      },
+      "grugliasco": {
+        "name": "Casa xeral de Grugliasco",
+        "shortName": "Grugliasco",
+        "description": "Sede dos superiores do Instituto en Italia desde o exilio."
+      },
+      "paris": {
+        "name": "Despachos oficiais de París",
+        "shortName": "París",
+        "description": "Onde se tratou o caso dos insubmisos en 1925."
+      }
+    },
+    "blockedObjects": {
+      "5,4": {
+        "name": "Carta sen sinatura",
+        "description": "Xustificaba a insubmisión ante as autoridades francesas."
+      },
+      "4,5": {
+        "name": "Decisión en tres puntos",
+        "description": "Non debater en comunidade, deixar marchar, aconsellar quedar."
+      },
+      "8,6": {
+        "name": "Informe de 1925",
+        "description": "Relato das entrevistas con militares e políticos."
+      },
+      "7,3": {
+        "name": "Dispensa militar",
+        "description": "Liberou un mozo irmán de toda obriga militar en 1915."
+      }
+    },
+    "suspects": {
+      "MN": {
+        "name": "Irmán Marie-Nicet",
+        "role": "Irmán insubmiso",
+        "clueText": "Non respondeu á mobilización e xa nunca puido volver ao seu país."
+      },
+      "CR": {
+        "name": "Cónsul de Río",
+        "role": "Cónsul de Francia",
+        "clueText": "Franco e lúcido, non podía dicir «quedade», pero deuno a entender."
+      },
+      "BA": {
+        "name": "Senador Baudin",
+        "role": "Senador en misión",
+        "clueText": "Abandonar aquelas obras que honraban a Francia parecíalle «un crime ou unha gran estupidez»."
+      },
+      "NU": {
+        "name": "Núncio apostólico",
+        "role": "Representante do papa",
+        "clueText": "Parecíalle ilóxico volver ás agachadas a un país que rexeitara os seus servizos."
+      },
+      "PV": {
+        "name": "Irmán provincial",
+        "role": "Provincial do Centro",
+        "clueText": "Escribiu ás autoridades francesas para xustificar os seus irmáns."
+      },
+      "HA": {
+        "name": "Irmán alemán",
+        "role": "Un dos cen da provincia",
+        "clueText": "Coma os seus compatriotas, non tiña que volver a Europa a loitar."
+      },
+      "LE": {
+        "name": "Irmán Léonida (François Garrigue)",
+        "role": "Mozo irmán expatriado",
+        "clueText": "Partiu en 1902, antes da idade militar, e foi dispensado de toda obriga en 1915."
+      },
+      "SR": {
+        "name": "Irmán Stratonique",
+        "role": "Superior xeral",
+        "clueText": "Pediulle ao ministro da guerra dispensar os irmáns declarados inútiles."
+      },
+      "JP": {
+        "name": "Irmán Joseph Prosper",
+        "role": "Enviado dos superiores",
+        "clueText": "En 1925 entrevistouse con militares e homes políticos polo caso dos insubmisos."
+      }
+    },
+    "clues": {
+      "c1": {
+        "text": "A mobilización do 1 de agosto de 1914 afectaba a todos os homes franceses ata os 48 anos."
+      },
+      "c2": {
+        "text": "En abril e maio de 1915, un senador francés visitou o colexio marista de San Xosé de Río."
+      },
+      "c3": {
+        "text": "Os provinciais do Centro consultaron o representante do papa no Brasil."
+      },
+      "c4": {
+        "text": "Os superiores pediron absterse de debater en comunidade esta cuestión candente."
+      },
+      "c5": {
+        "text": "Ao comezar a guerra, dos 140 irmáns alemáns en misións, 100 estaban en Brasil Sur."
+      },
+      "c6": {
+        "text": "Os mozos que marchaban ao estranxeiro antes de ser chamados a filas quedaban dispensados se non volvían en dez anos."
+      },
+      "c7": {
+        "text": "A carta do provincial non ía asinada e, polo tanto, carecía de todo valor xurídico."
       }
     }
   }

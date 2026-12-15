@@ -595,5 +595,139 @@ export const MEDIOS: RetoF[] = [
       pista('Ningún padre formaba parte de esa sociedad, ni siquiera el capellán de la casa.', 'Ningún padre formaba parte desa sociedade, nin sequera o capelán da casa.', 'Nenhum padre fazia parte dessa sociedade, nem sequer o capelão da casa.', 'MA'),
       pista('En su última entrevista, el fundador encomendó sus hermanos al superior de los padres.', 'Na súa última entrevista, o fundador encomendoulle os seus irmáns ao superior dos padres.', 'Na sua última conversa, o fundador confiou os seus irmãos ao superior dos padres.', 'CO,MC')
     ]
+  },
+  // ───────────────────────── 030 ─────────────────────────
+  {
+    // Lanfrey T. 1, cap. 12 («Teoría y práctica: la carrera enseñante del hermano Avit»), que cita sus Anales y los Anales de Mornant.
+    id: '030-HM',
+    nivel: 'medium',
+    rasgos: ['presencia', 'amor_trabajo'],
+    nombre: ['Dotes para tres hombres', 'Dotes para tres homes', 'Dotes para três homens'],
+    categoria: ['La vida del maestro', 'A vida do mestre', 'A vida do mestre'],
+    fuente: ['L’Hermitage · Lanfrey T. 1, cap. 12', 'L’Hermitage · Lanfrey T. 1, cap. 12', 'L’Hermitage · Lanfrey T. 1, cap. 12'],
+    textoClave: [
+      'En septiembre de 1843, el párroco de Mornant obtuvo de los superiores el traslado del hermano Avit: «Tiene dotes para tres hombres, pero hay mucho que pulir».',
+      'En setembro de 1843, o párroco de Mornant obtivo dos superiores o traslado do irmán Avit: «Ten dotes para tres homes, pero hai moito que puír».',
+      'Em setembro de 1843, o pároco de Mornant obteve dos superiores a transferência do irmão Avit: «Tem dotes para três homens, mas há muito que polir».'
+    ],
+    contexto: [
+      'Henri Bilon (1819-1892), el hermano Avit, llegó a Mornant (Rhône) en 1842 como adjunto, después de ser víctima de una «odiosa calumnia» como director en Saint-Genest-Malifaux. Los alumnos eran muy indisciplinados en la escuela y en la iglesia. Su autobiografía, al comienzo de los Anales del instituto, describe la vida diaria del maestro de escuela en los pueblos de Francia entre 1840 y 1860.',
+      'Henri Bilon (1819-1892), o irmán Avit, chegou a Mornant (Rhône) en 1842 como adxunto, despois de ser vítima dunha «odiosa calumnia» como director en Saint-Genest-Malifaux. Os alumnos eran moi indisciplinados na escola e na igrexa. A súa autobiografía, ao comezo dos Anais do instituto, describe a vida diaria do mestre de escola nas vilas de Francia entre 1840 e 1860.',
+      'Henri Bilon (1819-1892), o irmão Avit, chegou a Mornant (Rhône) em 1842 como adjunto, depois de ser vítima de uma «odiosa calúnia» como diretor em Saint-Genest-Malifaux. Os alunos eram muito indisciplinados na escola e na igreja. A sua autobiografia, no início dos Anais do instituto, descreve a vida diária do mestre-escola nas terras de França entre 1840 e 1860.'
+    ],
+    explicacion: [
+      'El responsable fue el párroco Vernet. El hermano Avit le advirtió de que el vicario Perrichon fumaba y bromeaba con los monaguillos antes de la misa; después tuvo que frenar al propio párroco, que entraba en su clase a escoger monaguillos sin miramientos y le acusaba de querer gobernar la parroquia. Vernet pidió su cambio a los superiores, suavizándolo con un elogio.',
+      'O responsable foi o párroco Vernet. O irmán Avit advertiulle de que o vicario Perrichon fumaba e bromeaba cos monaguillos antes da misa; despois tivo que frear o propio párroco, que entraba na súa clase a escoller monaguillos sen miramentos e o acusaba de querer gobernar a parroquia. Vernet pediulles o seu cambio aos superiores, suavizándoo cun eloxio.',
+      'O responsável foi o pároco Vernet. O irmão Avit avisou-o de que o vigário Perrichon fumava e brincava com os acólitos antes da missa; depois teve de travar o próprio pároco, que entrava na sua aula para escolher acólitos sem cerimónia e o acusava de querer governar a paróquia. Vernet pediu aos superiores a sua mudança, suavizando-a com um elogio.'
+    ],
+    intro: [
+      'Mornant, 1843. Un hermano joven y enérgico ha puesto orden en la escuela y en la iglesia… quizá demasiado. Alguien ha pedido a los superiores que se lo lleven. Sitúa a cada uno y descubre quién pidió su traslado.',
+      'Mornant, 1843. Un irmán novo e enérxico puxo orde na escola e na igrexa… quizais de máis. Alguén lles pediu aos superiores que o leven. Sitúa a cada quen e descobre quen pediu o seu traslado.',
+      'Mornant, 1843. Um irmão jovem e enérgico pôs ordem na escola e na igreja… talvez demasiada. Alguém pediu aos superiores que o levem dali. Coloca cada um e descobre quem pediu a sua transferência.'
+    ],
+    epilogo: [
+      '¡Caso resuelto! El hermano Avit pasó a Bougé-Chambalud y, en 1848, con solo 29 años, fue nombrado visitador de casi todas las escuelas de los Hermanos Maristas. Su historia muestra cómo el hermano maestro, con su diploma, dejó de ser el sirviente del párroco para convertirse en su socio.',
+      'Caso resolto! O irmán Avit pasou a Bougé-Chambalud e, en 1848, con só 29 anos, foi nomeado visitador de case todas as escolas dos Irmáns Maristas. A súa historia mostra como o irmán mestre, co seu diploma, deixou de ser o servente do párroco para converterse no seu socio.',
+      'Caso resolvido! O irmão Avit passou para Bougé-Chambalud e, em 1848, com apenas 29 anos, foi nomeado visitador de quase todas as escolas dos Irmãos Maristas. A sua história mostra como o irmão mestre, com o seu diploma, deixou de ser o criado do pároco para passar a ser o seu parceiro.'
+    ],
+    salas: [
+      sala('casa_parroquial', 'purple', ['Casa parroquial de Mornant', 'Casa parroquial', 'Residencia del párroco Vernet.'], ['Casa reitoral de Mornant', 'Casa reitoral', 'Residencia do párroco Vernet.'], ['Casa paroquial de Mornant', 'Casa paroquial', 'Residência do pároco Vernet.']),
+      sala('sacristia', 'zinc', ['Sacristía', 'Sacristía', 'Donde los monaguillos esperaban la misa de cada mañana.'], ['Sancristía', 'Sancristía', 'Onde os monaguillos agardaban a misa de cada mañá.'], ['Sacristia', 'Sacristia', 'Onde os acólitos esperavam a missa de cada manhã.']),
+      sala('escuela', 'red', ['Escuela de los hermanos', 'Escuela', 'Clase de los mayores, con alumnos muy indisciplinados.'], ['Escola dos irmáns', 'Escola', 'Clase dos maiores, con alumnos moi indisciplinados.'], ['Escola dos irmãos', 'Escola', 'Turma dos mais velhos, com alunos muito indisciplinados.']),
+      sala('iglesia', 'indigo', ['Iglesia de Mornant', 'Iglesia', 'Templo donde los alumnos aprendieron a entrar de dos en dos y en silencio.'], ['Igrexa de Mornant', 'Igrexa', 'Templo onde os alumnos aprenderon a entrar de dous en dous e en silencio.'], ['Igreja de Mornant', 'Igreja', 'Templo onde os alunos aprenderam a entrar dois a dois e em silêncio.']),
+      sala('plaza', 'stone', ['Plaza de Mornant', 'Plaza', 'Desde allí los vecinos miraban pasar a los alumnos.'], ['Praza de Mornant', 'Praza', 'Desde alí os veciños miraban pasar os alumnos.'], ['Praça de Mornant', 'Praça', 'Dali os vizinhos viam passar os alunos.']),
+      sala('hermitage', 'emerald', ['Casa madre de L’Hermitage', 'L’Hermitage', 'Sede de los superiores que decidían los destinos.'], ['Casa nai de L’Hermitage', 'L’Hermitage', 'Sede dos superiores que decidían os destinos.'], ['Casa-mãe de L’Hermitage', 'L’Hermitage', 'Sede dos superiores que decidiam as colocações.'])
+    ],
+    objetos: [
+      objeto('sacristia', '🚬', ['Tabaco del vicario', 'Fumaba antes de la misa de cada mañana.'], ['Tabaco do vicario', 'Fumaba antes da misa de cada mañá.'], ['Tabaco do vigário', 'Fumava antes da missa de cada manhã.']),
+      objeto('iglesia', '🕯️', ['Velas apagadas', 'Cuatro monaguillos cantaban sin luz la misa de difuntos.'], ['Velas apagadas', 'Catro monaguillos cantaban sen luz a misa de defuntos.'], ['Velas apagadas', 'Quatro acólitos cantavam sem luz a missa de defuntos.']),
+      objeto('hermitage', '📋', ['Lista de destinos', 'Cada año los superiores fijaban dónde iba cada hermano.'], ['Lista de destinos', 'Cada ano os superiores fixaban onde ía cada irmán.'], ['Lista de colocações', 'Todos os anos os superiores fixavam para onde ia cada irmão.'])
+    ],
+    personajes: [
+      // SUPOSICIÓN HISTÓRICA: el lugar del encuentro entre Avit y el párroco no consta; se usa la casa parroquial.
+      pers('AV', 'casa_parroquial', 'V', '🧑‍🏫', ['Hermano Avit (Henri Bilon)', 'Joven adjunto', 'En dos domingos consiguió lo que no se había logrado en años: alumnos en orden.'], ['Irmán Avit (Henri Bilon)', 'Novo adxunto', 'En dous domingos conseguiu o que non se lograra en anos: alumnos en orde.'], ['Irmão Avit (Henri Bilon)', 'Jovem adjunto', 'Em dois domingos conseguiu o que não se alcançava havia anos: alunos em ordem.']),
+      pers('VE', 'casa_parroquial', 'M', '👴', ['Párroco Vernet', 'Párroco de Mornant', 'Acusaba al hermano de querer gobernar la parroquia en su lugar.'], ['Párroco Vernet', 'Párroco de Mornant', 'Acusaba o irmán de querer gobernar a parroquia no seu lugar.'], ['Pároco Vernet', 'Pároco de Mornant', 'Acusava o irmão de querer governar a paróquia no seu lugar.']),
+      pers('PE', 'sacristia', '', '🧔', ['Vicario Perrichon', 'Vicario de la parroquia', 'Se llevó una buena reprimenda y le guardó rencor al hermano.'], ['Vicario Perrichon', 'Vicario da parroquia', 'Levou unha boa reprimenda e gardoulle xenreira ao irmán.'], ['Vigário Perrichon', 'Vigário da paróquia', 'Levou uma boa reprimenda e ficou ressentido com o irmão.']),
+      pers('TH', 'escuela', '', '🧑', ['Hermano Théophile', 'Director', 'Pese a sus esfuerzos y a los del párroco, no lograba disciplinar a los alumnos.'], ['Irmán Théophile', 'Director', 'Malia os seus esforzos e os do párroco, non lograba disciplinar os alumnos.'], ['Irmão Théophile', 'Diretor', 'Apesar dos seus esforços e dos do pároco, não conseguia disciplinar os alunos.']),
+      // SUPOSICIÓN HISTÓRICA: personaje genérico, uno de los cuatro niños que cita el hermano Avit.
+      pers('MO', 'iglesia', '', '🧒', ['Monaguillo', 'Uno de los cuatro cantores', 'Sabía de memoria la misa de difuntos y la cantaba entre bromas.'], ['Monaguillo', 'Un dos catro cantores', 'Sabía de memoria a misa de defuntos e cantábaa entre bromas.'], ['Acólito', 'Um dos quatro cantores', 'Sabia de cor a missa de defuntos e cantava-a entre brincadeiras.']),
+      // SUPOSICIÓN HISTÓRICA: personaje genérico.
+      pers('PF', 'plaza', '', '😠', ['Padre enfurecido', 'Vecino de Mornant', 'Quería pegar al hermano director porque su hijo había sido castigado.'], ['Pai enfurecido', 'Veciño de Mornant', 'Quería pegarlle ao irmán director porque o seu fillo fora castigado.'], ['Pai enfurecido', 'Vizinho de Mornant', 'Queria bater no irmão diretor porque o filho tinha sido castigado.']),
+      // SUPOSICIÓN HISTÓRICA: Lanfrey solo habla de «los superiores»; el superior general en 1843 era el hermano François.
+      pers('FR', 'hermitage', '', '🧑‍🎓', ['Hermano François (Gabriel Rivat)', 'Superior general', 'Recibía las peticiones de los párrocos sobre los hermanos.'], ['Irmán François (Gabriel Rivat)', 'Superior xeral', 'Recibía as peticións dos párrocos sobre os irmáns.'], ['Irmão François (Gabriel Rivat)', 'Superior-geral', 'Recebia os pedidos dos párocos sobre os irmãos.'])
+    ],
+    pistas: [
+      pista('El vicario fumaba y bromeaba con los monaguillos antes de la misa de cada mañana.', 'O vicario fumaba e bromeaba cos monaguillos antes da misa de cada mañá.', 'O vigário fumava e brincava com os acólitos antes da missa de cada manhã.', 'PE,MO'),
+      pista('Ganada la confianza del párroco, el hermano le advirtió de las negligencias de sus vicarios.', 'Gañada a confianza do párroco, o irmán advertiuno das neglixencias dos seus vicarios.', 'Conquistada a confiança do pároco, o irmão avisou-o das negligências dos seus vigários.', 'AV,VE'),
+      pista('Un día, el hermano agarró por el cuello a un padre que quería pegar al director.', 'Un día, o irmán agarrou polo pescozo a un pai que lle quería pegar ao director.', 'Um dia, o irmão agarrou pelo pescoço um pai que queria bater no diretor.', 'AV,PF,TH'),
+      pista('«Sigan bien a este hermano. Tiene dotes para tres hombres, pero hay mucho que pulir».', '«Sigan ben a este irmán. Ten dotes para tres homes, pero hai moito que puír».', '«Acompanhem bem este irmão. Tem dotes para três homens, mas há muito que polir».', 'VE,FR')
+    ]
+  },
+  // ───────────────────────── 031 ─────────────────────────
+  {
+    // Lanfrey T. 1, cap. 18 («Un hombre nuevo a quien faltará tiempo: el hermano Nestor», «Las leyes laicas», «Los problemas del diploma»).
+    id: '031-HM',
+    nivel: 'medium',
+    rasgos: ['presencia', 'amor_trabajo'],
+    nombre: ['El crucifijo de la escuela', 'O crucifixo da escola', 'O crucifixo da escola'],
+    categoria: ['Frente a la República laica', 'Fronte á República laica', 'Perante a República laica'],
+    fuente: ['Saint-Genis-Laval · Lanfrey T. 1, cap. 18', 'Saint-Genis-Laval · Lanfrey T. 1, cap. 18', 'Saint-Genis-Laval · Lanfrey T. 1, cap. 18'],
+    textoClave: [
+      'Con la ley del 28 de marzo de 1882, los crucifijos debían retirarse de las escuelas públicas y en ellas ya no se podía enseñar el catecismo.',
+      'Coa lei do 28 de marzo de 1882, os crucifixos debían retirarse das escolas públicas e nelas xa non se podía ensinar o catecismo.',
+      'Com a lei de 28 de março de 1882, os crucifixos deviam ser retirados das escolas públicas e nelas já não se podia ensinar o catecismo.'
+    ],
+    contexto: [
+      'Desde 1878, muchos prefectos republicanos laicizaban escuelas públicas dirigidas por congregaciones. Las leyes del 16 de junio de 1881 exigieron el diploma a todos los maestros y la gratuidad; la de 1882 estableció la enseñanza laica y obligatoria. Los Hermanos Maristas dirigían entonces 396 escuelas públicas y 108 libres. El hermano Nestor, superior general desde 1880, pidió consejo a los obispos.',
+      'Desde 1878, moitos prefectos republicanos laicizaban escolas públicas dirixidas por congregacións. As leis do 16 de xuño de 1881 esixiron o diploma a todos os mestres e a gratuidade; a de 1882 estableceu o ensino laico e obrigatorio. Os Irmáns Maristas dirixían entón 396 escolas públicas e 108 libres. O irmán Nestor, superior xeral desde 1880, pediulles consello aos bispos.',
+      'Desde 1878, muitos prefeitos republicanos laicizavam escolas públicas dirigidas por congregações. As leis de 16 de junho de 1881 exigiram o diploma a todos os mestres e a gratuitidade; a de 1882 estabeleceu o ensino laico e obrigatório. Os Irmãos Maristas dirigiam então 396 escolas públicas e 108 livres. O irmão Nestor, superior-geral desde 1880, pediu conselho aos bispos.'
+    ],
+    explicacion: [
+      'El responsable fue el prefecto, encargado de laicizar la escuela pública. Siguiendo el consejo de los obispos, el hermano Nestor pidió a los hermanos conservar todo lo posible las escuelas municipales, rezar y dar el catecismo fuera del horario escolar y negarse en absoluto a retirar los crucifijos. Cuando una escuela era laicizada, un comité católico abría una escuela libre sostenida por suscripción.',
+      'O responsable foi o prefecto, encargado de laicizar a escola pública. Seguindo o consello dos bispos, o irmán Nestor pediulles aos irmáns conservar todo o posible as escolas municipais, rezar e dar o catecismo fóra do horario escolar e negarse en absoluto a retirar os crucifixos. Cando unha escola era laicizada, un comité católico abría unha escola libre sostida por subscrición.',
+      'O responsável foi o prefeito, encarregado de laicizar a escola pública. Seguindo o conselho dos bispos, o irmão Nestor pediu aos irmãos que conservassem o mais possível as escolas municipais, que rezassem e dessem o catecismo fora do horário escolar e que se recusassem em absoluto a retirar os crucifixos. Quando uma escola era laicizada, um comité católico abria uma escola livre sustentada por subscrição.'
+    ],
+    intro: [
+      'Una escuela municipal, 1882. Una mañana llega alguien con una orden: hay que descolgar el crucifijo del aula. El hermano director se niega. ¿Quién ha venido a laicizar su escuela?',
+      'Unha escola municipal, 1882. Unha mañá chega alguén cunha orde: hai que descolgar o crucifixo da aula. O irmán director négase. Quen veu laicizar a súa escola?',
+      'Uma escola municipal, 1882. Certa manhã chega alguém com uma ordem: é preciso tirar o crucifixo da sala de aula. O irmão diretor recusa-se. Quem veio laicizar a sua escola?'
+    ],
+    epilogo: [
+      '¡Caso resuelto! La laicización avanzó despacio. En 1887 los hermanos habían sufrido 143 laicizaciones, pero de sus 18.618 alumnos de escuelas públicas, 10.931 les siguieron a las escuelas libres. En 1893 dejaron sus siete últimas escuelas públicas, con tantos alumnos como en 1880.',
+      'Caso resolto! A laicización avanzou amodo. En 1887 os irmáns sufriran 143 laicizacións, pero dos seus 18.618 alumnos de escolas públicas, 10.931 seguíronos ás escolas libres. En 1893 deixaron as súas sete últimas escolas públicas, con tantos alumnos coma en 1880.',
+      'Caso resolvido! A laicização avançou devagar. Em 1887 os irmãos tinham sofrido 143 laicizações, mas dos seus 18 618 alunos das escolas públicas, 10 931 seguiram-nos para as escolas livres. Em 1893 deixaram as suas sete últimas escolas públicas, com tantos alunos como em 1880.'
+    ],
+    salas: [
+      sala('escuela_municipal', 'red', ['Escuela municipal', 'Escuela municipal', 'Escuela pública dirigida por los hermanos.'], ['Escola municipal', 'Escola municipal', 'Escola pública dirixida polos irmáns.'], ['Escola municipal', 'Escola municipal', 'Escola pública dirigida pelos irmãos.']),
+      sala('casa_madre', 'orange', ['Casa madre de Saint-Genis-Laval', 'Saint-Genis', 'Desde allí el superior general enviaba sus circulares.'], ['Casa nai de Saint-Genis-Laval', 'Saint-Genis', 'Desde alí o superior xeral enviaba as súas circulares.'], ['Casa-mãe de Saint-Genis-Laval', 'Saint-Genis', 'Dali o superior-geral enviava as suas circulares.']),
+      sala('obispado', 'purple', ['Obispado', 'Obispado', 'Donde los obispos aconsejaban la resistencia legal.'], ['Bispado', 'Bispado', 'Onde os bispos aconsellaban a resistencia legal.'], ['Paço episcopal', 'Paço', 'Onde os bispos aconselhavam a resistência legal.']),
+      sala('ministerio', 'blue', ['Ministerio de Instrucción pública', 'Ministerio', 'Despacho del ministro en París.'], ['Ministerio de Instrución pública', 'Ministerio', 'Despacho do ministro en París.'], ['Ministério da Instrução Pública', 'Ministério', 'Gabinete do ministro em Paris.']),
+      sala('escuela_libre', 'emerald', ['Escuela libre', 'Escuela libre', 'Abierta por un comité católico y sostenida por suscripción.'], ['Escola libre', 'Escola libre', 'Aberta por un comité católico e sostida por subscrición.'], ['Escola livre', 'Escola livre', 'Aberta por um comité católico e sustentada por subscrição.']),
+      sala('academia', 'sky', ['Inspección de la Academia de Lyon', 'Academia', 'Oficina de los inspectores de enseñanza.'], ['Inspección da Academia de Lyon', 'Academia', 'Oficina dos inspectores de ensino.'], ['Inspeção da Academia de Lyon', 'Academia', 'Repartição dos inspetores de ensino.'])
+    ],
+    objetos: [
+      objeto('escuela_municipal', '✝️', ['Crucifijo', 'Los hermanos debían negarse en absoluto a retirarlo.'], ['Crucifixo', 'Os irmáns debían negarse en absoluto a retiralo.'], ['Crucifixo', 'Os irmãos deviam recusar-se em absoluto a retirá-lo.']),
+      objeto('casa_madre', '📜', ['Circular del hermano Nestor', 'Pedía conservar todo lo posible las escuelas municipales.'], ['Circular do irmán Nestor', 'Pedía conservar todo o posible as escolas municipais.'], ['Circular do irmão Nestor', 'Pedia que se conservassem o mais possível as escolas municipais.']),
+      objeto('escuela_libre', '🪙', ['Denario de las escuelas católicas', 'Suscripción para fundar escuelas libres.'], ['Dinario das escolas católicas', 'Subscrición para fundar escolas libres.'], ['Dinheiro das escolas católicas', 'Subscrição para fundar escolas livres.']),
+      objeto('academia', '🎓', ['Diploma', 'Obligatorio para todos los maestros desde 1881.'], ['Diploma', 'Obrigatorio para todos os mestres desde 1881.'], ['Diploma', 'Obrigatório para todos os mestres desde 1881.'])
+    ],
+    personajes: [
+      // SUPOSICIÓN HISTÓRICA: la escuela, el director y el prefecto son genéricos; Lanfrey describe la situación sin nombrar un caso.
+      pers('HD', 'escuela_municipal', 'V', '🧑‍🏫', ['Hermano director', 'Maestro de escuela pública', 'Seguía la consigna: rezar y dar el catecismo fuera del horario de clase.'], ['Irmán director', 'Mestre de escola pública', 'Seguía a consigna: rezar e dar o catecismo fóra do horario de clase.'], ['Irmão diretor', 'Mestre de escola pública', 'Seguia a ordem: rezar e dar o catecismo fora do horário das aulas.']),
+      pers('PR', 'escuela_municipal', 'M', '🎩', ['Prefecto republicano', 'Representante del Estado', 'Llegaba con la orden de laicizar la escuela y retirar los emblemas religiosos.'], ['Prefecto republicano', 'Representante do Estado', 'Chegaba coa orde de laicizar a escola e retirar os emblemas relixiosos.'], ['Prefeito republicano', 'Representante do Estado', 'Chegava com a ordem de laicizar a escola e retirar os emblemas religiosos.']),
+      pers('NE', 'casa_madre', '', '🧑', ['Hermano Nestor', 'Superior general (1880-1883)', 'Nacido en el Gard, fue elegido con solo 42 años y 29 votos de 47.'], ['Irmán Nestor', 'Superior xeral (1880-1883)', 'Nacido no Gard, foi elixido con só 42 anos e 29 votos de 47.'], ['Irmão Nestor', 'Superior-geral (1880-1883)', 'Nascido no Gard, foi eleito com apenas 42 anos e 29 votos em 47.']),
+      // SUPOSICIÓN HISTÓRICA: Lanfrey dice que Nestor consultó a los obispos, sin nombrar a ninguno.
+      pers('OB', 'obispado', '', '🙏', ['Obispo consultado', 'Consejero del superior', 'Aconsejaba vigilar la escuela laica y practicar la resistencia legal.'], ['Bispo consultado', 'Conselleiro do superior', 'Aconsellaba vixiar a escola laica e practicar a resistencia legal.'], ['Bispo consultado', 'Conselheiro do superior', 'Aconselhava vigiar a escola laica e praticar a resistência legal.']),
+      pers('PB', 'ministerio', '', '🧔', ['Paul Bert', 'Ministro de Instrucción pública (1881-1882)', 'Anticlerical, fue uno de los fundadores de la enseñanza gratuita, laica y obligatoria.'], ['Paul Bert', 'Ministro de Instrución pública (1881-1882)', 'Anticlerical, foi un dos fundadores do ensino gratuíto, laico e obrigatorio.'], ['Paul Bert', 'Ministro da Instrução Pública (1881-1882)', 'Anticlerical, foi um dos fundadores do ensino gratuito, laico e obrigatório.']),
+      // SUPOSICIÓN HISTÓRICA: personaje genérico.
+      pers('CC', 'escuela_libre', '', '🤝', ['Presidente del comité católico', 'Notable de la parroquia', 'Recogía donativos para mantener a los hermanos expulsados y a sus alumnos.'], ['Presidente do comité católico', 'Notable da parroquia', 'Recollía donativos para manter os irmáns expulsados e os seus alumnos.'], ['Presidente do comité católico', 'Notável da paróquia', 'Recolhia donativos para sustentar os irmãos expulsos e os seus alunos.']),
+      pers('CO', 'academia', '', '🧐', ['Inspector Courvière', 'Inspector de enseñanza (1878)', 'Criticaba que las congregaciones mandaran a clase a maestros apenas iniciados.'], ['Inspector Courvière', 'Inspector de ensino (1878)', 'Criticaba que as congregacións mandasen á clase mestres apenas iniciados.'], ['Inspetor Courvière', 'Inspetor de ensino (1878)', 'Criticava que as congregações mandassem para as aulas mestres mal iniciados.'])
+    ],
+    pistas: [
+      pista('Las leyes del 16 de junio de 1881 exigieron el diploma a todos los maestros, públicos o privados.', 'As leis do 16 de xuño de 1881 esixiron o diploma a todos os mestres, públicos ou privados.', 'As leis de 16 de junho de 1881 exigiram o diploma a todos os mestres, públicos ou privados.', 'CO'),
+      pista('Antes de dar consignas, el superior general se informó por los obispos sobre la conducta a seguir.', 'Antes de dar consignas, o superior xeral informouse polos bispos sobre a conduta que había que seguir.', 'Antes de dar instruções, o superior-geral informou-se junto dos bispos sobre a conduta a seguir.', 'NE,OB'),
+      pista('La ley del 28 de marzo de 1882 estableció la enseñanza laica y obligatoria.', 'A lei do 28 de marzo de 1882 estableceu o ensino laico e obrigatorio.', 'A lei de 28 de março de 1882 estabeleceu o ensino laico e obrigatório.', 'PB'),
+      pista('Cuando una escuela pública era laicizada, un comité católico creaba una escuela libre sostenida por suscripción.', 'Cando unha escola pública era laicizada, un comité católico creaba unha escola libre sostida por subscrición.', 'Quando uma escola pública era laicizada, um comité católico criava uma escola livre sustentada por subscrição.', 'CC,HD')
+    ]
   }
 ];

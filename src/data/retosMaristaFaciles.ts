@@ -2478,5 +2478,544 @@ export const RETOS_MARISTA_FACILES: Reto[] = [
         }
       }
     }
+  },
+  {
+    "id": "028-HM",
+    "nombre": "La escuela vacía",
+    "datos_juego": {
+      "Tamano_Cuadricula": "5x5",
+      "gridSize": 5,
+      "categoria": "Las primeras escuelas",
+      "rasgos": [
+        "presencia",
+        "sencillez"
+      ],
+      "fuenteHistorica": "La Valla · Lanfrey T. 1, cap. 3",
+      "textoClave": "En el verano de 1819, la casa de los hermanos se había impuesto como el único lugar de instrucción para los chicos del núcleo de La Valla.",
+      "contextoHistorico": "Jean Montmartin, maestro casado y con diploma de 2.º grado, enseñaba en La Valla por 100 F al año y lo que pagaban sus alumnos, pero sin local escolar. Desde noviembre de 1817, los hermanos, sin ningún título, empezaron a recoger niños pobres en la casa comprada con ayuda del párroco Rebod. Según la memoria Bourdin, el maestro era «jugador, borracho», y los padres preferían a los hermanos.",
+      "solucionExplicacion": "El «culpable» fue el hermano Jean-Marie Granjon: empezó reuniendo a dos pequeños pobres y pronto todos los padres querían entregarle a sus hijos. El párroco Rebod se lo reprochó a Champagnat: «Usted es la causa de que este maestro se vea en la calle». Montmartin tuvo que retirarse por Todos los Santos de 1819.",
+      "storyIntro": "La Valla, 1818-1819. El maestro del pueblo ve cómo sus bancos se quedan vacíos semana tras semana, y el párroco está furioso. ¿Quién le ha quitado los alumnos? Sitúa a cada uno en su lugar y descúbrelo.",
+      "epilogue": "¡Caso resuelto! El hermano Jean-Marie y sus compañeros se ganaron la confianza de los padres sin diploma alguno. «Vamos a la escuela —respondió Champagnat al párroco—, y si soy yo el que los trae, échelos fuera». Desde 1819, la escuela de los hermanos fue la escuela de La Valla.",
+      "subtitle": "Las primeras escuelas · La Valla · 5x5",
+      "badge": "LA ESCUELA VACÍA · 5x5",
+      "victimId": "JM",
+      "murdererId": "GR",
+      "rooms": {
+        "casa_hermanos": {
+          "id": "casa_hermanos",
+          "name": "Casa de los hermanos",
+          "shortName": "Casa hermanos",
+          "bgColor": "bg-red-100/70",
+          "borderColor": "border-red-700/60",
+          "textColor": "text-red-950",
+          "tagColor": "bg-red-800 text-red-100",
+          "description": "Casa Bonner, donde los hermanos acogían y enseñaban a los niños pobres."
+        },
+        "casa_parroquial": {
+          "id": "casa_parroquial",
+          "name": "Casa parroquial de La Valla",
+          "shortName": "Parroquial",
+          "bgColor": "bg-purple-100/70",
+          "borderColor": "border-purple-700/60",
+          "textColor": "text-purple-950",
+          "tagColor": "bg-purple-800 text-purple-100",
+          "description": "Residencia del párroco Rebod."
+        },
+        "iglesia": {
+          "id": "iglesia",
+          "name": "Iglesia de La Valla",
+          "shortName": "Iglesia",
+          "bgColor": "bg-indigo-100/70",
+          "borderColor": "border-indigo-700/60",
+          "textColor": "text-indigo-950",
+          "tagColor": "bg-indigo-800 text-indigo-100",
+          "description": "Templo donde el vicario predicaba y catequizaba."
+        },
+        "plaza": {
+          "id": "plaza",
+          "name": "Plaza del pueblo",
+          "shortName": "Plaza",
+          "bgColor": "bg-stone-100/70",
+          "borderColor": "border-stone-700/60",
+          "textColor": "text-stone-950",
+          "tagColor": "bg-stone-800 text-stone-100",
+          "description": "Centro del núcleo de La Valla, donde se cruzaban los vecinos."
+        },
+        "despensa": {
+          "id": "despensa",
+          "name": "Despensa de los hermanos",
+          "shortName": "Despensa",
+          "bgColor": "bg-emerald-100/70",
+          "borderColor": "border-emerald-700/60",
+          "textColor": "text-emerald-950",
+          "tagColor": "bg-emerald-800 text-emerald-100",
+          "description": "Donde se guardaba la comida para los niños pobres."
+        }
+      },
+      "cellRooms": [
+        [
+          "casa_parroquial",
+          "casa_hermanos",
+          "casa_hermanos",
+          "casa_hermanos",
+          "despensa"
+        ],
+        [
+          "casa_parroquial",
+          "casa_hermanos",
+          "casa_hermanos",
+          "despensa",
+          "despensa"
+        ],
+        [
+          "casa_parroquial",
+          "casa_parroquial",
+          "casa_parroquial",
+          "casa_parroquial",
+          "despensa"
+        ],
+        [
+          "casa_parroquial",
+          "iglesia",
+          "iglesia",
+          "plaza",
+          "despensa"
+        ],
+        [
+          "iglesia",
+          "iglesia",
+          "iglesia",
+          "plaza",
+          "plaza"
+        ]
+      ],
+      "blockedObjects": {
+        "1,3": {
+          "emoji": "🥔",
+          "name": "Medida de patatas",
+          "evidenceCode": "EV-01",
+          "description": "Un «bicher» de patatas comprado para que comieran los niños pobres."
+        },
+        "2,2": {
+          "emoji": "📜",
+          "name": "Contrato del 26 de abril de 1818",
+          "evidenceCode": "EV-02",
+          "description": "Compra definitiva de la casa de los hermanos, en la que colaboró el párroco."
+        },
+        "4,1": {
+          "emoji": "📖",
+          "name": "Catecismo",
+          "evidenceCode": "EV-03",
+          "description": "Champagnat enseñaba a aprenderlo de memoria y luego lo explicaba con preguntas sencillas."
+        }
+      },
+      "suspects": [
+        {
+          "id": "JM",
+          "name": "Jean Montmartin",
+          "role": "Maestro de La Valla",
+          "avatar": "🧑‍🏫",
+          "color": "from-amber-600 to-amber-800",
+          "isVictim": true,
+          "clueText": "Cobraba 100 F y lo que pagaban 40 alumnos en invierno y 25 en verano.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "casa_hermanos"
+            }
+          ]
+        },
+        {
+          "id": "GR",
+          "name": "Hermano Jean-Marie Granjon",
+          "role": "Primer discípulo",
+          "avatar": "🧑",
+          "color": "from-red-600 to-red-800",
+          "isMurderer": true,
+          "clueText": "Empezó reuniendo a dos pequeños pobres; los padres, contentos, querían entregarle los suyos.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "casa_hermanos"
+            },
+            {
+              "tipo": "columnaObjeto",
+              "objeto": "4,1"
+            }
+          ]
+        },
+        {
+          "id": "RE",
+          "name": "Párroco Rebod",
+          "role": "Párroco de La Valla",
+          "avatar": "👴",
+          "color": "from-blue-600 to-blue-800",
+          "clueText": "Al principio no quiso gastar en una casa para escuela, pero acabó dando dinero.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "casa_parroquial"
+            }
+          ]
+        },
+        {
+          "id": "MC",
+          "name": "Marcelino Champagnat",
+          "role": "Vicario",
+          "avatar": "🙏",
+          "color": "from-emerald-600 to-emerald-800",
+          "clueText": "Más que una escuela, buscaba un lugar para un «oratorio» con sus primeros discípulos.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "iglesia"
+            }
+          ]
+        },
+        {
+          "id": "PA",
+          "name": "Padre de familia",
+          "role": "Vecino de La Valla",
+          "avatar": "👨‍🌾",
+          "color": "from-purple-600 to-purple-800",
+          "clueText": "Como tantos otros, prefería confiar su hijo a los hermanos antes que al maestro.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "plaza"
+            }
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "id": "c1",
+          "text": "El maestro enseñaba sin local escolar, algo corriente en aquella época.",
+          "narrative": "",
+          "relatedSuspects": [
+            "JM"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "El primer año, los hermanos alimentaban y enseñaban a doce niños pobres.",
+          "narrative": "",
+          "relatedSuspects": [
+            "GR"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "El párroco colaboró en la compra definitiva de la casa de los hermanos, el 26 de abril de 1818.",
+          "narrative": "",
+          "relatedSuspects": [
+            "RE"
+          ]
+        },
+        {
+          "id": "c4",
+          "text": "«Usted es la causa de que este maestro se vea en la calle», reprochó el párroco al vicario.",
+          "narrative": "",
+          "relatedSuspects": [
+            "RE",
+            "MC"
+          ]
+        }
+      ],
+      "solution": {
+        "JM": {
+          "row": 0,
+          "col": 3
+        },
+        "GR": {
+          "row": 1,
+          "col": 1
+        },
+        "RE": {
+          "row": 2,
+          "col": 0
+        },
+        "MC": {
+          "row": 3,
+          "col": 2
+        },
+        "PA": {
+          "row": 4,
+          "col": 4
+        }
+      }
+    }
+  },
+  {
+    "id": "029-HM",
+    "nombre": "El maestro de Sardier",
+    "datos_juego": {
+      "Tamano_Cuadricula": "5x5",
+      "gridSize": 5,
+      "categoria": "Las primeras escuelas",
+      "rasgos": [
+        "espiritu_familia",
+        "sencillez"
+      ],
+      "fuenteHistorica": "La Valla · Lanfrey T. 1, cap. 3",
+      "textoClave": "Hacia 1818, Champagnat colocó en la aldea de Sardier a un joven maestro, Claude Maisonneuve, alojado y alimentado gratis por una familia de labradores.",
+      "contextoHistorico": "Sardier, en la parte alta de la parroquia de La Valla, solo tenía tres familias de labradores, pero estaba en el centro de las aldeas del alto valle del Gier. Cuando su maestro, Jean-Baptiste Galley, se marchó en 1818 a Saint-Julien-en-Jarez, Champagnat envió a un joven que conocía el método simultáneo. Louise Duvernay y su hermana lo contaron en el proceso de beatificación.",
+      "solucionExplicacion": "El «niño» era Claude Maisonneuve, el joven maestro. Al verlo llegar, la madre dijo: «Este Sr. Champagnat está de broma: me envía un niño; ¡ya tengo bastantes!». Cuando lo vio trabajar, habló de otra manera. En mayo de 1819, Champagnat lo llamó al centro de la parroquia para ayudar a formar a sus hermanos en la enseñanza.",
+      "storyIntro": "Sardier, 1818. Una madre de seis hijos abre la puerta y encuentra a un muchacho con su hatillo: el vicario se lo envía para que viva en su casa. «¡Ya tengo bastantes!». ¿Quién es el recién llegado?",
+      "epilogue": "¡Caso resuelto! El joven Maisonneuve resultó un buen maestro, y la madre acabó dando a escondidas mantequilla, queso y otros alimentos al vicario para sus hermanos y para los muchos pobres que cuidaba. Cada mes, Champagnat visitaba su «querida escuelita».",
+      "subtitle": "Las primeras escuelas · La Valla · 5x5",
+      "badge": "EL MAESTRO DE SARDIER · 5x5",
+      "victimId": "MD",
+      "murdererId": "CM",
+      "rooms": {
+        "casa_duvernay": {
+          "id": "casa_duvernay",
+          "name": "Casa de la familia Duvernay",
+          "shortName": "Casa Duvernay",
+          "bgColor": "bg-amber-100/70",
+          "borderColor": "border-amber-700/60",
+          "textColor": "text-amber-950",
+          "tagColor": "bg-amber-800 text-amber-100",
+          "description": "Hogar de labradores donde se alojó el joven maestro."
+        },
+        "escuelita": {
+          "id": "escuelita",
+          "name": "Escuelita de Sardier",
+          "shortName": "Escuelita",
+          "bgColor": "bg-red-100/70",
+          "borderColor": "border-red-700/60",
+          "textColor": "text-red-950",
+          "tagColor": "bg-red-800 text-red-100",
+          "description": "Local de fortuna adonde acudían los niños de las aldeas vecinas."
+        },
+        "lecheria": {
+          "id": "lecheria",
+          "name": "Lechería de la granja",
+          "shortName": "Lechería",
+          "bgColor": "bg-sky-100/70",
+          "borderColor": "border-sky-700/60",
+          "textColor": "text-sky-950",
+          "tagColor": "bg-sky-800 text-sky-100",
+          "description": "Donde se hacían la mantequilla y el queso."
+        },
+        "saint_julien": {
+          "id": "saint_julien",
+          "name": "Escuela de Saint-Julien-en-Jarez",
+          "shortName": "Saint-Julien",
+          "bgColor": "bg-stone-100/70",
+          "borderColor": "border-stone-700/60",
+          "textColor": "text-stone-950",
+          "tagColor": "bg-stone-800 text-stone-100",
+          "description": "Plaza mejor pagada adonde se marchó el antiguo maestro de Sardier."
+        },
+        "casa_hermanos": {
+          "id": "casa_hermanos",
+          "name": "Casa de los hermanos de La Valla",
+          "shortName": "La Valla",
+          "bgColor": "bg-purple-100/70",
+          "borderColor": "border-purple-700/60",
+          "textColor": "text-purple-950",
+          "tagColor": "bg-purple-800 text-purple-100",
+          "description": "Adonde Champagnat llamaría al joven para formar a sus hermanos."
+        }
+      },
+      "cellRooms": [
+        [
+          "casa_duvernay",
+          "casa_duvernay",
+          "casa_duvernay",
+          "casa_hermanos",
+          "casa_hermanos"
+        ],
+        [
+          "escuelita",
+          "escuelita",
+          "casa_duvernay",
+          "casa_duvernay",
+          "casa_duvernay"
+        ],
+        [
+          "escuelita",
+          "escuelita",
+          "saint_julien",
+          "saint_julien",
+          "casa_duvernay"
+        ],
+        [
+          "lecheria",
+          "lecheria",
+          "saint_julien",
+          "saint_julien",
+          "casa_duvernay"
+        ],
+        [
+          "lecheria",
+          "lecheria",
+          "saint_julien",
+          "saint_julien",
+          "saint_julien"
+        ]
+      ],
+      "blockedObjects": {
+        "4,0": {
+          "emoji": "🧈",
+          "name": "Mantequilla y queso",
+          "evidenceCode": "EV-01",
+          "description": "Alimentos que la madre daba en secreto al vicario."
+        },
+        "1,0": {
+          "emoji": "🏅",
+          "name": "Recompensas",
+          "evidenceCode": "EV-02",
+          "description": "Premios que el vicario daba cada mes a los alumnos aplicados."
+        },
+        "3,2": {
+          "emoji": "📜",
+          "name": "Diploma de 3.er grado",
+          "evidenceCode": "EV-03",
+          "description": "Título que Galley obtuvo el 12 de diciembre de 1816."
+        }
+      },
+      "suspects": [
+        {
+          "id": "MD",
+          "name": "Madre Duvernay",
+          "role": "Madre de seis hijos",
+          "avatar": "👩",
+          "color": "from-amber-600 to-amber-800",
+          "isVictim": true,
+          "clueText": "Dio de comer gratis al joven maestro, aunque al principio protestó.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "casa_duvernay"
+            }
+          ]
+        },
+        {
+          "id": "CM",
+          "name": "Claude Maisonneuve",
+          "role": "Joven maestro",
+          "avatar": "🧒",
+          "color": "from-red-600 to-red-800",
+          "isMurderer": true,
+          "clueText": "Venía de los alrededores de Marlhes y conocía el método simultáneo.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "casa_duvernay"
+            },
+            {
+              "tipo": "borde",
+              "lado": "este"
+            }
+          ]
+        },
+        {
+          "id": "MC",
+          "name": "Marcelino Champagnat",
+          "role": "Vicario",
+          "avatar": "🧑‍🏫",
+          "color": "from-blue-600 to-blue-800",
+          "clueText": "Cada mes hacía un examen y reñía con suavidad a quienes no trabajaban lo suficiente.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "escuelita"
+            }
+          ]
+        },
+        {
+          "id": "LD",
+          "name": "Louise Duvernay",
+          "role": "Hija de la familia",
+          "avatar": "👧",
+          "color": "from-emerald-600 to-emerald-800",
+          "clueText": "Años después dio testimonio en el proceso de beatificación de Champagnat.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "lecheria"
+            },
+            {
+              "tipo": "junto_objeto",
+              "objeto": "3,2"
+            }
+          ]
+        },
+        {
+          "id": "JG",
+          "name": "Jean-Baptiste Galley",
+          "role": "Antiguo maestro de Sardier",
+          "avatar": "👨",
+          "color": "from-purple-600 to-purple-800",
+          "clueText": "Casado y en busca de una plaza lucrativa, practicaba el método individual.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "saint_julien"
+            }
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "id": "c1",
+          "text": "La aldea solo tenía tres familias de labradores, pero quedaba en el centro de las aldeas del alto Gier.",
+          "narrative": "",
+          "relatedSuspects": [
+            "MD",
+            "LD"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "El joven maestro vivía con una familia y comía gratis en su mesa.",
+          "narrative": "",
+          "relatedSuspects": [
+            "MD",
+            "CM"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "El antiguo maestro se marchó en 1818, cuando otro municipio le aseguró alojamiento y 300 F.",
+          "narrative": "",
+          "relatedSuspects": [
+            "JG"
+          ]
+        },
+        {
+          "id": "c4",
+          "text": "El vicario solo disponía de su salario para alimentar a sus hermanos y a sus pobres.",
+          "narrative": "",
+          "relatedSuspects": [
+            "MC"
+          ]
+        }
+      ],
+      "solution": {
+        "MD": {
+          "row": 0,
+          "col": 2
+        },
+        "CM": {
+          "row": 1,
+          "col": 4
+        },
+        "MC": {
+          "row": 2,
+          "col": 0
+        },
+        "LD": {
+          "row": 3,
+          "col": 1
+        },
+        "JG": {
+          "row": 4,
+          "col": 3
+        }
+      }
+    }
   }
 ];
