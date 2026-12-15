@@ -2399,5 +2399,670 @@ export const RETOS_MARISTA_PT: Record<string, RetoTraduccion> = {
         "text": "Em setembro de 1848, um irmão foi nomeado visitador único do Centro e do Midi."
       }
     }
+  },
+  "023-HM": {
+    "nombre": "O pisão de L’Hermitage",
+    "categoria": "Assumir a herança",
+    "fuenteHistorica": "L’Hermitage · Lanfrey T. 1, cap. 10",
+    "textoClave": "Numa carta de 26 de maio de 1841, o irmão Louis-Marie contou ao irmão François que o padre Colin recusava com firmeza o projeto de um pisão em L’Hermitage.",
+    "contextoHistorico": "Depois da morte de Champagnat, os irmãos ficaram governados por um diretor-geral, o irmão François, e dois assistentes, Louis-Marie e Jean-Baptiste, sem que os seus poderes estivessem definidos. Acima deles estava o padre Colin, superior-geral da Sociedade de Maria. Uns apoiavam a construção de um pisão em L’Hermitage; outros desaprovavam-na. A casa devia 60.000 francos, a sua situação perante Paris e Roma era precária, nesse ano houve muitas saídas e o público esperava para ver como correriam as coisas sem o fundador.",
+    "solucionExplicacion": "O responsável pela recusa foi o padre Colin. Já em vida de Champagnat desconfiava do seu modo aventureiro de administrar. Exigiu pagar primeiro as dívidas, censurou que não se tivesse deliberado em conselho com os principais irmãos antes de lhe apresentarem a planta e o orçamento, e acrescentou: «Andam de viagem cada um para seu lado, não se entendem nem estando juntos». Pediu também menos severidade com os irmãos: «Nunca os deixem supor que a sua saída vos é indiferente».",
+    "storyIntro": "Primavera de 1841. Faz menos de um ano que o fundador morreu. Em L’Hermitage, endividada e sem autorização legal, uns sonham com um pisão junto ao rio e outros temem novas dívidas. Alguém, de longe, vai decidir. Reconstrói onde estava cada um e descobre quem deitou abaixo o projeto.",
+    "epilogue": "Caso resolvido! O pisão não se construiu. Nos anos 1840-1844 o padre Colin foi decisivo para devolver a confiança aos irmãos e tranquilizar o público. Entretanto, o diretor-geral e os seus assistentes aprenderam, às apalpadelas, a repartir o governo: os famosos «três um».",
+    "subtitle": "Assumir a herança · L’Hermitage · 9x9",
+    "badge": "O PISÃO DE L’HERMITAGE · 9x9",
+    "rooms": {
+      "residencia_colin": {
+        "name": "Residência do padre Colin",
+        "shortName": "Residência",
+        "description": "Casa do superior-geral da Sociedade de Maria."
+      },
+      "despacho": {
+        "name": "Gabinete do diretor-geral",
+        "shortName": "Gabinete",
+        "description": "Divisão de trabalho do irmão François em L’Hermitage."
+      },
+      "orillas_gier": {
+        "name": "Margens do Gier",
+        "shortName": "Margens",
+        "description": "Onde se pensava instalar o pisão."
+      },
+      "caminos": {
+        "name": "Caminhos das escolas",
+        "shortName": "Caminhos",
+        "description": "Estradas entre as casas dos irmãos."
+      },
+      "capilla": {
+        "name": "Capela de L’Hermitage",
+        "shortName": "Capela",
+        "description": "Lugar de oração da comunidade."
+      },
+      "oficina_provincial": {
+        "name": "Gabinete do provincial",
+        "shortName": "Provincial",
+        "description": "Onde se tratavam os assuntos dos irmãos."
+      },
+      "escuela": {
+        "name": "Escola de aldeia",
+        "shortName": "Escola",
+        "description": "Sala de aula de um irmão professor."
+      }
+    },
+    "blockedObjects": {
+      "2,1": {
+        "name": "Carta de 26 de maio de 1841",
+        "description": "Relato do que disse o padre Colin."
+      },
+      "4,8": {
+        "name": "Roda do pisão",
+        "description": "Máquina para pisoar panos, ainda em projeto."
+      },
+      "6,6": {
+        "name": "Cavalo",
+        "description": "Montada dos superiores nas suas viagens."
+      }
+    },
+    "suspects": {
+      "LM": {
+        "name": "Irmão Louis-Marie",
+        "role": "Assistente do diretor-geral",
+        "clueText": "Ouviu o superior e contou tudo por carta a 26 de maio."
+      },
+      "CO": {
+        "name": "Padre Jean-Claude Colin",
+        "role": "Superior-geral da Sociedade de Maria",
+        "clueText": "Já em vida de Champagnat desconfiava do seu modo aventureiro de administrar."
+      },
+      "FR": {
+        "name": "Irmão François (Gabriel Rivat)",
+        "role": "Diretor-geral",
+        "clueText": "Apoiava o projeto, embora não tivesse o arrojo do fundador."
+      },
+      "JM": {
+        "name": "Irmão Jean-Marie",
+        "role": "Irmão da casa",
+        "clueText": "Via no pisão um trabalho que ajudaria a sustentar a comunidade."
+      },
+      "JB": {
+        "name": "Irmão Jean-Baptiste",
+        "role": "Assistente",
+        "clueText": "Asmático e muito ativo, desaprovava o pisão."
+      },
+      "SY": {
+        "name": "Irmão Sylvestre",
+        "role": "Irmão jovem",
+        "clueText": "Tentado a fazer-se presbítero, duvidava da sua vocação."
+      },
+      "ST": {
+        "name": "Irmão Stanislas",
+        "role": "Irmão da casa",
+        "clueText": "Fiel companheiro do fundador, rezava pela obra órfã."
+      },
+      "CH": {
+        "name": "Padre Cholleton",
+        "role": "Padre marista encarregado dos irmãos",
+        "clueText": "Quando um irmão caía, mostrava-lhe logo a porta."
+      },
+      "AV": {
+        "name": "Irmão Avit",
+        "role": "Irmão professor",
+        "clueText": "Anos depois julgaria que o diretor-geral não dominava as vontades."
+      }
+    },
+    "clues": {
+      "c1": {
+        "text": "O projeto do pisão parecia apoiado pelo diretor-geral e pelo irmão Jean-Marie."
+      },
+      "c2": {
+        "text": "Os dois assistentes, Jean-Baptiste e Louis-Marie, desaprovavam o pisão."
+      },
+      "c3": {
+        "text": "Nesse mesmo ano houve muitas saídas, e um irmão pediu para se fazer presbítero."
+      },
+      "c4": {
+        "text": "O superior da Sociedade de Maria criticava o rigor de quem despedia os irmãos à primeira queda."
+      },
+      "c5": {
+        "text": "«Andam de viagem cada um para seu lado, não se entendem nem estando juntos.»"
+      },
+      "c6": {
+        "text": "Um cronista escreveria que o diretor-geral era meticuloso e dava demasiada importância a faltas ligeiras."
+      }
+    }
+  },
+  "024-HM": {
+    "nombre": "Os relógios do capítulo",
+    "categoria": "Assumir a herança",
+    "fuenteHistorica": "L’Hermitage · Lanfrey T. 1, cap. 10",
+    "textoClave": "Na primeira sessão do capítulo geral (31 de maio-15 de junho de 1852), uns poucos capitulares impediram que os três superiores proibissem os relógios e fizessem votar por aclamação o uso das meias de pano.",
+    "contextoHistorico": "Com a autorização legal de 1851, o Instituto, que tinha quase triplicado o seu pessoal, precisava de uma regra definitiva. Os superiores trabalhavam nela havia seis anos. Para o capítulo prepararam uma lista de 68 elegíveis que favorecia os antigos e os diretores, e muitos irmãos criticaram-na. Nas sessões, dois capitulares declararam que votariam tudo o que o regime propusesse e dois terços não se atreviam a tomar a palavra. Houve sessões agitadas e queixas anónimas.",
+    "solucionExplicacion": "O responsável foi o irmão Avit, secretário do capítulo. Nos seus Anais gaba-se de ter sido um dos capazes de fazer oposição que impediram os três superiores de proibir os relógios e de votar as meias de pano por aclamação. Falava segundo a sua consciência, sem se preocupar com lisonjas, e alguns contavam-no, sem razão, entre os «vermelhos».",
+    "storyIntro": "Verão de 1852. Pela primeira vez, os irmãos reúnem-se em capítulo geral para se darem uma regra. Os superiores querem ordem e uniformidade; alguns capitulares, pelo contrário, atrevem-se a falar. Alguém travou duas propostas do regime. Descobre onde estava cada um e quem salvou os relógios.",
+    "epilogue": "Caso resolvido! O capítulo terminou em 1854 com umas Regras de governo e um novo voto de estabilidade. Quando Avit se levantou para o emitir em 1856, «produziu-se um murmúrio de surpresa quase geral». Aqueles debates afetaram muito o irmão François, cuja saúde piorou.",
+    "subtitle": "Assumir a herança · L’Hermitage · 9x9",
+    "badge": "OS RELÓGIOS DO CAPÍTULO · 9x9",
+    "rooms": {
+      "sala_capitular": {
+        "name": "Sala capitular",
+        "shortName": "Sala capitular",
+        "description": "Onde debatiam os membros do capítulo geral."
+      },
+      "sala_regimen": {
+        "name": "Sala do regime",
+        "shortName": "Regime",
+        "description": "Onde se reuniam os superiores."
+      },
+      "capilla": {
+        "name": "Capela de L’Hermitage",
+        "shortName": "Capela",
+        "description": "Lugar de oração da comunidade."
+      },
+      "archivo": {
+        "name": "Arquivo de L’Hermitage",
+        "shortName": "Arquivo",
+        "description": "Papéis e escritos do fundador."
+      },
+      "la_valla": {
+        "name": "Casa de La Valla",
+        "shortName": "La Valla",
+        "description": "Primeira casa dos irmãos."
+      },
+      "casa_padres": {
+        "name": "Casa dos Padres Maristas",
+        "shortName": "Casa SM",
+        "description": "Residência de um padre consultado pelos superiores."
+      },
+      "refectorio": {
+        "name": "Refeitório",
+        "shortName": "Refeitório",
+        "description": "Sala de jantar dos capitulares."
+      }
+    },
+    "blockedObjects": {
+      "0,2": {
+        "name": "Relógio de bolso",
+        "description": "Os superiores queriam proibir o seu uso."
+      },
+      "3,7": {
+        "name": "Escrito do fundador",
+        "description": "Folha que falava do voto de estabilidade."
+      },
+      "3,6": {
+        "name": "Carta de 14 de abril de 1852",
+        "description": "Observações severas sobre o projeto de regra."
+      },
+      "8,3": {
+        "name": "Meias de pano",
+        "description": "Peça que se queria impor por aclamação."
+      }
+    },
+    "suspects": {
+      "FR": {
+        "name": "Irmão François (Gabriel Rivat)",
+        "role": "Superior-geral",
+        "clueText": "Presidia aos debates, cada vez mais afetado pelas suas dores de cabeça."
+      },
+      "AV": {
+        "name": "Irmão Avit",
+        "role": "Secretário do capítulo",
+        "clueText": "Falava segundo a sua consciência, sem se preocupar com lisonjas."
+      },
+      "LM": {
+        "name": "Irmão Louis-Marie",
+        "role": "Assistente",
+        "clueText": "Controlava de perto os relatórios das sessões."
+      },
+      "JB": {
+        "name": "Irmão Jean-Baptiste",
+        "role": "Assistente",
+        "clueText": "Trabalhava havia seis anos com os outros superiores na regra."
+      },
+      "CO": {
+        "name": "Padre Jean-Claude Colin",
+        "role": "Superior-geral dos Padres Maristas",
+        "clueText": "A 4 de junho disse aos irmãos que Deus queria que tivessem o seu próprio superior."
+      },
+      "SY": {
+        "name": "Irmão Sylvestre",
+        "role": "Irmão antigo",
+        "clueText": "Nunca tinha ouvido o fundador falar do voto de estabilidade."
+      },
+      "DV": {
+        "name": "Diretor da primeira casa",
+        "role": "Irmão diretor",
+        "clueText": "Fazia campanha contra os superiores e acabou por deixar a congregação."
+      },
+      "LA": {
+        "name": "Padre Lagniet",
+        "role": "Padre consultado",
+        "clueText": "Julgava as regras propostas demasiado minuciosas."
+      },
+      "HN": {
+        "name": "Irmão do Nord",
+        "role": "Capitular",
+        "clueText": "Censurava que os professos não pudessem eleger quem gozava da sua confiança."
+      }
+    },
+    "clues": {
+      "c1": {
+        "text": "Um capitular do Nord, «dos mais capazes da época», criticou o modo de eleger os membros do capítulo."
+      },
+      "c2": {
+        "text": "A 14 de abril de 1852, um padre consultado respondeu com observações severas ao projeto de regra."
+      },
+      "c3": {
+        "text": "A 4 de junho, o superior dos Padres Maristas pronunciou perante o capítulo um verdadeiro testamento espiritual."
+      },
+      "c4": {
+        "text": "Uma carta pública do superior-geral, lida perante o capítulo, condenou duramente o diretor de La Valla."
+      },
+      "c5": {
+        "text": "Os relatórios das sessões não registam nada disto: um assistente controlava-os de perto."
+      },
+      "c6": {
+        "text": "Perante cada capitular fez-se circular um escrito do punho de Champagnat sobre o voto de estabilidade."
+      }
+    }
+  },
+  "025-HM": {
+    "nombre": "A nova casa-mãe",
+    "categoria": "Assumir a herança",
+    "fuenteHistorica": "Saint-Genis-Laval · Lanfrey T. 1, cap. 10",
+    "textoClave": "Em 1853, o pároco de Saint-Genis-Laval tirou os superiores da sua indecisão: ofereceu-se como intermediário e, a 1 de julho, os irmãos compraram a propriedade do Montet por 230.000 francos.",
+    "contextoHistorico": "L’Hermitage, demasiado afastada e demasiado pequena, já não bastava para um Instituto em pleno crescimento. O irmão Louis-Marie, primeiro assistente, que tinha vivido pouco tempo ali com Champagnat, queria uma casa-mãe num lugar muito mais estratégico, perto de Lyon. O pároco de Saint-Genis-Laval chegou para negociar a abertura de uma escola primária e propôs servir de intermediário para a compra de uma bela propriedade de quase 12 hectares.",
+    "solucionExplicacion": "O responsável pela compra foi o pároco de Saint-Genis-Laval: veio pedir uma escola e acabou por desbloquear a decisão dos superiores. De 1854 a 1858, sob as ordens do irmão Louis-Marie, ergueu-se um vasto edifício, e em agosto-setembro de 1858 a comunidade de L’Hermitage mudou-se para lá.",
+    "storyIntro": "Ano de 1853. Os irmãos não param de crescer e a velha casa do vale do Gier ficou pequena. Os superiores hesitam: onde construir a nova casa-mãe? Um visitante inesperado vai fazer pender a balança. Descobre onde estava cada um e quem abriu a porta de Saint-Genis-Laval.",
+    "epilogue": "Caso resolvido! Na assembleia de 18 a 20 de julho de 1860, o irmão François cedeu a administração do Instituto ao irmão Louis-Marie e retirou-se para L’Hermitage, «o grande relicário do padre Champagnat». Desde então, a congregação passou a ter um vale inspirado distinto do seu centro de comando.",
+    "subtitle": "Assumir a herança · Saint-Genis-Laval · 9x9",
+    "badge": "A NOVA CASA-MÃE · 9x9",
+    "rooms": {
+      "montet": {
+        "name": "Propriedade do Montet",
+        "shortName": "Montet",
+        "description": "Quinta de quase 12 hectares em Saint-Genis-Laval."
+      },
+      "obras": {
+        "name": "Obras da nova casa",
+        "shortName": "Obras",
+        "description": "Vasto edifício construído de 1854 a 1858."
+      },
+      "hermitage": {
+        "name": "Casa de L’Hermitage",
+        "shortName": "L’Hermitage",
+        "description": "Antiga casa-mãe num vale solitário."
+      },
+      "escritorio": {
+        "name": "Escritório do assistente",
+        "shortName": "Escritório",
+        "description": "Mesa onde se redigiam os livros do Instituto."
+      },
+      "nord": {
+        "name": "Província do Nord",
+        "shortName": "Nord",
+        "description": "Pequena província do norte de França."
+      },
+      "caminos": {
+        "name": "Caminhos das visitas",
+        "shortName": "Caminhos",
+        "description": "Estradas entre as casas do Centro e do Midi."
+      }
+    },
+    "blockedObjects": {
+      "3,4": {
+        "name": "Manuscrito da Vida",
+        "description": "Biografia do fundador escrita em 1854-1856."
+      },
+      "8,7": {
+        "name": "Cavalo",
+        "description": "Montada do visitador."
+      },
+      "5,7": {
+        "name": "Mapa das escolas",
+        "description": "Casas da província do norte."
+      }
+    },
+    "suspects": {
+      "LM": {
+        "name": "Irmão Louis-Marie",
+        "role": "Primeiro assistente",
+        "clueText": "Queria uma casa-mãe bem situada para uma congregação em pleno crescimento."
+      },
+      "PA": {
+        "name": "Pároco de Saint-Genis-Laval",
+        "role": "Padre da terra",
+        "clueText": "Veio negociar uma escola primária e ofereceu-se como intermediário."
+      },
+      "FR": {
+        "name": "Irmão François (Gabriel Rivat)",
+        "role": "Superior-geral",
+        "clueText": "A grandeza do novo edifício colocava-lhe um problema."
+      },
+      "SY": {
+        "name": "Irmão Sylvestre",
+        "role": "Irmão memorialista",
+        "clueText": "Via a antiga casa como uma cidade santa num lugar solitário."
+      },
+      "JB": {
+        "name": "Irmão Jean-Baptiste",
+        "role": "Assistente para o Midi",
+        "clueText": "Entre 1854 e 1856 redigia a biografia do fundador."
+      },
+      "PS": {
+        "name": "Irmão Pascal",
+        "role": "Novo assistente",
+        "clueText": "Dirigia a pequena província do norte de França."
+      },
+      "AV": {
+        "name": "Irmão Avit",
+        "role": "Visitador",
+        "clueText": "Sempre cáustico, não tinha pressa nenhuma de ver a nova construção."
+      },
+      "CT": {
+        "name": "Empreiteiro",
+        "role": "Construtor",
+        "clueText": "Erguia o edifício sob as ordens do primeiro assistente."
+      },
+      "HV": {
+        "name": "Irmão curioso",
+        "role": "Irmão jovem",
+        "clueText": "Como a maioria, apressou-se a ir ver o novo edifício."
+      }
+    },
+    "clues": {
+      "c1": {
+        "text": "Em 1853, um pároco chegou para negociar a abertura de uma escola primária."
+      },
+      "c2": {
+        "text": "A 1 de julho de 1853 os irmãos compraram a propriedade por 230.000 francos."
+      },
+      "c3": {
+        "text": "«É muito natural que a vaca goste do seu vitelo», diria o superior-geral do primeiro assistente."
+      },
+      "c4": {
+        "text": "«Alguém se mostrou fácil em autorizá-lo», escreveu o visitador sobre as visitas à nova construção."
+      },
+      "c5": {
+        "text": "Desde 1852, um assistente governava o Midi e redigia os livros do Instituto; outro, novo, dirigia o Nord."
+      },
+      "c6": {
+        "text": "Um memorialista descrevia a velha casa do Gier como uma «cidade santa»."
+      }
+    }
+  },
+  "026-HM": {
+    "nombre": "A memória do fundador",
+    "categoria": "Elaboração da doutrina",
+    "fuenteHistorica": "L’Hermitage · Lanfrey T. 1, cap. 11",
+    "textoClave": "Segundo o irmão Jean-Baptiste, o seu trabalho de biógrafo começou com a visita do padre Maîtrepierre a L’Hermitage, dezoito meses depois da morte do fundador, para pedir em nome do padre Colin que se recolhessem notas sobre Champagnat.",
+    "contextoHistorico": "Desde a morte de Champagnat, a 6 de junho de 1840, os irmãos queriam conservar a sua memória. A circular de 10 de agosto de 1841 pediu que se enviassem para a casa-mãe recordações, cartas, instruções e sentenças do fundador. O irmão François, diretor-geral e um dos seus primeiros discípulos, não quis encarregar-se de escrever a biografia por causa das suas muitas ocupações e das suas dores de cabeça. A Vida saiu em 1856, «por um dos seus primeiros discípulos», escrita sobretudo com testemunhos de irmãos: até 105.",
+    "solucionExplicacion": "O responsável pela encomenda foi o padre Maîtrepierre: com a sua visita, em nome do padre Colin, o irmão Jean-Baptiste deitou mãos à obra. Lanfrey adverte que este relato não encaixa de todo com outros documentos, porque o irmão François já tinha começado a reunir recordações desde 1840. A Vida, redigida em 1854-1856, é mais obra de um grupo de discípulos do que de um só autor.",
+    "storyIntro": "Inverno de 1841-1842. O fundador morreu e as suas recordações estão dispersas em cartas, cadernos e memórias de irmãos. Alguém chega a L’Hermitage com uma encomenda que dará origem à Vida do padre Champagnat. Descobre onde estava cada um e quem pôs em marcha a biografia.",
+    "epilogue": "Caso resolvido! Desde 1886, a Vida foi a base da biografia canónica para a beatificação, apesar das críticas do Sr. Bedoin, pároco de La Valla. É preciso lê-la «com simpatia e circunspeção»: é o reflexo do ensino do fundador e da tradição recolhida pelos seus irmãos.",
+    "subtitle": "Elaboração da doutrina · L’Hermitage · 9x9",
+    "badge": "A MEMÓRIA DO FUNDADOR · 9x9",
+    "rooms": {
+      "celda": {
+        "name": "Cela do irmão Jean-Baptiste",
+        "shortName": "Cela",
+        "description": "Mesa de trabalho do futuro biógrafo."
+      },
+      "despacho": {
+        "name": "Gabinete do diretor-geral",
+        "shortName": "Gabinete",
+        "description": "Divisão de trabalho do irmão François."
+      },
+      "residencia_colin": {
+        "name": "Residência do padre Colin",
+        "shortName": "Residência",
+        "description": "Casa do superior-geral da Sociedade de Maria."
+      },
+      "hospederia": {
+        "name": "Hospedaria de L’Hermitage",
+        "shortName": "Hospedaria",
+        "description": "Quarto para os visitantes da casa."
+      },
+      "huerto": {
+        "name": "Horta de L’Hermitage",
+        "shortName": "Horta",
+        "description": "Onde trabalhavam os irmãos."
+      },
+      "capilla": {
+        "name": "Capela de L’Hermitage",
+        "shortName": "Capela",
+        "description": "Lugar de oração da comunidade."
+      },
+      "marlhes": {
+        "name": "Casa natal de Marlhes",
+        "shortName": "Marlhes",
+        "description": "Lar da família Champagnat."
+      }
+    },
+    "blockedObjects": {
+      "3,7": {
+        "name": "Circular de 10 de agosto de 1841",
+        "description": "Pede aos irmãos as suas recordações do fundador."
+      },
+      "4,1": {
+        "name": "Cadernos volumosos",
+        "description": "Notas dos irmãos sobre a vida de Champagnat."
+      },
+      "4,3": {
+        "name": "Enxada",
+        "description": "Ferramenta do trabalho silencioso."
+      },
+      "6,8": {
+        "name": "Registo familiar",
+        "description": "Papéis da família do fundador."
+      }
+    },
+    "suspects": {
+      "JB": {
+        "name": "Irmão Jean-Baptiste",
+        "role": "Assistente",
+        "clueText": "Desde o Natal de 1837 o fundador convidava-o a escrever a crónica."
+      },
+      "MP": {
+        "name": "Padre Maîtrepierre",
+        "role": "Padre marista",
+        "clueText": "Chegou dezoito meses depois da morte do fundador com uma encomenda."
+      },
+      "FR": {
+        "name": "Irmão François (Gabriel Rivat)",
+        "role": "Diretor-geral",
+        "clueText": "Muito ocupado e com dores de cabeça, não quis ser ele a escrever a biografia."
+      },
+      "CO": {
+        "name": "Padre Jean-Claude Colin",
+        "role": "Superior-geral da Sociedade de Maria",
+        "clueText": "Em seu nome pediu-se que se recolhessem notas sobre o padre Champagnat."
+      },
+      "MA": {
+        "name": "Padre Mayet",
+        "role": "Padre marista",
+        "clueText": "Muito empenhado em recolher fontes sobre as origens da Sociedade de Maria."
+      },
+      "BO": {
+        "name": "Irmão Bonaventure",
+        "role": "Mestre de noviços",
+        "clueText": "Segundo o fundador, sabia «o catecismo da perfeição religiosa»."
+      },
+      "ST": {
+        "name": "Irmão Stanislas",
+        "role": "Testemunha das origens",
+        "clueText": "Discípulo e companheiro do fundador, guardava muitas recordações."
+      },
+      "SY": {
+        "name": "Irmão Sylvestre",
+        "role": "Futuro memorialista",
+        "clueText": "Amigo do maravilhoso, via milagres por toda a parte."
+      },
+      "AV": {
+        "name": "Irmão Avit",
+        "role": "Futuro analista",
+        "clueText": "Investigava a família do fundador e datava cada recordação."
+      }
+    },
+    "clues": {
+      "c1": {
+        "text": "A circular de 10 de agosto de 1841 pediu aos irmãos que enviassem todas as suas recordações do fundador."
+      },
+      "c2": {
+        "text": "Um padre marista pediu, em nome do superior da Sociedade de Maria, que se recolhessem notas sobre Champagnat."
+      },
+      "c3": {
+        "text": "De 19 a 25 de março de 1847, um visitante leu a vida do fundador «como a de um padre do deserto»."
+      },
+      "c4": {
+        "text": "O biógrafo escreveu também esboços de discípulos e companheiros do fundador mortos pouco depois dele."
+      },
+      "c5": {
+        "text": "Um irmão descobriu que o pai do fundador tinha aderido à Revolução, algo que a Vida calou."
+      },
+      "c6": {
+        "text": "As memórias de um irmão recolhiam sobretudo a tradição oral de outro, que ele via como um apoio providencial do fundador."
+      }
+    }
+  },
+  "027-HM": {
+    "nombre": "As constituições de Roma",
+    "categoria": "A aprovação de Roma",
+    "fuenteHistorica": "Saint-Genis-Laval · Lanfrey T. 1, cap. 13",
+    "textoClave": "A 9 de janeiro de 1863, Roma aprovou por cinco anos as constituições dos Irmãozinhos de Maria, mas não as do capítulo de 1862, e sim as de D. Chaillot, em 69 artigos.",
+    "contextoHistorico": "Separados dos Padres Maristas, os irmãos precisavam do reconhecimento canónico. Em 1858 os irmãos François e Louis-Marie foram a Roma sem nada obter. A 9 de dezembro de 1859 chegou um rescrito laudatório, mas com umas Observações que deitavam por terra a organização da autoridade: o governo parecia «demasiado absoluto». Antes, a 22 de fevereiro de 1858, o irmão Marie-Jubin tinha denunciado a Roma, através do arcebispado de Lyon, o modo como as constituições tinham sido elaboradas, e D. de Bonald pediu em 1859 que os irmãos voltassem a depender dos padres.",
+    "solucionExplicacion": "O responsável foi D. Chaillot, consultor da Congregação dos Bispos e Regulares e ultramontano notório. Autor das Observações de 1859, recebeu muito mal o irmão Louis-Marie em maio de 1862, e o texto aprovado em 1863 foi o seu: superior-geral por 12 anos e não vitalício, assistentes por 4 anos, capítulo de 4 em 4 anos e um vigário provincial à frente de cada província.",
+    "storyIntro": "Roma, maio de 1862. O irmão Louis-Marie volta à Cidade Eterna com as constituições votadas pelo seu capítulo. Mas nos gabinetes romanos alguém já escreveu outras. Descobre onde estava cada um e quem impôs as suas constituições aos irmãos.",
+    "epilogue": "Caso resolvido! D. Parisis tirou os superiores do impasse: se alguns pontos eram impossíveis de praticar, podia-se «suspender o ensaio prático». No capítulo de 20 de julho de 1863 leu-se o decreto, mas as constituições romanas ficaram ocultas; dois ou três irmãos conseguiram uma cópia às escondidas.",
+    "subtitle": "A aprovação de Roma · Saint-Genis-Laval · 9x9",
+    "badge": "AS CONSTITUIÇÕES DE ROMA · 9x9",
+    "rooms": {
+      "despacho_chaillot": {
+        "name": "Gabinete de D. Chaillot",
+        "shortName": "Gabinete",
+        "description": "Escritório do consultor romano."
+      },
+      "secretaria": {
+        "name": "Secretaria dos Bispos e Regulares",
+        "shortName": "Secretaria",
+        "description": "Repartição da congregação romana encarregada dos religiosos."
+      },
+      "alojamiento": {
+        "name": "Alojamento romano",
+        "shortName": "Alojamento",
+        "description": "Quarto dos irmãos em Roma."
+      },
+      "procura": {
+        "name": "Procuradoria dos Padres Maristas",
+        "shortName": "Procuradoria",
+        "description": "Escritório do seu procurador em Roma."
+      },
+      "arzobispado": {
+        "name": "Arcebispado de Lyon",
+        "shortName": "Arcebispado",
+        "description": "Sede de D. de Bonald."
+      },
+      "casa_general": {
+        "name": "Casa geral dos Padres Maristas",
+        "shortName": "Casa geral",
+        "description": "Residência do seu superior em Lyon."
+      },
+      "saint_genis": {
+        "name": "Casa-mãe de Saint-Genis-Laval",
+        "shortName": "Saint-Genis",
+        "description": "Nova casa-mãe dos irmãos desde 1858."
+      },
+      "hermitage": {
+        "name": "Casa de L’Hermitage",
+        "shortName": "L’Hermitage",
+        "description": "«O grande relicário do padre Champagnat»."
+      }
+    },
+    "blockedObjects": {
+      "3,7": {
+        "name": "Rescrito laudatório",
+        "description": "Primeira etapa da aprovação, de 9 de dezembro de 1859."
+      },
+      "4,7": {
+        "name": "Carta de 16 de fevereiro de 1859",
+        "description": "Pede que os irmãos voltem a ser submetidos aos padres."
+      },
+      "6,0": {
+        "name": "Mala de viagem",
+        "description": "Bagagem dos enviados dos irmãos."
+      },
+      "6,5": {
+        "name": "Denúncia de 22 de fevereiro de 1858",
+        "description": "Critica o modo como se elaboraram as constituições."
+      }
+    },
+    "suspects": {
+      "LM": {
+        "name": "Irmão Louis-Marie",
+        "role": "Vigário do superior-geral",
+        "clueText": "Não queria ceder nem um pouco sobre o superior vitalício, a pobreza e os provinciais."
+      },
+      "CH": {
+        "name": "D. Chaillot",
+        "role": "Consultor romano",
+        "clueText": "Ultramontano notório, gozava de um considerável poder oculto."
+      },
+      "BI": {
+        "name": "D. Bizarri",
+        "role": "Secretário da congregação romana",
+        "clueText": "Acusava os superiores de procurarem demasiado poder."
+      },
+      "EU": {
+        "name": "Irmão Euthyme",
+        "role": "Assistente",
+        "clueText": "Ficou na Cidade Eterna até 7 de setembro, sem maior êxito."
+      },
+      "NI": {
+        "name": "Padre Nicolet",
+        "role": "Procurador marista em Roma",
+        "clueText": "Tinha avisado em 1858 de que os irmãos «vão ser amarrados»."
+      },
+      "BN": {
+        "name": "D. de Bonald",
+        "role": "Arcebispo de Lyon",
+        "clueText": "Julgava que simples irmãos não tinham instrução para dirigir noviços."
+      },
+      "FA": {
+        "name": "Padre Favre",
+        "role": "Superior-geral dos Padres Maristas",
+        "clueText": "Presidiu ao capítulo de abril de 1862 e sentiu-se ferido pelo acolhimento."
+      },
+      "MJ": {
+        "name": "Irmão Marie-Jubin",
+        "role": "Futuro diretor provincial",
+        "clueText": "Dizia repetir o que tinha ouvido a vários irmãos, até dos primeiros."
+      },
+      "FR": {
+        "name": "Irmão François (Gabriel Rivat)",
+        "role": "Antigo superior-geral",
+        "clueText": "Desde 1860 vivia retirado no «grande relicário» do fundador."
+      }
+    },
+    "clues": {
+      "c1": {
+        "text": "Em 1859, as Observações de um consultor romano acharam o governo do Instituto «demasiado absoluto»."
+      },
+      "c2": {
+        "text": "«Não devem esquecer que são apenas simples leigos», disse o secretário da congregação romana."
+      },
+      "c3": {
+        "text": "A 22 de fevereiro de 1858, um irmão denunciou a Roma, através do arcebispado de Lyon, o modo como as constituições tinham sido elaboradas."
+      },
+      "c4": {
+        "text": "O capítulo de 22 a 25 de abril de 1862 foi presidido pelo superior dos Padres Maristas."
+      },
+      "c5": {
+        "text": "Em maio de 1862, o superior dos irmãos foi muito mal recebido pelo autor das Observações."
+      },
+      "c6": {
+        "text": "A 6 de julho o superior regressou a França; o seu assistente ficou em Roma mais dois meses."
+      },
+      "c7": {
+        "text": "O procurador dos Padres Maristas tinha recebido ordem de nada dizer aos irmãos, «muito suscetíveis»."
+      }
+    }
   }
 };
