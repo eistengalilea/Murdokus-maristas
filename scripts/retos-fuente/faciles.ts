@@ -537,5 +537,128 @@ export const FACILES: RetoF[] = [
       pista('El hallazgo, dijo Marcelino, no se podía compartir.', 'O achado, dixo Marcelino, non se podía compartir.', 'O achado, disse Marcelino, não se podia partilhar.', 'MC,CA'),
       pista('En 1920 un papa mencionó esta imagen al hablar de las primeras casas de los Hermanitos de María.', 'En 1920 un papa mencionou esta imaxe ao falar das primeiras casas dos Irmáns Pequenos de María.', 'Em 1920 um papa mencionou esta imagem ao falar das primeiras casas dos Pequenos Irmãos de Maria.', 'BE')
     ]
+  },
+  // ───────────────────────── 028 ─────────────────────────
+  {
+    // Lanfrey T. 1, cap. 3 («Las escuelas y los maestros en La Valla»), que cita la memoria Bourdin (OM 2, 754).
+    id: '028-HM',
+    nivel: 'easy',
+    rasgos: ['presencia', 'sencillez'],
+    nombre: ['La escuela vacía', 'A escola baleira', 'A escola vazia'],
+    categoria: ['Las primeras escuelas', 'As primeiras escolas', 'As primeiras escolas'],
+    fuente: ['La Valla · Lanfrey T. 1, cap. 3', 'La Valla · Lanfrey T. 1, cap. 3', 'La Valla · Lanfrey T. 1, cap. 3'],
+    textoClave: [
+      'En el verano de 1819, la casa de los hermanos se había impuesto como el único lugar de instrucción para los chicos del núcleo de La Valla.',
+      'No verán de 1819, a casa dos irmáns impuxérase como o único lugar de instrución para os rapaces do núcleo de La Valla.',
+      'No verão de 1819, a casa dos irmãos tinha-se imposto como o único lugar de instrução para os rapazes do centro de La Valla.'
+    ],
+    contexto: [
+      'Jean Montmartin, maestro casado y con diploma de 2.º grado, enseñaba en La Valla por 100 F al año y lo que pagaban sus alumnos, pero sin local escolar. Desde noviembre de 1817, los hermanos, sin ningún título, empezaron a recoger niños pobres en la casa comprada con ayuda del párroco Rebod. Según la memoria Bourdin, el maestro era «jugador, borracho», y los padres preferían a los hermanos.',
+      'Jean Montmartin, mestre casado e con diploma de 2.º grao, ensinaba en La Valla por 100 F ao ano e o que pagaban os seus alumnos, pero sen local escolar. Desde novembro de 1817, os irmáns, sen ningún título, comezaron a recoller nenos pobres na casa mercada coa axuda do párroco Rebod. Segundo a memoria Bourdin, o mestre era «xogador, borracho», e os pais preferían os irmáns.',
+      'Jean Montmartin, mestre casado e com diploma de 2.º grau, ensinava em La Valla por 100 F por ano e o que pagavam os seus alunos, mas sem local escolar. Desde novembro de 1817, os irmãos, sem qualquer título, começaram a recolher crianças pobres na casa comprada com a ajuda do pároco Rebod. Segundo a memória Bourdin, o mestre era «jogador, bêbado», e os pais preferiam os irmãos.'
+    ],
+    explicacion: [
+      'El «culpable» fue el hermano Jean-Marie Granjon: empezó reuniendo a dos pequeños pobres y pronto todos los padres querían entregarle a sus hijos. El párroco Rebod se lo reprochó a Champagnat: «Usted es la causa de que este maestro se vea en la calle». Montmartin tuvo que retirarse por Todos los Santos de 1819.',
+      'O «culpable» foi o irmán Jean-Marie Granjon: comezou reunindo dous pequenos pobres e axiña todos os pais querían entregarlle os seus fillos. O párroco Rebod reprochoullo a Champagnat: «Vostede é a causa de que este mestre se vexa na rúa». Montmartin tivo que retirarse polo Santos de 1819.',
+      'O «culpado» foi o irmão Jean-Marie Granjon: começou por reunir duas crianças pobres e depressa todos os pais lhe queriam entregar os seus filhos. O pároco Rebod censurou-o a Champagnat: «O senhor é a causa de este mestre ficar na rua». Montmartin teve de se retirar pelo Dia de Todos os Santos de 1819.'
+    ],
+    intro: [
+      'La Valla, 1818-1819. El maestro del pueblo ve cómo sus bancos se quedan vacíos semana tras semana, y el párroco está furioso. ¿Quién le ha quitado los alumnos? Sitúa a cada uno en su lugar y descúbrelo.',
+      'La Valla, 1818-1819. O mestre da vila ve como os seus bancos quedan baleiros semana tras semana, e o párroco está furioso. Quen lle quitou os alumnos? Sitúa a cada quen no seu lugar e descóbreo.',
+      'La Valla, 1818-1819. O mestre da terra vê os seus bancos ficarem vazios semana após semana, e o pároco está furioso. Quem lhe tirou os alunos? Coloca cada um no seu lugar e descobre.'
+    ],
+    epilogo: [
+      '¡Caso resuelto! El hermano Jean-Marie y sus compañeros se ganaron la confianza de los padres sin diploma alguno. «Vamos a la escuela —respondió Champagnat al párroco—, y si soy yo el que los trae, échelos fuera». Desde 1819, la escuela de los hermanos fue la escuela de La Valla.',
+      'Caso resolto! O irmán Jean-Marie e os seus compañeiros gañaron a confianza dos pais sen diploma ningún. «Imos á escola —respondeulle Champagnat ao párroco—, e se son eu quen os trae, bóteos fóra». Desde 1819, a escola dos irmáns foi a escola de La Valla.',
+      'Caso resolvido! O irmão Jean-Marie e os seus companheiros ganharam a confiança dos pais sem qualquer diploma. «Vamos à escola —respondeu Champagnat ao pároco—, e se sou eu que os trago, ponha-os na rua». Desde 1819, a escola dos irmãos passou a ser a escola de La Valla.'
+    ],
+    salas: [
+      sala('casa_hermanos', 'red', ['Casa de los hermanos', 'Casa hermanos', 'Casa Bonner, donde los hermanos acogían y enseñaban a los niños pobres.'], ['Casa dos irmáns', 'Casa irmáns', 'Casa Bonner, onde os irmáns acollían e ensinaban os nenos pobres.'], ['Casa dos irmãos', 'Casa irmãos', 'Casa Bonner, onde os irmãos acolhiam e ensinavam as crianças pobres.']),
+      sala('casa_parroquial', 'purple', ['Casa parroquial de La Valla', 'Parroquial', 'Residencia del párroco Rebod.'], ['Casa reitoral de La Valla', 'Reitoral', 'Residencia do párroco Rebod.'], ['Casa paroquial de La Valla', 'Paroquial', 'Residência do pároco Rebod.']),
+      sala('iglesia', 'indigo', ['Iglesia de La Valla', 'Iglesia', 'Templo donde el vicario predicaba y catequizaba.'], ['Igrexa de La Valla', 'Igrexa', 'Templo onde o vicario predicaba e catequizaba.'], ['Igreja de La Valla', 'Igreja', 'Templo onde o vigário pregava e dava catequese.']),
+      sala('plaza', 'stone', ['Plaza del pueblo', 'Plaza', 'Centro del núcleo de La Valla, donde se cruzaban los vecinos.'], ['Praza da vila', 'Praza', 'Centro do núcleo de La Valla, onde se cruzaban os veciños.'], ['Praça da vila', 'Praça', 'Centro de La Valla, onde os vizinhos se cruzavam.']),
+      sala('despensa', 'emerald', ['Despensa de los hermanos', 'Despensa', 'Donde se guardaba la comida para los niños pobres.'], ['Despensa dos irmáns', 'Despensa', 'Onde se gardaba a comida para os nenos pobres.'], ['Despensa dos irmãos', 'Despensa', 'Onde se guardava a comida para as crianças pobres.'])
+    ],
+    objetos: [
+      objeto('despensa', '🥔', ['Medida de patatas', 'Un «bicher» de patatas comprado para que comieran los niños pobres.'], ['Medida de patacas', 'Un «bicher» de patacas mercado para que comesen os nenos pobres.'], ['Medida de batatas', 'Um «bicher» de batatas comprado para alimentar as crianças pobres.']),
+      objeto('casa_parroquial', '📜', ['Contrato del 26 de abril de 1818', 'Compra definitiva de la casa de los hermanos, en la que colaboró el párroco.'], ['Contrato do 26 de abril de 1818', 'Compra definitiva da casa dos irmáns, na que colaborou o párroco.'], ['Contrato de 26 de abril de 1818', 'Compra definitiva da casa dos irmãos, em que o pároco colaborou.']),
+      objeto('iglesia', '📖', ['Catecismo', 'Champagnat enseñaba a aprenderlo de memoria y luego lo explicaba con preguntas sencillas.'], ['Catecismo', 'Champagnat ensinaba a aprendelo de memoria e despois explicábao con preguntas sinxelas.'], ['Catecismo', 'Champagnat ensinava a decorá-lo e depois explicava-o com perguntas simples.'])
+    ],
+    personajes: [
+      // SUPOSICIÓN HISTÓRICA: Lanfrey no sitúa a Montmartin en la casa de los hermanos; se coloca allí para el juego.
+      pers('JM', 'casa_hermanos', 'V', '🧑‍🏫', ['Jean Montmartin', 'Maestro de La Valla', 'Cobraba 100 F y lo que pagaban 40 alumnos en invierno y 25 en verano.'], ['Jean Montmartin', 'Mestre de La Valla', 'Cobraba 100 F e o que pagaban 40 alumnos no inverno e 25 no verán.'], ['Jean Montmartin', 'Mestre de La Valla', 'Recebia 100 F e o que pagavam 40 alunos no inverno e 25 no verão.']),
+      pers('GR', 'casa_hermanos', 'M', '🧑', ['Hermano Jean-Marie Granjon', 'Primer discípulo', 'Empezó reuniendo a dos pequeños pobres; los padres, contentos, querían entregarle los suyos.'], ['Irmán Jean-Marie Granjon', 'Primeiro discípulo', 'Comezou reunindo dous pequenos pobres; os pais, contentos, querían entregarlle os seus.'], ['Irmão Jean-Marie Granjon', 'Primeiro discípulo', 'Começou por reunir duas crianças pobres; os pais, contentes, queriam entregar-lhe as suas.']),
+      pers('RE', 'casa_parroquial', '', '👴', ['Párroco Rebod', 'Párroco de La Valla', 'Al principio no quiso gastar en una casa para escuela, pero acabó dando dinero.'], ['Párroco Rebod', 'Párroco de La Valla', 'Ao principio non quixo gastar nunha casa para escola, pero acabou dando diñeiro.'], ['Pároco Rebod', 'Pároco de La Valla', 'Ao princípio não quis gastar numa casa para escola, mas acabou por dar dinheiro.']),
+      pers('MC', 'iglesia', '', '🙏', ['Marcelino Champagnat', 'Vicario', 'Más que una escuela, buscaba un lugar para un «oratorio» con sus primeros discípulos.'], ['Marcelino Champagnat', 'Vicario', 'Máis ca unha escola, buscaba un lugar para un «oratorio» cos seus primeiros discípulos.'], ['Marcelino Champagnat', 'Vigário', 'Mais do que uma escola, procurava um lugar para um «oratório» com os seus primeiros discípulos.']),
+      // SUPOSICIÓN HISTÓRICA: personaje genérico; Bourdin solo habla de «padres contentos».
+      pers('PA', 'plaza', '', '👨‍🌾', ['Padre de familia', 'Vecino de La Valla', 'Como tantos otros, prefería confiar su hijo a los hermanos antes que al maestro.'], ['Pai de familia', 'Veciño de La Valla', 'Coma tantos outros, prefería confiarlles o seu fillo aos irmáns antes ca ao mestre.'], ['Pai de família', 'Vizinho de La Valla', 'Como tantos outros, preferia confiar o filho aos irmãos em vez de ao mestre.'])
+    ],
+    pistas: [
+      pista('El maestro enseñaba sin local escolar, algo corriente en aquella época.', 'O mestre ensinaba sen local escolar, algo corrente naquela época.', 'O mestre ensinava sem local escolar, algo habitual naquela época.', 'JM'),
+      pista('El primer año, los hermanos alimentaban y enseñaban a doce niños pobres.', 'O primeiro ano, os irmáns alimentaban e ensinaban doce nenos pobres.', 'No primeiro ano, os irmãos alimentavam e ensinavam doze crianças pobres.', 'GR'),
+      pista('El párroco colaboró en la compra definitiva de la casa de los hermanos, el 26 de abril de 1818.', 'O párroco colaborou na compra definitiva da casa dos irmáns, o 26 de abril de 1818.', 'O pároco colaborou na compra definitiva da casa dos irmãos, a 26 de abril de 1818.', 'RE'),
+      pista('«Usted es la causa de que este maestro se vea en la calle», reprochó el párroco al vicario.', '«Vostede é a causa de que este mestre se vexa na rúa», reprochoulle o párroco ao vicario.', '«O senhor é a causa de este mestre ficar na rua», censurou o pároco ao vigário.', 'RE,MC')
+    ]
+  },
+  // ───────────────────────── 029 ─────────────────────────
+  {
+    // Lanfrey T. 1, cap. 3 («Las escuelas y los maestros en La Valla»): testimonio de Louise Duvernay y su hermana.
+    id: '029-HM',
+    nivel: 'easy',
+    rasgos: ['espiritu_familia', 'sencillez'],
+    nombre: ['El maestro de Sardier', 'O mestre de Sardier', 'O mestre de Sardier'],
+    categoria: ['Las primeras escuelas', 'As primeiras escolas', 'As primeiras escolas'],
+    fuente: ['La Valla · Lanfrey T. 1, cap. 3', 'La Valla · Lanfrey T. 1, cap. 3', 'La Valla · Lanfrey T. 1, cap. 3'],
+    textoClave: [
+      'Hacia 1818, Champagnat colocó en la aldea de Sardier a un joven maestro, Claude Maisonneuve, alojado y alimentado gratis por una familia de labradores.',
+      'Cara a 1818, Champagnat colocou na aldea de Sardier un mozo mestre, Claude Maisonneuve, aloxado e alimentado de balde por unha familia de labregos.',
+      'Por volta de 1818, Champagnat colocou na aldeia de Sardier um jovem mestre, Claude Maisonneuve, alojado e alimentado de graça por uma família de lavradores.'
+    ],
+    contexto: [
+      'Sardier, en la parte alta de la parroquia de La Valla, solo tenía tres familias de labradores, pero estaba en el centro de las aldeas del alto valle del Gier. Cuando su maestro, Jean-Baptiste Galley, se marchó en 1818 a Saint-Julien-en-Jarez, Champagnat envió a un joven que conocía el método simultáneo. Louise Duvernay y su hermana lo contaron en el proceso de beatificación.',
+      'Sardier, na parte alta da parroquia de La Valla, só tiña tres familias de labregos, pero estaba no centro das aldeas do alto val do Gier. Cando o seu mestre, Jean-Baptiste Galley, marchou en 1818 a Saint-Julien-en-Jarez, Champagnat enviou un mozo que coñecía o método simultáneo. Louise Duvernay e a súa irmá contárono no proceso de beatificación.',
+      'Sardier, na parte alta da paróquia de La Valla, só tinha três famílias de lavradores, mas ficava no centro das aldeias do alto vale do Gier. Quando o seu mestre, Jean-Baptiste Galley, partiu em 1818 para Saint-Julien-en-Jarez, Champagnat enviou um jovem que conhecia o método simultâneo. Louise Duvernay e a irmã contaram-no no processo de beatificação.'
+    ],
+    explicacion: [
+      'El «niño» era Claude Maisonneuve, el joven maestro. Al verlo llegar, la madre dijo: «Este Sr. Champagnat está de broma: me envía un niño; ¡ya tengo bastantes!». Cuando lo vio trabajar, habló de otra manera. En mayo de 1819, Champagnat lo llamó al centro de la parroquia para ayudar a formar a sus hermanos en la enseñanza.',
+      'O «neno» era Claude Maisonneuve, o mozo mestre. Ao velo chegar, a nai dixo: «Este Sr. Champagnat está de broma: mándame un neno; xa teño abondo!». Cando o viu traballar, falou doutra maneira. En maio de 1819, Champagnat chamouno ao centro da parroquia para axudar a formar os seus irmáns no ensino.',
+      'O «menino» era Claude Maisonneuve, o jovem mestre. Ao vê-lo chegar, a mãe disse: «Este Sr. Champagnat está a brincar: manda-me um menino; já tenho que chegue!». Quando o viu trabalhar, falou de outra maneira. Em maio de 1819, Champagnat chamou-o ao centro da paróquia para ajudar a formar os seus irmãos no ensino.'
+    ],
+    intro: [
+      'Sardier, 1818. Una madre de seis hijos abre la puerta y encuentra a un muchacho con su hatillo: el vicario se lo envía para que viva en su casa. «¡Ya tengo bastantes!». ¿Quién es el recién llegado?',
+      'Sardier, 1818. Unha nai de seis fillos abre a porta e atopa un rapaz co seu fato: o vicario mándallo para que viva na súa casa. «Xa teño abondo!». Quen é o recén chegado?',
+      'Sardier, 1818. Uma mãe de seis filhos abre a porta e encontra um rapaz com a sua trouxa: o vigário manda-o para viver em sua casa. «Já tenho que chegue!». Quem é o recém-chegado?'
+    ],
+    epilogo: [
+      '¡Caso resuelto! El joven Maisonneuve resultó un buen maestro, y la madre acabó dando a escondidas mantequilla, queso y otros alimentos al vicario para sus hermanos y para los muchos pobres que cuidaba. Cada mes, Champagnat visitaba su «querida escuelita».',
+      'Caso resolto! O mozo Maisonneuve resultou un bo mestre, e a nai acabou dándolle ás agachadas manteiga, queixo e outros alimentos ao vicario para os seus irmáns e para os moitos pobres que coidaba. Cada mes, Champagnat visitaba a súa «querida escoliña».',
+      'Caso resolvido! O jovem Maisonneuve revelou-se um bom mestre, e a mãe acabou por dar às escondidas manteiga, queijo e outros alimentos ao vigário para os seus irmãos e para os muitos pobres de que cuidava. Todos os meses, Champagnat visitava a sua «querida escolinha».'
+    ],
+    salas: [
+      sala('casa_duvernay', 'amber', ['Casa de la familia Duvernay', 'Casa Duvernay', 'Hogar de labradores donde se alojó el joven maestro.'], ['Casa da familia Duvernay', 'Casa Duvernay', 'Fogar de labregos onde se aloxou o mozo mestre.'], ['Casa da família Duvernay', 'Casa Duvernay', 'Lar de lavradores onde se alojou o jovem mestre.']),
+      sala('escuelita', 'red', ['Escuelita de Sardier', 'Escuelita', 'Local de fortuna adonde acudían los niños de las aldeas vecinas.'], ['Escoliña de Sardier', 'Escoliña', 'Local improvisado ao que acudían os nenos das aldeas veciñas.'], ['Escolinha de Sardier', 'Escolinha', 'Local improvisado onde acudiam as crianças das aldeias vizinhas.']),
+      sala('lecheria', 'sky', ['Lechería de la granja', 'Lechería', 'Donde se hacían la mantequilla y el queso.'], ['Leitería da granxa', 'Leitería', 'Onde se facían a manteiga e o queixo.'], ['Leitaria da quinta', 'Leitaria', 'Onde se faziam a manteiga e o queijo.']),
+      sala('saint_julien', 'stone', ['Escuela de Saint-Julien-en-Jarez', 'Saint-Julien', 'Plaza mejor pagada adonde se marchó el antiguo maestro de Sardier.'], ['Escola de Saint-Julien-en-Jarez', 'Saint-Julien', 'Praza mellor pagada á que marchou o antigo mestre de Sardier.'], ['Escola de Saint-Julien-en-Jarez', 'Saint-Julien', 'Lugar mais bem pago para onde partiu o antigo mestre de Sardier.']),
+      sala('casa_hermanos', 'purple', ['Casa de los hermanos de La Valla', 'La Valla', 'Adonde Champagnat llamaría al joven para formar a sus hermanos.'], ['Casa dos irmáns de La Valla', 'La Valla', 'Onde Champagnat chamaría o mozo para formar os seus irmáns.'], ['Casa dos irmãos de La Valla', 'La Valla', 'Para onde Champagnat chamaria o jovem para formar os seus irmãos.'])
+    ],
+    objetos: [
+      objeto('lecheria', '🧈', ['Mantequilla y queso', 'Alimentos que la madre daba en secreto al vicario.'], ['Manteiga e queixo', 'Alimentos que a nai lle daba en segredo ao vicario.'], ['Manteiga e queijo', 'Alimentos que a mãe dava em segredo ao vigário.']),
+      objeto('escuelita', '🏅', ['Recompensas', 'Premios que el vicario daba cada mes a los alumnos aplicados.'], ['Recompensas', 'Premios que o vicario daba cada mes aos alumnos aplicados.'], ['Recompensas', 'Prémios que o vigário dava todos os meses aos alunos aplicados.']),
+      objeto('saint_julien', '📜', ['Diploma de 3.er grado', 'Título que Galley obtuvo el 12 de diciembre de 1816.'], ['Diploma de 3.º grao', 'Título que Galley obtivo o 12 de decembro de 1816.'], ['Diploma de 3.º grau', 'Título que Galley obteve a 12 de dezembro de 1816.'])
+    ],
+    personajes: [
+      // SUPOSICIÓN HISTÓRICA: el testimonio no da el nombre de pila de la madre; Lanfrey señala que el censo de 1815 registra la familia como «Varney».
+      pers('MD', 'casa_duvernay', 'V', '👩', ['Madre Duvernay', 'Madre de seis hijos', 'Dio de comer gratis al joven maestro, aunque al principio protestó.'], ['Nai Duvernay', 'Nai de seis fillos', 'Deulle de comer de balde ao mozo mestre, aínda que ao principio protestou.'], ['Mãe Duvernay', 'Mãe de seis filhos', 'Deu de comer de graça ao jovem mestre, embora ao princípio tenha protestado.']),
+      pers('CM', 'casa_duvernay', 'M', '🧒', ['Claude Maisonneuve', 'Joven maestro', 'Venía de los alrededores de Marlhes y conocía el método simultáneo.'], ['Claude Maisonneuve', 'Mozo mestre', 'Viña dos arredores de Marlhes e coñecía o método simultáneo.'], ['Claude Maisonneuve', 'Jovem mestre', 'Vinha dos arredores de Marlhes e conhecia o método simultâneo.']),
+      pers('MC', 'escuelita', '', '🧑‍🏫', ['Marcelino Champagnat', 'Vicario', 'Cada mes hacía un examen y reñía con suavidad a quienes no trabajaban lo suficiente.'], ['Marcelino Champagnat', 'Vicario', 'Cada mes facía un exame e rifaba con suavidade a quen non traballaba abondo.'], ['Marcelino Champagnat', 'Vigário', 'Todos os meses fazia um exame e ralhava com suavidade a quem não trabalhava o suficiente.']),
+      pers('LD', 'lecheria', '', '👧', ['Louise Duvernay', 'Hija de la familia', 'Años después dio testimonio en el proceso de beatificación de Champagnat.'], ['Louise Duvernay', 'Filla da familia', 'Anos despois deu testemuño no proceso de beatificación de Champagnat.'], ['Louise Duvernay', 'Filha da família', 'Anos depois deu testemunho no processo de beatificação de Champagnat.']),
+      pers('JG', 'saint_julien', '', '👨', ['Jean-Baptiste Galley', 'Antiguo maestro de Sardier', 'Casado y en busca de una plaza lucrativa, practicaba el método individual.'], ['Jean-Baptiste Galley', 'Antigo mestre de Sardier', 'Casado e en busca dunha praza lucrativa, practicaba o método individual.'], ['Jean-Baptiste Galley', 'Antigo mestre de Sardier', 'Casado e à procura de um lugar lucrativo, praticava o método individual.'])
+    ],
+    pistas: [
+      pista('La aldea solo tenía tres familias de labradores, pero quedaba en el centro de las aldeas del alto Gier.', 'A aldea só tiña tres familias de labregos, pero quedaba no centro das aldeas do alto Gier.', 'A aldeia só tinha três famílias de lavradores, mas ficava no centro das aldeias do alto Gier.', 'MD,LD'),
+      pista('El joven maestro vivía con una familia y comía gratis en su mesa.', 'O mozo mestre vivía cunha familia e comía de balde na súa mesa.', 'O jovem mestre vivia com uma família e comia de graça à sua mesa.', 'MD,CM'),
+      pista('El antiguo maestro se marchó en 1818, cuando otro municipio le aseguró alojamiento y 300 F.', 'O antigo mestre marchou en 1818, cando outro concello lle asegurou aloxamento e 300 F.', 'O antigo mestre partiu em 1818, quando outro município lhe garantiu alojamento e 300 F.', 'JG'),
+      pista('El vicario solo disponía de su salario para alimentar a sus hermanos y a sus pobres.', 'O vicario só dispoñía do seu salario para alimentar os seus irmáns e os seus pobres.', 'O vigário só dispunha do seu salário para alimentar os seus irmãos e os seus pobres.', 'MC')
+    ]
   }
 ];

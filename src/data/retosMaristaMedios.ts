@@ -3294,5 +3294,738 @@ export const RETOS_MARISTA_MEDIOS: Reto[] = [
         }
       }
     }
+  },
+  {
+    "id": "030-HM",
+    "nombre": "Dotes para tres hombres",
+    "datos_juego": {
+      "Tamano_Cuadricula": "7x7",
+      "gridSize": 7,
+      "categoria": "La vida del maestro",
+      "rasgos": [
+        "presencia",
+        "amor_trabajo"
+      ],
+      "fuenteHistorica": "L’Hermitage · Lanfrey T. 1, cap. 12",
+      "textoClave": "En septiembre de 1843, el párroco de Mornant obtuvo de los superiores el traslado del hermano Avit: «Tiene dotes para tres hombres, pero hay mucho que pulir».",
+      "contextoHistorico": "Henri Bilon (1819-1892), el hermano Avit, llegó a Mornant (Rhône) en 1842 como adjunto, después de ser víctima de una «odiosa calumnia» como director en Saint-Genest-Malifaux. Los alumnos eran muy indisciplinados en la escuela y en la iglesia. Su autobiografía, al comienzo de los Anales del instituto, describe la vida diaria del maestro de escuela en los pueblos de Francia entre 1840 y 1860.",
+      "solucionExplicacion": "El responsable fue el párroco Vernet. El hermano Avit le advirtió de que el vicario Perrichon fumaba y bromeaba con los monaguillos antes de la misa; después tuvo que frenar al propio párroco, que entraba en su clase a escoger monaguillos sin miramientos y le acusaba de querer gobernar la parroquia. Vernet pidió su cambio a los superiores, suavizándolo con un elogio.",
+      "storyIntro": "Mornant, 1843. Un hermano joven y enérgico ha puesto orden en la escuela y en la iglesia… quizá demasiado. Alguien ha pedido a los superiores que se lo lleven. Sitúa a cada uno y descubre quién pidió su traslado.",
+      "epilogue": "¡Caso resuelto! El hermano Avit pasó a Bougé-Chambalud y, en 1848, con solo 29 años, fue nombrado visitador de casi todas las escuelas de los Hermanos Maristas. Su historia muestra cómo el hermano maestro, con su diploma, dejó de ser el sirviente del párroco para convertirse en su socio.",
+      "subtitle": "La vida del maestro · L’Hermitage · 7x7",
+      "badge": "DOTES PARA TRES HOMBRES · 7x7",
+      "victimId": "AV",
+      "murdererId": "VE",
+      "rooms": {
+        "casa_parroquial": {
+          "id": "casa_parroquial",
+          "name": "Casa parroquial de Mornant",
+          "shortName": "Casa parroquial",
+          "bgColor": "bg-purple-100/70",
+          "borderColor": "border-purple-700/60",
+          "textColor": "text-purple-950",
+          "tagColor": "bg-purple-800 text-purple-100",
+          "description": "Residencia del párroco Vernet."
+        },
+        "sacristia": {
+          "id": "sacristia",
+          "name": "Sacristía",
+          "shortName": "Sacristía",
+          "bgColor": "bg-zinc-100/70",
+          "borderColor": "border-zinc-700/60",
+          "textColor": "text-zinc-950",
+          "tagColor": "bg-zinc-800 text-zinc-100",
+          "description": "Donde los monaguillos esperaban la misa de cada mañana."
+        },
+        "escuela": {
+          "id": "escuela",
+          "name": "Escuela de los hermanos",
+          "shortName": "Escuela",
+          "bgColor": "bg-red-100/70",
+          "borderColor": "border-red-700/60",
+          "textColor": "text-red-950",
+          "tagColor": "bg-red-800 text-red-100",
+          "description": "Clase de los mayores, con alumnos muy indisciplinados."
+        },
+        "iglesia": {
+          "id": "iglesia",
+          "name": "Iglesia de Mornant",
+          "shortName": "Iglesia",
+          "bgColor": "bg-indigo-100/70",
+          "borderColor": "border-indigo-700/60",
+          "textColor": "text-indigo-950",
+          "tagColor": "bg-indigo-800 text-indigo-100",
+          "description": "Templo donde los alumnos aprendieron a entrar de dos en dos y en silencio."
+        },
+        "plaza": {
+          "id": "plaza",
+          "name": "Plaza de Mornant",
+          "shortName": "Plaza",
+          "bgColor": "bg-stone-100/70",
+          "borderColor": "border-stone-700/60",
+          "textColor": "text-stone-950",
+          "tagColor": "bg-stone-800 text-stone-100",
+          "description": "Desde allí los vecinos miraban pasar a los alumnos."
+        },
+        "hermitage": {
+          "id": "hermitage",
+          "name": "Casa madre de L’Hermitage",
+          "shortName": "L’Hermitage",
+          "bgColor": "bg-emerald-100/70",
+          "borderColor": "border-emerald-700/60",
+          "textColor": "text-emerald-950",
+          "tagColor": "bg-emerald-800 text-emerald-100",
+          "description": "Sede de los superiores que decidían los destinos."
+        }
+      },
+      "cellRooms": [
+        [
+          "casa_parroquial",
+          "casa_parroquial",
+          "casa_parroquial",
+          "casa_parroquial",
+          "casa_parroquial",
+          "casa_parroquial",
+          "casa_parroquial"
+        ],
+        [
+          "casa_parroquial",
+          "sacristia",
+          "sacristia",
+          "sacristia",
+          "casa_parroquial",
+          "sacristia",
+          "sacristia"
+        ],
+        [
+          "casa_parroquial",
+          "iglesia",
+          "sacristia",
+          "sacristia",
+          "sacristia",
+          "sacristia",
+          "escuela"
+        ],
+        [
+          "iglesia",
+          "iglesia",
+          "iglesia",
+          "hermitage",
+          "hermitage",
+          "escuela",
+          "escuela"
+        ],
+        [
+          "iglesia",
+          "iglesia",
+          "iglesia",
+          "iglesia",
+          "hermitage",
+          "escuela",
+          "escuela"
+        ],
+        [
+          "plaza",
+          "plaza",
+          "hermitage",
+          "hermitage",
+          "hermitage",
+          "escuela",
+          "escuela"
+        ],
+        [
+          "plaza",
+          "plaza",
+          "plaza",
+          "plaza",
+          "hermitage",
+          "hermitage",
+          "hermitage"
+        ]
+      ],
+      "blockedObjects": {
+        "2,5": {
+          "emoji": "🚬",
+          "name": "Tabaco del vicario",
+          "evidenceCode": "EV-01",
+          "description": "Fumaba antes de la misa de cada mañana."
+        },
+        "3,0": {
+          "emoji": "🕯️",
+          "name": "Velas apagadas",
+          "evidenceCode": "EV-02",
+          "description": "Cuatro monaguillos cantaban sin luz la misa de difuntos."
+        },
+        "5,4": {
+          "emoji": "📋",
+          "name": "Lista de destinos",
+          "evidenceCode": "EV-03",
+          "description": "Cada año los superiores fijaban dónde iba cada hermano."
+        }
+      },
+      "suspects": [
+        {
+          "id": "AV",
+          "name": "Hermano Avit (Henri Bilon)",
+          "role": "Joven adjunto",
+          "avatar": "🧑‍🏫",
+          "color": "from-amber-600 to-amber-800",
+          "isVictim": true,
+          "clueText": "En dos domingos consiguió lo que no se había logrado en años: alumnos en orden.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "casa_parroquial"
+            },
+            {
+              "tipo": "columnaObjeto",
+              "objeto": "5,4"
+            }
+          ]
+        },
+        {
+          "id": "VE",
+          "name": "Párroco Vernet",
+          "role": "Párroco de Mornant",
+          "avatar": "👴",
+          "color": "from-red-600 to-red-800",
+          "isMurderer": true,
+          "clueText": "Acusaba al hermano de querer gobernar la parroquia en su lugar.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "casa_parroquial"
+            },
+            {
+              "tipo": "surDe",
+              "sospechoso": "AV"
+            }
+          ]
+        },
+        {
+          "id": "PE",
+          "name": "Vicario Perrichon",
+          "role": "Vicario de la parroquia",
+          "avatar": "🧔",
+          "color": "from-blue-600 to-blue-800",
+          "clueText": "Se llevó una buena reprimenda y le guardó rencor al hermano.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "sacristia"
+            },
+            {
+              "tipo": "filaObjeto",
+              "objeto": "2,5"
+            }
+          ]
+        },
+        {
+          "id": "TH",
+          "name": "Hermano Théophile",
+          "role": "Director",
+          "avatar": "🧑",
+          "color": "from-emerald-600 to-emerald-800",
+          "clueText": "Pese a sus esfuerzos y a los del párroco, no lograba disciplinar a los alumnos.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "escuela"
+            },
+            {
+              "tipo": "filaObjeto",
+              "objeto": "3,0"
+            }
+          ]
+        },
+        {
+          "id": "MO",
+          "name": "Monaguillo",
+          "role": "Uno de los cuatro cantores",
+          "avatar": "🧒",
+          "color": "from-purple-600 to-purple-800",
+          "clueText": "Sabía de memoria la misa de difuntos y la cantaba entre bromas.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "iglesia"
+            },
+            {
+              "tipo": "oesteDe",
+              "sospechoso": "PE"
+            }
+          ]
+        },
+        {
+          "id": "PF",
+          "name": "Padre enfurecido",
+          "role": "Vecino de Mornant",
+          "avatar": "😠",
+          "color": "from-stone-600 to-stone-800",
+          "clueText": "Quería pegar al hermano director porque su hijo había sido castigado.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "plaza"
+            }
+          ]
+        },
+        {
+          "id": "FR",
+          "name": "Hermano François (Gabriel Rivat)",
+          "role": "Superior general",
+          "avatar": "🧑‍🎓",
+          "color": "from-teal-600 to-teal-800",
+          "clueText": "Recibía las peticiones de los párrocos sobre los hermanos.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "hermitage"
+            },
+            {
+              "tipo": "columnaObjeto",
+              "objeto": "2,5"
+            }
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "id": "c1",
+          "text": "El vicario fumaba y bromeaba con los monaguillos antes de la misa de cada mañana.",
+          "narrative": "",
+          "relatedSuspects": [
+            "PE",
+            "MO"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "Ganada la confianza del párroco, el hermano le advirtió de las negligencias de sus vicarios.",
+          "narrative": "",
+          "relatedSuspects": [
+            "AV",
+            "VE"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "Un día, el hermano agarró por el cuello a un padre que quería pegar al director.",
+          "narrative": "",
+          "relatedSuspects": [
+            "AV",
+            "PF",
+            "TH"
+          ]
+        },
+        {
+          "id": "c4",
+          "text": "«Sigan bien a este hermano. Tiene dotes para tres hombres, pero hay mucho que pulir».",
+          "narrative": "",
+          "relatedSuspects": [
+            "VE",
+            "FR"
+          ]
+        }
+      ],
+      "solution": {
+        "AV": {
+          "row": 0,
+          "col": 4
+        },
+        "VE": {
+          "row": 1,
+          "col": 0
+        },
+        "PE": {
+          "row": 2,
+          "col": 3
+        },
+        "TH": {
+          "row": 3,
+          "col": 6
+        },
+        "MO": {
+          "row": 4,
+          "col": 2
+        },
+        "PF": {
+          "row": 5,
+          "col": 1
+        },
+        "FR": {
+          "row": 6,
+          "col": 5
+        }
+      }
+    }
+  },
+  {
+    "id": "031-HM",
+    "nombre": "El crucifijo de la escuela",
+    "datos_juego": {
+      "Tamano_Cuadricula": "7x7",
+      "gridSize": 7,
+      "categoria": "Frente a la República laica",
+      "rasgos": [
+        "presencia",
+        "amor_trabajo"
+      ],
+      "fuenteHistorica": "Saint-Genis-Laval · Lanfrey T. 1, cap. 18",
+      "textoClave": "Con la ley del 28 de marzo de 1882, los crucifijos debían retirarse de las escuelas públicas y en ellas ya no se podía enseñar el catecismo.",
+      "contextoHistorico": "Desde 1878, muchos prefectos republicanos laicizaban escuelas públicas dirigidas por congregaciones. Las leyes del 16 de junio de 1881 exigieron el diploma a todos los maestros y la gratuidad; la de 1882 estableció la enseñanza laica y obligatoria. Los Hermanos Maristas dirigían entonces 396 escuelas públicas y 108 libres. El hermano Nestor, superior general desde 1880, pidió consejo a los obispos.",
+      "solucionExplicacion": "El responsable fue el prefecto, encargado de laicizar la escuela pública. Siguiendo el consejo de los obispos, el hermano Nestor pidió a los hermanos conservar todo lo posible las escuelas municipales, rezar y dar el catecismo fuera del horario escolar y negarse en absoluto a retirar los crucifijos. Cuando una escuela era laicizada, un comité católico abría una escuela libre sostenida por suscripción.",
+      "storyIntro": "Una escuela municipal, 1882. Una mañana llega alguien con una orden: hay que descolgar el crucifijo del aula. El hermano director se niega. ¿Quién ha venido a laicizar su escuela?",
+      "epilogue": "¡Caso resuelto! La laicización avanzó despacio. En 1887 los hermanos habían sufrido 143 laicizaciones, pero de sus 18.618 alumnos de escuelas públicas, 10.931 les siguieron a las escuelas libres. En 1893 dejaron sus siete últimas escuelas públicas, con tantos alumnos como en 1880.",
+      "subtitle": "Frente a la República laica · Saint-Genis-Laval · 7x7",
+      "badge": "EL CRUCIFIJO DE LA ESCUELA · 7x7",
+      "victimId": "HD",
+      "murdererId": "PR",
+      "rooms": {
+        "escuela_municipal": {
+          "id": "escuela_municipal",
+          "name": "Escuela municipal",
+          "shortName": "Escuela municipal",
+          "bgColor": "bg-red-100/70",
+          "borderColor": "border-red-700/60",
+          "textColor": "text-red-950",
+          "tagColor": "bg-red-800 text-red-100",
+          "description": "Escuela pública dirigida por los hermanos."
+        },
+        "casa_madre": {
+          "id": "casa_madre",
+          "name": "Casa madre de Saint-Genis-Laval",
+          "shortName": "Saint-Genis",
+          "bgColor": "bg-orange-100/70",
+          "borderColor": "border-orange-700/60",
+          "textColor": "text-orange-950",
+          "tagColor": "bg-orange-800 text-orange-100",
+          "description": "Desde allí el superior general enviaba sus circulares."
+        },
+        "obispado": {
+          "id": "obispado",
+          "name": "Obispado",
+          "shortName": "Obispado",
+          "bgColor": "bg-purple-100/70",
+          "borderColor": "border-purple-700/60",
+          "textColor": "text-purple-950",
+          "tagColor": "bg-purple-800 text-purple-100",
+          "description": "Donde los obispos aconsejaban la resistencia legal."
+        },
+        "ministerio": {
+          "id": "ministerio",
+          "name": "Ministerio de Instrucción pública",
+          "shortName": "Ministerio",
+          "bgColor": "bg-blue-100/70",
+          "borderColor": "border-blue-700/60",
+          "textColor": "text-blue-950",
+          "tagColor": "bg-blue-800 text-blue-100",
+          "description": "Despacho del ministro en París."
+        },
+        "escuela_libre": {
+          "id": "escuela_libre",
+          "name": "Escuela libre",
+          "shortName": "Escuela libre",
+          "bgColor": "bg-emerald-100/70",
+          "borderColor": "border-emerald-700/60",
+          "textColor": "text-emerald-950",
+          "tagColor": "bg-emerald-800 text-emerald-100",
+          "description": "Abierta por un comité católico y sostenida por suscripción."
+        },
+        "academia": {
+          "id": "academia",
+          "name": "Inspección de la Academia de Lyon",
+          "shortName": "Academia",
+          "bgColor": "bg-sky-100/70",
+          "borderColor": "border-sky-700/60",
+          "textColor": "text-sky-950",
+          "tagColor": "bg-sky-800 text-sky-100",
+          "description": "Oficina de los inspectores de enseñanza."
+        }
+      },
+      "cellRooms": [
+        [
+          "casa_madre",
+          "casa_madre",
+          "casa_madre",
+          "casa_madre",
+          "escuela_municipal",
+          "escuela_municipal",
+          "escuela_municipal"
+        ],
+        [
+          "obispado",
+          "obispado",
+          "casa_madre",
+          "casa_madre",
+          "casa_madre",
+          "escuela_municipal",
+          "escuela_municipal"
+        ],
+        [
+          "obispado",
+          "casa_madre",
+          "casa_madre",
+          "obispado",
+          "escuela_municipal",
+          "escuela_municipal",
+          "ministerio"
+        ],
+        [
+          "obispado",
+          "obispado",
+          "obispado",
+          "obispado",
+          "escuela_municipal",
+          "ministerio",
+          "ministerio"
+        ],
+        [
+          "escuela_libre",
+          "escuela_libre",
+          "obispado",
+          "academia",
+          "ministerio",
+          "ministerio",
+          "ministerio"
+        ],
+        [
+          "escuela_libre",
+          "escuela_libre",
+          "obispado",
+          "academia",
+          "academia",
+          "ministerio",
+          "ministerio"
+        ],
+        [
+          "escuela_libre",
+          "escuela_libre",
+          "academia",
+          "academia",
+          "academia",
+          "academia",
+          "ministerio"
+        ]
+      ],
+      "blockedObjects": {
+        "2,5": {
+          "emoji": "✝️",
+          "name": "Crucifijo",
+          "evidenceCode": "EV-01",
+          "description": "Los hermanos debían negarse en absoluto a retirarlo."
+        },
+        "1,4": {
+          "emoji": "📜",
+          "name": "Circular del hermano Nestor",
+          "evidenceCode": "EV-02",
+          "description": "Pedía conservar todo lo posible las escuelas municipales."
+        },
+        "5,1": {
+          "emoji": "🪙",
+          "name": "Denario de las escuelas católicas",
+          "evidenceCode": "EV-03",
+          "description": "Suscripción para fundar escuelas libres."
+        },
+        "4,3": {
+          "emoji": "🎓",
+          "name": "Diploma",
+          "evidenceCode": "EV-04",
+          "description": "Obligatorio para todos los maestros desde 1881."
+        }
+      },
+      "suspects": [
+        {
+          "id": "HD",
+          "name": "Hermano director",
+          "role": "Maestro de escuela pública",
+          "avatar": "🧑‍🏫",
+          "color": "from-amber-600 to-amber-800",
+          "isVictim": true,
+          "clueText": "Seguía la consigna: rezar y dar el catecismo fuera del horario de clase.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "escuela_municipal"
+            }
+          ]
+        },
+        {
+          "id": "PR",
+          "name": "Prefecto republicano",
+          "role": "Representante del Estado",
+          "avatar": "🎩",
+          "color": "from-red-600 to-red-800",
+          "isMurderer": true,
+          "clueText": "Llegaba con la orden de laicizar la escuela y retirar los emblemas religiosos.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "escuela_municipal"
+            },
+            {
+              "tipo": "filaObjeto",
+              "objeto": "1,4"
+            },
+            {
+              "tipo": "esteDe",
+              "sospechoso": "HD"
+            }
+          ]
+        },
+        {
+          "id": "NE",
+          "name": "Hermano Nestor",
+          "role": "Superior general (1880-1883)",
+          "avatar": "🧑",
+          "color": "from-blue-600 to-blue-800",
+          "clueText": "Nacido en el Gard, fue elegido con solo 42 años y 29 votos de 47.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "casa_madre"
+            },
+            {
+              "tipo": "columnaObjeto",
+              "objeto": "5,1"
+            }
+          ]
+        },
+        {
+          "id": "OB",
+          "name": "Obispo consultado",
+          "role": "Consejero del superior",
+          "avatar": "🙏",
+          "color": "from-emerald-600 to-emerald-800",
+          "clueText": "Aconsejaba vigilar la escuela laica y practicar la resistencia legal.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "obispado"
+            }
+          ]
+        },
+        {
+          "id": "PB",
+          "name": "Paul Bert",
+          "role": "Ministro de Instrucción pública (1881-1882)",
+          "avatar": "🧔",
+          "color": "from-purple-600 to-purple-800",
+          "clueText": "Anticlerical, fue uno de los fundadores de la enseñanza gratuita, laica y obligatoria.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "ministerio"
+            },
+            {
+              "tipo": "junto_objeto",
+              "objeto": "4,3"
+            }
+          ]
+        },
+        {
+          "id": "CC",
+          "name": "Presidente del comité católico",
+          "role": "Notable de la parroquia",
+          "avatar": "🤝",
+          "color": "from-stone-600 to-stone-800",
+          "clueText": "Recogía donativos para mantener a los hermanos expulsados y a sus alumnos.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "escuela_libre"
+            }
+          ]
+        },
+        {
+          "id": "CO",
+          "name": "Inspector Courvière",
+          "role": "Inspector de enseñanza (1878)",
+          "avatar": "🧐",
+          "color": "from-teal-600 to-teal-800",
+          "clueText": "Criticaba que las congregaciones mandaran a clase a maestros apenas iniciados.",
+          "pistasPosicion": [
+            {
+              "tipo": "estancia",
+              "estancia": "academia"
+            },
+            {
+              "tipo": "surDe",
+              "sospechoso": "CC"
+            },
+            {
+              "tipo": "esteDe",
+              "sospechoso": "OB"
+            }
+          ]
+        }
+      ],
+      "clues": [
+        {
+          "id": "c1",
+          "text": "Las leyes del 16 de junio de 1881 exigieron el diploma a todos los maestros, públicos o privados.",
+          "narrative": "",
+          "relatedSuspects": [
+            "CO"
+          ]
+        },
+        {
+          "id": "c2",
+          "text": "Antes de dar consignas, el superior general se informó por los obispos sobre la conducta a seguir.",
+          "narrative": "",
+          "relatedSuspects": [
+            "NE",
+            "OB"
+          ]
+        },
+        {
+          "id": "c3",
+          "text": "La ley del 28 de marzo de 1882 estableció la enseñanza laica y obligatoria.",
+          "narrative": "",
+          "relatedSuspects": [
+            "PB"
+          ]
+        },
+        {
+          "id": "c4",
+          "text": "Cuando una escuela pública era laicizada, un comité católico creaba una escuela libre sostenida por suscripción.",
+          "narrative": "",
+          "relatedSuspects": [
+            "CC",
+            "HD"
+          ]
+        }
+      ],
+      "solution": {
+        "HD": {
+          "row": 0,
+          "col": 5
+        },
+        "PR": {
+          "row": 1,
+          "col": 6
+        },
+        "NE": {
+          "row": 2,
+          "col": 1
+        },
+        "OB": {
+          "row": 3,
+          "col": 2
+        },
+        "PB": {
+          "row": 4,
+          "col": 4
+        },
+        "CC": {
+          "row": 5,
+          "col": 0
+        },
+        "CO": {
+          "row": 6,
+          "col": 3
+        }
+      }
+    }
   }
 ];
